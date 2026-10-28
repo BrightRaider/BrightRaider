@@ -8,7 +8,7 @@ V1.4 made BrightRaider light again. **V1.5 looks at the rest of your PC**: it fi
 
 | | |
 |---|---|
-| 🔎 **Find my games** — Steam, Epic, GOG, Battle.net, Ubisoft and Riot, in every game list (#87) | ⚡ Free |
+| 🔎 **Find my games** — Steam, Epic, GOG, Battle.net, Ubisoft and Riot, in every game list (#87, thanks @sabala) | ⚡ Free |
 | 🩺 **PC check** — Windows settings that matter for games, one click to set, one to put back | ⚡ Free |
 | 🌙 **No standby mid-game** — the screen saver and sleep wait while a game is in front | ⚡ Free |
 | ⌨ **No language switch mid-game** — Alt+Shift stays yours while you play | ⚡ Free |

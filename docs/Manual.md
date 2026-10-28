@@ -549,6 +549,8 @@ usual.
 
 ### Find my games (Free) — new in V1.5
 
+Thanks to @sabala for the idea (#87).
+
 The first time you add a game — in *Games & FPS*, the setup or any list —
 BrightRaider asks whether it may look for the games you have installed. Say yes
 and it reads the game libraries of Steam, Epic, GOG, Battle.net, Ubisoft and
@@ -1206,6 +1208,8 @@ alles wie gewohnt.
   (hast du sie zwischendurch selbst geändert, bleibt deins).
 
 ### Spiele finden (Kostenlos) — neu in V1.5
+
+Danke an @sabala für die Idee (#87).
 
 Wenn du zum ersten Mal ein Spiel hinzufügst — in *Games & FPS*, in der
 Einrichtung oder in einer Liste —, fragt BrightRaider, ob es nach deinen

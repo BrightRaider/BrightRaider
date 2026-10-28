@@ -7,7 +7,7 @@
 
   Settings, profiles, keys and your license carry over.
 
-  Find my games (#87)
+  Find my games (#87, thanks @sabala)
   - BrightRaider can look for the games installed in Steam, Epic, GOG,
     Battle.net, Ubisoft and Riot. It asks first and only reads the game
     libraries on your PC - nothing is sent. The games show at the top of every
