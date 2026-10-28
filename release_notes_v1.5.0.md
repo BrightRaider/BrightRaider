@@ -1,0 +1,73 @@
+# BrightRaider V1.5 — Your PC, ready to play.
+
+V1.4 made BrightRaider light again. **V1.5 looks at the rest of your PC**: it finds your games, checks the Windows settings that change how they play and sound, and keeps Windows out of your way while you play.
+
+✅ **Everything carries over** — settings, profiles, keys and your license. No re-activation.
+
+## 🆕 What's new
+
+| | |
+|---|---|
+| 🔎 **Find my games** — Steam, Epic, GOG, Battle.net, Ubisoft and Riot, in every game list (#87) | ⚡ Free |
+| 🩺 **PC check** — Windows settings that matter for games, one click to set, one to put back | ⚡ Free |
+| 🌙 **No standby mid-game** — the screen saver and sleep wait while a game is in front | ⚡ Free |
+| ⌨ **No language switch mid-game** — Alt+Shift stays yours while you play | ⚡ Free |
+| 👀 **Who took your game away?** — a window that jumps over your game is named | ⚡ Free |
+| 🔇 **Started muted?** — a short note when your game comes up without sound | ⚡ Free |
+| 📺 **Hz check** — told when your screen runs below the refresh rate it can do | 🔓 Pro |
+| 🎮 **Arc Raiders module updated** — the items of the latest patch | 🔓 Pro + All Modules |
+
+## 🔎 Find my games
+
+Adding a game used to mean starting it first. Now BrightRaider can look for the games you have installed — in Steam, Epic, GOG, Battle.net, Ubisoft and Riot — and every place that picks a game shows them at the top: *Games & FPS*, the setup, every list. It only asks once, and only looks after you say yes: it reads the game libraries on your PC, **nothing is sent anywhere**. New games are found again at every start. Running programs are still listed below, and *Pick .exe from disk…* is still there.
+
+## 🩺 PC check
+
+*App & License → PC check* shows the Windows settings that change how your games play or sound — each with how it stands now and what it does:
+
+- **Calls turn the game down** — Windows lowers your game by 80 % during a Discord or Teams call. One click sets it to *Do nothing*.
+- **Enhance pointer precision** — fast movements go further than slow ones. Games with raw input ignore it; menus and many other games don't.
+- **Game Bar background recording** — keeps your video encoder busy all the time.
+- **Xbox button opens Game Bar** — a controller press pops an overlay over your game.
+- **Game Mode** — holds back updates and background work while you play.
+- **GPU scheduling**, **Windows Update active hours** and **Do not disturb while playing** — shown with Windows' own page to change them.
+
+*Set it* changes one setting; *Put it back* restores exactly what was there, as long as nobody changed it since. Nothing is sold as a speed-up here — only settings with a real, known effect.
+
+## 🎮 In your games
+
+- **No standby mid-game** — a long cutscene or a controller-only game no longer lets the screen saver or sleep kick in.
+- **No language switch mid-game** — with *Block the language switch in games* (*All keys*), Alt+Shift and Ctrl+Shift no longer switch your keyboard layout while a game is in front. Back to normal the moment you leave it.
+- **Who took your game away?** — when another window jumps in front of your game without you pressing anything (a launcher, an updater, a chat), a short note names it.
+- **Started muted?** — Windows remembers when you muted a game last time. If it comes back silent and no mute icon shows it, a short note tells you how to bring the sound back. Free too.
+- **Hz check** (Pro) — once per game start: if your screen runs below the refresh rate it offers (a driver update or a new cable can reset it), you're told. Nothing is changed.
+- **Snipping tool** — taking a screenshot with Win+Shift+S no longer dims your other screen.
+
+## 🎮 Modules
+
+- **Switched on from the start** — the setup now offers the Arc Raiders module switched on; switch it off if you don't play it.
+- **Arc Raiders module updated** — knows the five trinkets of the latest patch (Dead Flowers, Fancy Plate, Mask Fragment, Railway Lantern, Rock Salt) and recognises more tiles of a real stash.
+
+## 💶 Pro and modules
+
+From V1.5 there are two ways to get Pro:
+
+| | |
+|---|---|
+| **Pro** — every Pro tool of the app | **€5.99** once |
+| **Pro + All Modules** — the app and every module, the ones that come later included | **€7.99** once |
+| **Upgrade: All Modules** — for Pro owners | **€2.99** once |
+
+**Already have Pro?** You keep everything, every module included — Arc Raiders now and every module after it. Nothing to do.
+
+Prices only go up with big steps, and never down: the next one comes with Helldivers 2 in V1.6. If you buy now, you get everything that comes later at today's price.
+
+<!-- STABLE ONLY (ADR 0030). At the stable release, put this line here, uncommented:
+🥚 **One more thing:** V1.5 hides a secret in the settings. The first three to find it get Pro + All Modules.
+-->
+
+---
+
+**Download `BrightRaider.exe` and double-click it** — or, with V1.4, take it from the tray: *Update*. Unsigned single EXE — if SmartScreen flags it, choose **More info → Run anyway** (known false positive).
+
+<!-- TODO at the RC: SHA-256 of BrightRaider.exe and arc_raiders.dll, VirusTotal and Microsoft results, as in V1.4. -->

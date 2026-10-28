@@ -3,6 +3,48 @@
 ================================================================
 
 
+[ V1.5.0 ] - Your PC, ready to play
+
+  Settings, profiles, keys and your license carry over.
+
+  Find my games (#87)
+  - BrightRaider can look for the games installed in Steam, Epic, GOG,
+    Battle.net, Ubisoft and Riot. It asks first and only reads the game
+    libraries on your PC - nothing is sent. The games show at the top of every
+    place that picks one (Games & FPS, the setup, the lists) and are found
+    again at every start.
+
+  PC check (App & License)
+  - Windows settings that change how games play or sound, each with how it
+    stands: calls turning the game down, Enhance pointer precision, Game Bar
+    background recording, the Xbox button opening Game Bar, Game Mode.
+    "Set it" changes one, "Put it back" restores exactly what was there while
+    nobody changed it since.
+  - GPU scheduling, Windows Update active hours and Do not disturb while
+    playing are shown with Windows' own page to change them.
+
+  In your games
+  - Standby and the screen saver wait while a game is in front.
+  - New switch on All keys: Block the language switch in games - Alt+Shift
+    and Ctrl+Shift no longer switch the keyboard layout mid-game.
+  - A window that jumps in front of your game without you pressing anything
+    is named in a short note.
+  - A game that comes up muted from last time, with no mute icon to show it,
+    gets a short note how to bring the sound back - Free too.
+  - Hz check (Pro): once per game start, told when the screen runs below the
+    refresh rate it offers. Nothing is changed.
+  - Win+Shift+S (the snipping tool) no longer dims the other screen.
+
+  Modules
+  - The setup offers the Arc Raiders module switched on.
+  - Arc Raiders module updated: the five trinkets of the latest patch, more
+    tiles of a real stash recognised.
+
+  Pro and modules
+  - Pro (the app) EUR 5.99, Pro + All Modules EUR 7.99, Upgrade: All Modules
+    for Pro owners EUR 2.99.
+  - Pro bought before V1.5 keeps everything, every module included.
+
 [ V1.4.0 ] - Lighter, faster, and Arc Raiders as a module
 
   Coming from V1.2.3? V1.3.0 was a test version only - everything listed

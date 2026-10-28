@@ -7,11 +7,11 @@ See into dark corners, cap your FPS, hear footsteps over gunfire — set once pe
 ![Windows](https://img.shields.io/badge/Windows-10%2F11-blue) ![NVIDIA](https://img.shields.io/badge/NVIDIA-supported-green) ![AMD](https://img.shields.io/badge/AMD-supported-red)
 [![Downloads](https://img.shields.io/github/downloads/BrightRaider/BrightRaider/total?label=Downloads&color=brightgreen)](https://github.com/BrightRaider/BrightRaider/releases)
 
-**[⬇ Download](../../releases/latest)** · **[🌐 Website](https://brightraider.github.io/BrightRaider/)** · **[⭐ Get Pro — €5.49 once](https://brightraider.lemonsqueezy.com/checkout/buy/9b93d8c0-262f-43a4-bd41-167557efb156)**
+**[⬇ Download](../../releases/latest)** · **[🌐 Website](https://brightraider.github.io/BrightRaider/)** · **[⭐ Get Pro + All Modules — €7.99 once](https://brightraider.lemonsqueezy.com/checkout/buy/bf871daf-c96e-44ae-92b1-59ca7c1556d3)**
 
 ![Normal vs Bright](assets/screenshots/comparison2.png)
 
-> **New in V1.4:** back to light — ready in 0.2 s, 24 MB in the tray, 14 MB on disk — updates in one click, the Windows key blocked in games, modules that download and update by themselves, the crosshair per game. — [Release notes](https://github.com/BrightRaider/BrightRaider/releases/tag/v1.4.0) · [Changelog](docs/CHANGELOG_PUBLIC.txt)
+> **New in V1.5:** finds your installed games, a PC check for the Windows settings that matter in games, no standby and no language switch mid-game, and you see which window took your game away. — [Release notes](https://github.com/BrightRaider/BrightRaider/releases/tag/v1.5.0) · [Changelog](docs/CHANGELOG_PUBLIC.txt)
 
 ## What it does
 
@@ -22,10 +22,11 @@ See into dark corners, cap your FPS, hear footsteps over gunfire — set once pe
 - **G-SYNC / FreeSync setup** — V-SYNC, low latency and the right FPS limit in the driver, the [Blur Busters](https://blurbusters.com/gsync/gsync101-input-lag-tests-and-settings/14/) way, with an exact undo.
 - **HDR per game** and **dim your other screens** while you play.
 - **No Windows key in games**, the mouse kept on the game's screen, your microphone on one key.
+- **Find my games** in Steam, Epic, GOG, Battle.net, Ubisoft and Riot, and a **PC check** for the Windows settings that matter in games.
 - A **setup** that walks you through, a **guide** beside every settings page, every key rebindable.
 - NVIDIA, AMD and Intel · multi-monitor · one portable EXE under 6 MB, nothing to install.
 
-### Pro — €5.49 once, for every game
+### Pro — €5.99 once, for every game
 
 - **Auto-Brightness** — follows what's on your screen.
 - **Sound** — mute only the game, Footstep Booster, mute your teammates, speakers ↔ headset on one key.
@@ -33,7 +34,7 @@ See into dark corners, cap your FPS, hear footsteps over gunfire — set once pe
 - **Autorun** — CapsLock runs for you; sprint, hold or toggle per game.
 - **Profiles 4–9** with a full editor, and the Process Optimizer.
 
-One key, no subscription, offline after activation — the Arc Raiders module included.
+One key, no subscription, offline after activation. **Pro + All Modules** (€7.99) adds every module, the later ones too — and Pro bought before V1.5 keeps every module.
 
 ### Modules — tools for one game
 
