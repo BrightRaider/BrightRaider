@@ -117,3 +117,5 @@ Found a bug or have an idea? [Open an issue](https://github.com/BrightRaider/Bri
 ---
 
 Made for gamers — born in the Arc Raiders community.
+
+© 2026 BrightRaider. All rights reserved.
