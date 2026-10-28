@@ -50,7 +50,8 @@ Adding a game used to mean starting it first. Now BrightRaider can look for the 
 
 ## 💶 Pro and modules
 
-From V1.5 there are two ways to get Pro:
+<!-- RC ONLY (user 28.10.: prices in the RC only "from the stable"). At the stable release, replace the next line with: From V1.5 there are two ways to get Pro: -->
+**This test version doesn't change the shop yet:** until V1.5 is released, Pro costs €5.49 and includes every module for good. With the release there will be two ways to get Pro:
 
 | | |
 |---|---|
