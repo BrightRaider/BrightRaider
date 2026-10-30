@@ -84,7 +84,7 @@ Coming from V1.2.3 or V1.3? Download the new EXE — settings, keys and your Pro
 
 <img src="assets/screenshots/v1.5/settings-colour-profiles.png" alt="Colour profiles page" width="780">
 
-**Auto-Brightness (Pro).** Brightens dark scenes by itself and steps back in bright ones.
+**Auto-Brightness (Pro).** Picks the profile that fits how bright the game scene is.
 
 <img src="assets/screenshots/v1.5/settings-auto-brightness.png" alt="Auto-Brightness page" width="780">
 
