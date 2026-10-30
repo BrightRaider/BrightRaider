@@ -34,6 +34,7 @@
   - Hz check (Pro): once per game start, told when the screen runs below the
     refresh rate it offers. Nothing is changed.
   - Win+Shift+S (the snipping tool) no longer dims the other screen.
+  - A chosen screen that is unplugged or renumbered by Windows no longer stops the profiles: they go to all screens.
 
   Modules
   - The setup offers the Arc Raiders module switched on.

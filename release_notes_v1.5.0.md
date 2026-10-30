@@ -42,6 +42,7 @@ Adding a game used to mean starting it first. Now BrightRaider can look for the 
 - **Started muted?** — Windows remembers when you muted a game last time. If it comes back silent and no mute icon shows it, a short note tells you how to bring the sound back. Free too.
 - **Hz check** (Pro) — once per game start: if your screen runs below the refresh rate it offers (a driver update or a new cable can reset it), you're told. Nothing is changed.
 - **Snipping tool** — taking a screenshot with Win+Shift+S no longer dims your other screen.
+- **Screen unplugged** — if the screen chosen for your profiles is gone (unplugged, or Windows renumbered your screens after a driver update), your profiles now go to all screens instead of silently doing nothing.
 
 ## 🎮 Modules
 
