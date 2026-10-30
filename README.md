@@ -64,42 +64,69 @@ Coming from V1.2.3 or V1.3? Download the new EXE — settings, keys and your Pro
 ## Screenshots
 
 <details>
-<summary><b>📸 See the settings window</b> (click to expand — 8 screenshots, V1.4)</summary>
+<summary><b>📸 See the settings window</b> (click to expand — 15 screenshots, V1.5)</summary>
 
 <br>
 
+**App & License with the PC check.** Language, theme, notifications, your licence — and the PC check: the Windows settings that quietly hurt your games, each set (and put back) with one click.
+
+<img src="assets/screenshots/v1.5/settings-app-license.png" alt="App & License page with the PC check" width="780">
+
 **Games & FPS — the Free killer feature.** Per-game colours + FPS limit, auto-switched on Alt-Tab; the G-SYNC / FreeSync setup folded under *Advanced*.
 
-<img src="assets/screenshots/v1.4/settings-games-fps.png" alt="Games & FPS page" width="780">
+<img src="assets/screenshots/v1.5/settings-games-fps.png" alt="Games & FPS page" width="780">
+
+**Find my games.** *+ Add game* lists the games installed on this PC, not only the running ones.
+
+<img src="assets/screenshots/v1.5/settings-find-my-games.png" alt="Game picker with the installed games" width="780">
 
 **Colour profiles.** 9 profiles, each with Gamma / Contrast / Vibrance / Shadow Boost, its key right next to it, and dimming for your other screens.
 
-<img src="assets/screenshots/v1.4/settings-colour-profiles.png" alt="Colour profiles page" width="780">
+<img src="assets/screenshots/v1.5/settings-colour-profiles.png" alt="Colour profiles page" width="780">
 
-**A guide beside every page.** What happens, how to set it up, what to try when something is off — here for the Map Scanner.
+**Auto-Brightness (Pro).** Brightens dark scenes by itself and steps back in bright ones.
 
-<img src="assets/screenshots/v1.4/settings-mapscanner-guide.png" alt="Map Scanner page with its guide" width="780">
+<img src="assets/screenshots/v1.5/settings-auto-brightness.png" alt="Auto-Brightness page" width="780">
 
 **Audio (Pro).** Mute only the game, mute teammates, Footstep Booster, output switcher — every key on the page.
 
-<img src="assets/screenshots/v1.4/settings-audio.png" alt="Audio page" width="780">
+<img src="assets/screenshots/v1.5/settings-audio.png" alt="Audio page" width="780">
 
 **Crosshair (Pro).** Click-through overlay, 6 styles, colour, outline, live preview — remembered per game.
 
-<img src="assets/screenshots/v1.4/settings-crosshair.png" alt="Crosshair page" width="780">
+<img src="assets/screenshots/v1.5/settings-crosshair.png" alt="Crosshair page" width="780">
 
-**Arc Raiders module.** All four tools on one page with their keys and one switch — the module downloads and updates by itself.
+**Movement (Pro).** Autorun on one key, with sprint — in any game.
 
-<img src="assets/screenshots/v1.4/settings-arc-raiders.png" alt="Arc Raiders module page" width="780">
+<img src="assets/screenshots/v1.5/settings-movement.png" alt="Movement page" width="780">
 
-**QuickSelect (Pro).** Your game keys once in *Setup*, then one row per item; *All columns* shows the rest.
+**Performance (Pro).** High priority for your game while it runs.
 
-<img src="assets/screenshots/v1.4/settings-quickselect.png" alt="QuickSelect page" width="780">
+<img src="assets/screenshots/v1.5/settings-performance.png" alt="Performance page" width="780">
+
+**Arc Raiders module.** All four tools on one page with their keys and one switch — the module downloads and updates by itself. Part of *Pro + All Modules*.
+
+<img src="assets/screenshots/v1.5/settings-arc-raiders.png" alt="Arc Raiders module page" width="780">
+
+**A guide beside every page.** What happens, how to set it up, what to try when something is off — here for the Map Scanner.
+
+<img src="assets/screenshots/v1.5/settings-mapscanner-guide.png" alt="Map Scanner page with its guide" width="780">
+
+**Autoscrapper.** Your rules decide what is scrapped or sold; a test run touches nothing.
+
+<img src="assets/screenshots/v1.5/settings-autoscrapper.png" alt="Autoscrapper page" width="780">
+
+**QuickSelect.** Your game keys once in *Setup*, then one row per item; *All columns* shows the rest.
+
+<img src="assets/screenshots/v1.5/settings-quickselect.png" alt="QuickSelect page" width="780">
+
+**QuickSave.** One key moves an item into your safe pocket and back.
+
+<img src="assets/screenshots/v1.5/settings-quicksave.png" alt="QuickSave page" width="780">
 
 **All keys.** Every key in one place, with conflicts — each one is also on its feature's page.
 
-<img src="assets/screenshots/v1.4/settings-all-keys.png" alt="All keys page" width="780">
-
+<img src="assets/screenshots/v1.5/settings-all-keys.png" alt="All keys page" width="780">
 </details>
 
 <a name="anti-cheat-safety"></a>
