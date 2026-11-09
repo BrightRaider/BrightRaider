@@ -23,7 +23,7 @@ The direction can be reversed per preset, and each step's timing is configurable
 ## Requirements
 
 - **BrightRaider Pro license** (€5.49 one-time)
-- BrightRaider V9.6 or later
+- BrightRaider V1.3 or later
 
 ---
 
