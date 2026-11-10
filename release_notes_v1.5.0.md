@@ -59,7 +59,11 @@ Adding a game used to mean starting it first. Now BrightRaider can look for the 
 - **Setup and settings** — the setup shows your own keys and clicking through it changes nothing, *Reset* on a module page keeps the module on with its own defaults, *Reset all* covers every profile and game, and text fields take spaces again.
 - **Auto-Brightness** — the ranges are set up on the screen your game is on and spread over the profiles you use, and ranges that touch now give the right profile.
 - **Colours and the driver** — colours go back on the right screen after you pick another one, *Undo* of the G-SYNC / FreeSync setup says so when the driver didn't answer, and a screen plugged in while BrightRaider runs gets its colours back. AMD: profiles land after a switch.
-- **Map Scanner** — the timers no longer run late during a long raid.
+- **Map Scanner** — the timers no longer run late during a long raid, and the cursor is back where it was after a scan.
+- **HDR and dimming** — HDR you switch by hand stays as you set it until the game ends, and screens you dim get your profile back afterwards.
+- **Settings** — *Apply* no longer undoes what you changed from the tray, and finishing the Auto-Brightness setup keeps your other edits waiting for OK or Cancel.
+- **Mouse buttons** — Mouse 4 or 5 bound in BrightRaider no longer sends your browser back.
+- **Switching games** — going straight from one game to another lets go of the first one properly.
 - **Starting it twice** — with an older version still running you're told how to exit it; the same version opens its settings.
 
 ## 💶 Pro and modules

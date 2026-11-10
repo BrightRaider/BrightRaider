@@ -60,7 +60,12 @@
     ranges that touch give the right profile.
   - Colours go back on the right screen; G-SYNC / FreeSync Undo says when the
     driver didn't answer; AMD profiles land after a switch.
-  - Map Scanner timers no longer run late.
+  - Map Scanner timers no longer run late; the cursor comes back after a scan.
+  - HDR switched by hand stays until the game ends; dimmed screens get the
+    profile back.
+  - Apply keeps what the tray changed; Mouse 4/5 bound in BrightRaider no
+    longer send the browser back; one game straight to another releases the
+    first.
   - Started twice: an older version running is named, the same version opens
     its settings.
 
