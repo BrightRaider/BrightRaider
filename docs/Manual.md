@@ -343,8 +343,8 @@ Alt-Tab out*.
 ### Mute Teammates (Pro)
 
 One key mutes or unmutes your voice chat while you play. Bind it on the
-*Audio* page (*Mute teammates key*); the apps it silences are in the list right
-below it. New installs start with Discord, TeamSpeak 3 and the new TeamSpeak,
+*Audio* page (*Mute teammates key*); the apps it silences are in the list under
+*Audio → Advanced*. New installs start with Discord, TeamSpeak 3 and the new TeamSpeak,
 Mumble, Teams and Zoom in it; **+ Add app** picks any running program,
 **Remove** takes one out, and **Add the usual** puts the usual ones back. Apps that are not running are skipped. Unbound
 by default. Only the listed apps are touched, every instance of them; this is
@@ -560,8 +560,8 @@ once more, and every start finds newly installed games. *Not now* keeps it off.
 
 ### PC check (Free) — new in V1.5
 
-*App & License → PC check* shows Windows settings that change how your games
-play or sound, each with how it stands now:
+*App & License → PC check* (click it to unfold) shows Windows settings that
+change how your games play or sound, each with how it stands now:
 
 - **Calls turn the game down** — Windows lowers other sound by 80 % while a
   Discord or Teams call runs. *Set it* chooses *Do nothing*.
@@ -999,7 +999,7 @@ when you Alt-Tab out*.
 
 Eine Taste schaltet deinen Voice-Chat während des Spiels stumm und wieder laut.
 Belegen auf der Seite *Audio* (*Mute teammates key*); welche Apps stumm
-geschaltet werden, steht direkt darunter in der Liste. Neuinstallationen starten
+geschaltet werden, steht in der Liste unter *Audio → Advanced*. Neuinstallationen starten
 mit Discord, TeamSpeak 3 und dem neuen TeamSpeak, Mumble, Teams und Zoom;
 **+ Add app** wählt ein laufendes Programm, **Remove** nimmt eines heraus,
 **Add the usual** stellt die üblichen wieder her. Apps, die nicht laufen, werden übersprungen. Standardmäßig nicht belegt.
@@ -1221,8 +1221,8 @@ Start werden neu installierte Spiele gefunden. *Not now* lässt es aus.
 
 ### PC-Check (Kostenlos) — neu in V1.5
 
-*App & License → PC check* zeigt Windows-Einstellungen, die verändern, wie deine
-Spiele laufen oder klingen, jede mit ihrem aktuellen Stand:
+*App & License → PC check* (zum Aufklappen anklicken) zeigt Windows-Einstellungen,
+die verändern, wie deine Spiele laufen oder klingen, jede mit ihrem aktuellen Stand:
 
 - **Calls turn the game down** — Windows senkt anderen Ton um 80 %, solange ein
   Discord- oder Teams-Anruf läuft. *Set it* wählt *Nichts unternehmen*.
