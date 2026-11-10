@@ -273,9 +273,9 @@ setup…* → Keyboard.
    page, or tray → **Enter License…**
 4. Paste your key — Pro unlocks instantly and is saved locally; a short welcome
    shows what is now yours, each tool with a way straight to its page
-5. **Moving to a new PC?** Use *App & License → Deactivate on this PC* to free
-   your activation slot yourself, then activate on the new machine — no support
-   ticket needed.
+5. **One key, one PC.** Your key is for your own PC. Moving to a new one? Use
+   *App & License → Deactivate on this PC*, then activate on the new machine —
+   no support ticket needed. Reinstalled Windows? Just enter your key again.
 6. **Upgrade: All Modules** — activate your Pro key first, then the upgrade key
    the same way. Both stay on this PC; deactivating Pro frees the upgrade too.
 
@@ -925,9 +925,10 @@ setup…* → Keyboard.
 4. Schlüssel einfügen — Pro ist sofort freigeschaltet und lokal gespeichert; ein
    kurzes Willkommen zeigt, was jetzt dir gehört, jedes Werkzeug mit einem Weg
    direkt zu seiner Seite
-5. **Neuer PC?** Über *App & License → Deactivate on this PC* gibst du
-   deinen Aktivierungs-Slot selbst frei und aktivierst dann am neuen Gerät — kein
-   Support-Ticket nötig.
+5. **Ein Schlüssel, ein PC.** Dein Schlüssel ist für deinen eigenen PC. Neuer PC?
+   Über *App & License → Deactivate on this PC* gibst du ihn frei und aktivierst
+   dann am neuen Gerät — kein Support-Ticket nötig. Windows neu installiert? Gib
+   deinen Schlüssel einfach wieder ein.
 6. **Upgrade: All Modules** — erst den Pro-Schlüssel aktivieren, dann den
    Upgrade-Schlüssel genauso. Beide bleiben auf diesem PC; wer Pro deaktiviert,
    gibt das Upgrade mit frei.
