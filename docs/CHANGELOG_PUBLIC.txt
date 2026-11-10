@@ -41,6 +41,29 @@
   - Arc Raiders module updated: the five trinkets of the latest patch, more
     tiles of a real stash recognised.
 
+  Fixed
+  - Module keys, the Footstep Booster and per-game Autorun work with Switch
+    automatically off (#95, thanks @Josh987X).
+  - Autoscrapper: every tile read again right before it is touched, items
+    marked with the eye and stacks that can't be counted stay, Esc or leaving
+    the game stops the reading, rules changed in the review count at once,
+    works on a second screen.
+  - Off is off: no colours, FPS limit, cursor lock or key guards while
+    BrightRaider is switched off.
+  - Footstep Booster finds late or moved game sound; a crash no longer leaves
+    the game quieter.
+  - Autorun on F stays; keys held through an Alt-Tab, quick second presses and
+    one key with different modifiers behave.
+  - Setup shows your own keys and clicking through changes nothing; Reset keeps
+    a module on; Reset all covers every profile and game.
+  - Auto-Brightness set up on the game's screen and over the profiles in use;
+    ranges that touch give the right profile.
+  - Colours go back on the right screen; G-SYNC / FreeSync Undo says when the
+    driver didn't answer; AMD profiles land after a switch.
+  - Map Scanner timers no longer run late.
+  - Started twice: an older version running is named, the same version opens
+    its settings.
+
   Pro and modules
   - Pro (the app) EUR 5.99, Pro + All Modules EUR 7.99, Upgrade: All Modules
     for Pro owners EUR 2.99.

@@ -49,6 +49,19 @@ Adding a game used to mean starting it first. Now BrightRaider can look for the 
 - **Switched on from the start** — the setup now offers the Arc Raiders module switched on; switch it off if you don't play it.
 - **Arc Raiders module updated** — knows the five trinkets of the latest patch (Dead Flowers, Fancy Plate, Mask Fragment, Railway Lantern, Rock Salt) and recognises more tiles of a real stash.
 
+## 🔧 Fixed
+
+- **Keys work with *Switch automatically* off** — QuickSelect, QuickSave, the Map Scanner and Autoscrapper keys, the Footstep Booster and per-game Autorun all follow the game again (#95, thanks @Josh987X).
+- **The Autoscrapper is more careful with your items** — every tile is read once more right before it is touched, items you marked with the eye stay, a stack whose count can't be read stays, and a page with things to scrap and to sell is done one after the other. Esc or leaving the game stops the reading too, and rules you change in the review count from the next press. It also works with the game on your second screen.
+- **Off is off** — with BrightRaider switched off, an Alt-Tab no longer brings colours or the FPS limit back, and the cursor lock and the key guards end with it.
+- **Footstep Booster** — finds a game whose sound starts late or moves to another device, and a crash no longer leaves the game quieter.
+- **Keys** — Autorun on F stays on F, a key held through an Alt-Tab no longer eats the next press, a quick second press no longer counts as a long one, and the same key with different modifiers works for two things.
+- **Setup and settings** — the setup shows your own keys and clicking through it changes nothing, *Reset* on a module page keeps the module on with its own defaults, *Reset all* covers every profile and game, and text fields take spaces again.
+- **Auto-Brightness** — the ranges are set up on the screen your game is on and spread over the profiles you use, and ranges that touch now give the right profile.
+- **Colours and the driver** — colours go back on the right screen after you pick another one, *Undo* of the G-SYNC / FreeSync setup says so when the driver didn't answer, and a screen plugged in while BrightRaider runs gets its colours back. AMD: profiles land after a switch.
+- **Map Scanner** — the timers no longer run late during a long raid.
+- **Starting it twice** — with an older version still running you're told how to exit it; the same version opens its settings.
+
 ## 💶 Pro and modules
 
 <!-- RC ONLY (user 28.10.: prices in the RC only "from the stable"). At the stable release, replace the next line with: From V1.5 there are two ways to get Pro: -->

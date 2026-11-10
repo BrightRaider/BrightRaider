@@ -66,8 +66,8 @@ QuickSave can drag items between any of these positions:
 
 When **Back and forth** is ticked for a preset:
 
-- **First press** → drags From → To (e.g. Slot 3 → P1)
-- **Second press** → drags To → From (e.g. P1 → Slot 3)
+- **First press after BrightRaider starts** → drags To → From (e.g. P1 → Slot 3)
+- **Second press** → drags From → To (e.g. Slot 3 → P1), and so on, back and forth
 
 This lets you store and retrieve the same item with the same key.
 
@@ -130,7 +130,7 @@ A: This is a known behavior of the Unreal Engine Slate UI system used by Arc Rai
 A: Make sure **Opens inventory** and **Closes it** are both ticked (*All columns*), and the **Inventory key** (*Advanced*) is set to the correct key.
 
 **Q: I want to store an item and retrieve it with the same key.**  
-A: Tick **Back and forth** for that preset. First press stores, second press retrieves.
+A: Tick **Back and forth** for that preset. Each press goes the other way; the first one after a start goes To → From.
 
 **Q: Can I bind a mouse button or mouse wheel?**  
 A: Yes. In the preset trigger bind, press **MB3** (middle click), **MB4**, **MB5**, or **scroll the wheel** up or down.
