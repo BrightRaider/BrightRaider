@@ -66,6 +66,9 @@
   - Apply keeps what the tray changed; Mouse 4/5 bound in BrightRaider no
     longer send the browser back; one game straight to another releases the
     first.
+  - App & License and Audio fit without scrolling: the PC check folds, the
+    voice chat apps are under Audio > Advanced.
+  - The language choice is gone until German texts exist.
   - Started twice: an older version running is named, the same version opens
     its settings.
 

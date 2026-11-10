@@ -41,6 +41,7 @@ The table **Your rules** on the Autoscrapper page is the list of everything Brig
 
 **"Keep 200 / scrap"** means 200 stay and everything above that is scrapped.
 
+- **A stack whose number cannot be read stays** — it is never counted as one item.
 - **Only whole stacks are touched.** The game cannot act on part of a stack, so when the number cannot be hit exactly, one stack too many stays — never one too few.
 - **A category row counts per item**, not across the category: *All Recyclable — keep 10* keeps ten of each.
 - **A row for a single item always wins** over the category it belongs to.
@@ -66,7 +67,7 @@ After the scan you get your stash as a list, **in the same order as in the game*
 - **Enter / Run it** carries out the list. **Esc / Cancel** changes nothing.
 - **Keep everything** sets every row to *leave alone* in one click.
 - **What you set here is saved as rules.** The second run needs no editing at all.
-- To **stop a run** once it has started, hold **Esc**.
+- To **stop a run** once it has started, press **Esc** or leave the game (Alt-Tab): it stops before the next click.
 
 ### Running without the review
 

@@ -563,8 +563,8 @@ once more, and every start finds newly installed games. *Not now* keeps it off.
 *App & License → PC check* (click it to unfold) shows Windows settings that
 change how your games play or sound, each with how it stands now:
 
-- **Calls turn the game down** — Windows lowers other sound by 80 % while a
-  Discord or Teams call runs. *Set it* chooses *Do nothing*.
+- **Calls turn the game down** — Windows lowers other sound (by 80 % unless
+  you changed it) while a Discord or Teams call runs. *Set it* chooses *Do nothing*.
 - **Enhance pointer precision** — mouse acceleration: fast movements go further
   than slow ones. Games with raw input ignore it; menus and many other games
   don't.
@@ -1224,8 +1224,8 @@ Start werden neu installierte Spiele gefunden. *Not now* lässt es aus.
 *App & License → PC check* (zum Aufklappen anklicken) zeigt Windows-Einstellungen,
 die verändern, wie deine Spiele laufen oder klingen, jede mit ihrem aktuellen Stand:
 
-- **Calls turn the game down** — Windows senkt anderen Ton um 80 %, solange ein
-  Discord- oder Teams-Anruf läuft. *Set it* wählt *Nichts unternehmen*.
+- **Calls turn the game down** — Windows senkt anderen Ton (ohne Änderung um
+  80 %), solange ein Discord- oder Teams-Anruf läuft. *Set it* wählt *Nichts unternehmen*.
 - **Enhance pointer precision** — Mausbeschleunigung: schnelle Bewegungen gehen
   weiter als langsame. Spiele mit Raw Input ignorieren sie, Menüs und viele
   andere Spiele nicht.

@@ -25,7 +25,7 @@ Adding a game used to mean starting it first. Now BrightRaider can look for the 
 
 *App & License → PC check* shows the Windows settings that change how your games play or sound — each with how it stands now and what it does:
 
-- **Calls turn the game down** — Windows lowers your game by 80 % during a Discord or Teams call. One click sets it to *Do nothing*.
+- **Calls turn the game down** — Windows turns your game down during a Discord or Teams call (by 80 % unless you changed it). One click sets it to *Do nothing*.
 - **Enhance pointer precision** — fast movements go further than slow ones. Games with raw input ignore it; menus and many other games don't.
 - **Game Bar background recording** — keeps your video encoder busy all the time.
 - **Xbox button opens Game Bar** — a controller press pops an overlay over your game.
@@ -64,6 +64,8 @@ Adding a game used to mean starting it first. Now BrightRaider can look for the 
 - **Settings** — *Apply* no longer undoes what you changed from the tray, and finishing the Auto-Brightness setup keeps your other edits waiting for OK or Cancel.
 - **Mouse buttons** — Mouse 4 or 5 bound in BrightRaider no longer sends your browser back.
 - **Switching games** — going straight from one game to another lets go of the first one properly.
+- **Tidier settings** — *App & License* and *Audio* fit without scrolling: the PC check folds open with one click, and the voice chat apps for *Mute teammates* are under *Audio → Advanced*.
+- **No language choice for now** — the settings offered German without having it; BrightRaider is in English until the German texts are done.
 - **Starting it twice** — with an older version still running you're told how to exit it; the same version opens its settings.
 
 ## 💶 Pro and modules
