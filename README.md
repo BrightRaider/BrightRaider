@@ -9,11 +9,11 @@ One EXE under 6 MB, nothing to install, ready 0.2 s after you start it. Works wi
 ![Windows](https://img.shields.io/badge/Windows-10%2F11-blue) ![NVIDIA](https://img.shields.io/badge/NVIDIA-supported-green) ![AMD](https://img.shields.io/badge/AMD-supported-red)
 [![Downloads](https://img.shields.io/github/downloads/BrightRaider/BrightRaider/total?label=Downloads&color=brightgreen)](https://github.com/BrightRaider/BrightRaider/releases)
 
-**[⬇ Download](../../releases/latest)** · **[🌐 Website](https://brightraider.github.io/BrightRaider/)** · **[⭐ Get Pro — €5.49 once](https://brightraider.lemonsqueezy.com/checkout/buy/9b93d8c0-262f-43a4-bd41-167557efb156)** · 🇩🇪 [Deutsch](#deutsch)
+**[⬇ Download](https://gitlab.com/BrightRaider/BrightRaider/-/releases/permalink/latest)** · **[🌐 Website](https://brightraider.gitlab.io/BrightRaider/)** · **[⭐ Get Pro — €5.49 once](https://brightraider.lemonsqueezy.com/checkout/buy/9b93d8c0-262f-43a4-bd41-167557efb156)** · 🇩🇪 [Deutsch](#deutsch)
 
 ## 🆕 What's new in V1.4
 
-**Back to light:** ready in 0.2 s, 24 MB in the tray, 14 MB on disk. A setup that walks you through, a new settings window with a guide beside every page, the G-SYNC / FreeSync setup the Blur Busters way, **updates in one click**, the Windows key blocked in games, your microphone on one key — and modules that download and update by themselves. [Release notes](https://github.com/BrightRaider/BrightRaider/releases/tag/v1.4.0) · [Changelog](docs/CHANGELOG_PUBLIC.txt)
+**Back to light:** ready in 0.2 s, 24 MB in the tray, 14 MB on disk. A setup that walks you through, a new settings window with a guide beside every page, the G-SYNC / FreeSync setup the Blur Busters way, **updates in one click**, the Windows key blocked in games, your microphone on one key — and modules that download and update by themselves. [Release notes](https://gitlab.com/BrightRaider/BrightRaider/-/releases/v1.4.0) · [Changelog](docs/CHANGELOG_PUBLIC.txt)
 
 ## Before / After
 
@@ -161,7 +161,7 @@ On Free, profiles 1–3 switch as they are; for your own colours per game, use *
 
 ## Get started
 
-1. **[Download](../../releases/latest)** `BrightRaider.exe` and start it — no installation.
+1. **[Download](https://gitlab.com/BrightRaider/BrightRaider/-/releases/permalink/latest)** `BrightRaider-1.4.0.zip`, unpack it anywhere and start `BrightRaider.exe` — no installation. The Arc Raiders module is in the ZIP too (folder `plugins` next to the EXE). Also on [GitHub](https://github.com/BrightRaider/BrightRaider/releases/latest).
 2. The setup walks you through: keyboard, brightness, your games, FPS, sound, crosshair, notifications, modules.
 3. Press a profile key — the brightness switches at once, even in fullscreen.
 4. **Pro:** buy a key at **[Lemon Squeezy (€5.49)](https://brightraider.lemonsqueezy.com/checkout/buy/9b93d8c0-262f-43a4-bd41-167557efb156)**, then *Settings → App & License → Activate Pro license…* and paste it. No subscription; internet once for activation, offline after that.
@@ -306,11 +306,11 @@ BrightRaider ist ein kleines Windows-Tray-Tool, das Helligkeit, Kontrast und Dig
 
 Eine EXE unter 6 MB, nichts zu installieren, 0,2 s nach dem Start bereit. Für jede Tastatur — mit Numpad, ohne Numpad oder ganz selbst belegt.
 
-**[⬇ Download](../../releases/latest)** · **[🌐 Website](https://brightraider.github.io/BrightRaider/)** · **[⭐ Pro — 5,49 € einmalig](https://brightraider.lemonsqueezy.com/checkout/buy/9b93d8c0-262f-43a4-bd41-167557efb156)**
+**[⬇ Download](https://gitlab.com/BrightRaider/BrightRaider/-/releases/permalink/latest)** · **[🌐 Website](https://brightraider.gitlab.io/BrightRaider/)** · **[⭐ Pro — 5,49 € einmalig](https://brightraider.lemonsqueezy.com/checkout/buy/9b93d8c0-262f-43a4-bd41-167557efb156)**
 
 ### 🆕 Neu in V1.4
 
-**Wieder leicht:** in 0,2 s bereit, 24 MB im Tray, 14 MB auf der Platte. Ein Assistent, der durch alles führt, ein neues Einstellungsfenster mit einer Anleitung neben jeder Seite, G-SYNC / FreeSync nach Blur Busters, **Updates mit einem Klick**, die Windows-Taste im Spiel gesperrt, das Mikrofon auf einer Taste — und Module, die sich selbst laden und aktualisieren. [Release Notes](https://github.com/BrightRaider/BrightRaider/releases/tag/v1.4.0) · [Changelog](docs/CHANGELOG_PUBLIC.txt)
+**Wieder leicht:** in 0,2 s bereit, 24 MB im Tray, 14 MB auf der Platte. Ein Assistent, der durch alles führt, ein neues Einstellungsfenster mit einer Anleitung neben jeder Seite, G-SYNC / FreeSync nach Blur Busters, **Updates mit einem Klick**, die Windows-Taste im Spiel gesperrt, das Mikrofon auf einer Taste — und Module, die sich selbst laden und aktualisieren. [Release Notes](https://gitlab.com/BrightRaider/BrightRaider/-/releases/v1.4.0) · [Changelog](docs/CHANGELOG_PUBLIC.txt)
 
 ### Warum BrightRaider?
 
@@ -355,7 +355,7 @@ Die Tasten des Arc-Moduls stehen [beim Modul](docs/modules/arc-raiders/README.md
 
 ### Loslegen
 
-1. **[Herunterladen](../../releases/latest)**, `BrightRaider.exe` starten — keine Installation.
+1. **[Herunterladen](https://gitlab.com/BrightRaider/BrightRaider/-/releases/permalink/latest)**: `BrightRaider-1.4.0.zip` irgendwo entpacken, `BrightRaider.exe` starten — keine Installation. Das Arc-Raiders-Modul ist mit in der ZIP (Ordner `plugins` neben der EXE). Auch auf [GitHub](https://github.com/BrightRaider/BrightRaider/releases/latest).
 2. Der Assistent führt durch alles: Tastatur, Helligkeit, deine Spiele, FPS, Sound, Fadenkreuz, Meldungen, Module.
 3. **Pro:** Schlüssel bei **[Lemon Squeezy (5,49 €)](https://brightraider.lemonsqueezy.com/checkout/buy/9b93d8c0-262f-43a4-bd41-167557efb156)** kaufen, dann *Settings → App & License → Activate Pro license…*. Kein Abo; Internet einmal zur Aktivierung.
 
