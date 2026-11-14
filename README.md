@@ -161,7 +161,7 @@ On Free, profiles 1–3 switch as they are; for your own colours per game, use *
 
 ## Get started
 
-1. **[Download](https://gitlab.com/BrightRaider/BrightRaider/-/releases/permalink/latest)** `BrightRaider-1.4.0.zip`, unpack it anywhere and start `BrightRaider.exe` — no installation. The Arc Raiders module is in the ZIP too (folder `plugins` next to the EXE). Also on [GitHub](https://github.com/BrightRaider/BrightRaider/releases/latest).
+1. **[Download](https://gitlab.com/BrightRaider/BrightRaider/-/releases/permalink/latest)** `BrightRaider-1.4.0.zip`, unpack it anywhere and start `BrightRaider.exe` — no installation. The Arc Raiders module is in the ZIP too (folder `plugins` next to the EXE). Also on [GitHub](https://github.com/BrightRaider/BrightRaider/releases/latest). Only took `arc_raiders.dll`? Put it in a folder `plugins` next to `BrightRaider.exe` and restart BrightRaider.
 2. The setup walks you through: keyboard, brightness, your games, FPS, sound, crosshair, notifications, modules.
 3. Press a profile key — the brightness switches at once, even in fullscreen.
 4. **Pro:** buy a key at **[Lemon Squeezy (€5.49)](https://brightraider.lemonsqueezy.com/checkout/buy/9b93d8c0-262f-43a4-bd41-167557efb156)**, then *Settings → App & License → Activate Pro license…* and paste it. No subscription; internet once for activation, offline after that.
@@ -355,7 +355,7 @@ Die Tasten des Arc-Moduls stehen [beim Modul](docs/modules/arc-raiders/README.md
 
 ### Loslegen
 
-1. **[Herunterladen](https://gitlab.com/BrightRaider/BrightRaider/-/releases/permalink/latest)**: `BrightRaider-1.4.0.zip` irgendwo entpacken, `BrightRaider.exe` starten — keine Installation. Das Arc-Raiders-Modul ist mit in der ZIP (Ordner `plugins` neben der EXE). Auch auf [GitHub](https://github.com/BrightRaider/BrightRaider/releases/latest).
+1. **[Herunterladen](https://gitlab.com/BrightRaider/BrightRaider/-/releases/permalink/latest)**: `BrightRaider-1.4.0.zip` irgendwo entpacken, `BrightRaider.exe` starten — keine Installation. Das Arc-Raiders-Modul ist mit in der ZIP (Ordner `plugins` neben der EXE). Auch auf [GitHub](https://github.com/BrightRaider/BrightRaider/releases/latest). Nur `arc_raiders.dll` geladen? In einen Ordner `plugins` neben `BrightRaider.exe` legen und BrightRaider neu starten.
 2. Der Assistent führt durch alles: Tastatur, Helligkeit, deine Spiele, FPS, Sound, Fadenkreuz, Meldungen, Module.
 3. **Pro:** Schlüssel bei **[Lemon Squeezy (5,49 €)](https://brightraider.lemonsqueezy.com/checkout/buy/9b93d8c0-262f-43a4-bd41-167557efb156)** kaufen, dann *Settings → App & License → Activate Pro license…*. Kein Abo; Internet einmal zur Aktivierung.
 
