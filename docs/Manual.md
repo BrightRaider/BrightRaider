@@ -576,6 +576,14 @@ change how your games play or sound, each with how it stands now:
 - **Hardware-accelerated GPU scheduling** — needed for frame generation
   (DLSS 3). Changing it takes administrator rights and a restart, so the button
   opens Windows' page.
+- **Resizable BAR** — on, the processor reaches all of the graphics memory at
+  once; some games run faster with it, the graphics driver picks which. It is
+  switched on in the BIOS (Resizable BAR and Above 4G Decoding; AMD: Smart
+  Access Memory), so it is only shown.
+- **Graphics card slot** — how many PCIe lanes the card uses, and whether that
+  is all it can (x8 instead of x16 often means the wrong slot, a riser cable or
+  lanes shared with an SSD). The speed drops while the card idles — that is
+  normal, so only the lanes count.
 - **Windows Update active hours** — outside them Windows may restart for an
   update, also during your evening game. The button opens Windows' page.
 - **Do not disturb while playing** — Windows can hold back notifications while
@@ -1239,6 +1247,14 @@ die verändern, wie deine Spiele laufen oder klingen, jede mit ihrem aktuellen S
 - **Hardware-accelerated GPU scheduling** — nötig für Frame Generation
   (DLSS 3). Zum Ändern braucht es Administratorrechte und einen Neustart, darum
   öffnet der Knopf die Seite von Windows.
+- **Resizable BAR** — an, erreicht der Prozessor den ganzen Grafikspeicher auf
+  einmal; manche Spiele laufen damit schneller, welche, wählt der
+  Grafiktreiber. Eingeschaltet wird es im BIOS (Resizable BAR und Above 4G
+  Decoding; AMD: Smart Access Memory), darum wird es nur gezeigt.
+- **Graphics card slot** — wie viele PCIe-Lanes die Karte nutzt und ob das
+  alle sind, die sie kann (x8 statt x16 heißt oft: falscher Steckplatz,
+  Riser-Kabel oder Lanes mit einer SSD geteilt). Im Leerlauf sinkt das Tempo —
+  das ist normal, darum zählen nur die Lanes.
 - **Windows Update active hours** — außerhalb davon darf Windows für ein Update
   neu starten, auch während deines Abendspiels. Der Knopf öffnet die Seite von
   Windows.

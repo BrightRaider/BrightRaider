@@ -30,6 +30,7 @@ Adding a game used to mean starting it first. Now BrightRaider can look for the 
 - **Game Bar background recording** — keeps your video encoder busy all the time.
 - **Xbox button opens Game Bar** — a controller press pops an overlay over your game.
 - **Game Mode** — holds back updates and background work while you play.
+- **Resizable BAR** and the **graphics card slot** — whether the processor reaches all of the graphics memory at once, and whether the card uses every PCIe lane it can (x8 instead of x16 often means the wrong slot). Set in the BIOS or by the slot, so only shown.
 - **GPU scheduling**, **Windows Update active hours** and **Do not disturb while playing** — shown with Windows' own page to change them.
 
 *Set it* changes one setting; *Put it back* restores exactly what was there, as long as nobody changed it since. Nothing is sold as a speed-up here — only settings with a real, known effect.
