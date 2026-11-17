@@ -15,7 +15,7 @@ V1.4 made BrightRaider light again. **V1.5 looks at the rest of your PC**: it fi
 | 👀 **Who took your game away?** — a window that jumps over your game is named | ⚡ Free |
 | 🔇 **Started muted?** — a short note when your game comes up without sound | ⚡ Free |
 | 📺 **Hz check** — told when your screen runs below the refresh rate it can do | 🔓 Pro |
-| 🎮 **Arc Raiders module updated** — the items of the latest patch | 🔓 Pro + All Modules |
+| 🎮 **Arc Raiders module updated** — ready for Arc's update 2.6.0, Cold Snap on the map, the items of the latest patch | 🔓 Pro + All Modules |
 
 ## 🔎 Find my games
 
@@ -49,6 +49,8 @@ Adding a game used to mean starting it first. Now BrightRaider can look for the 
 
 - **Switched on from the start** — the setup now offers the Arc Raiders module switched on; switch it off if you don't play it.
 - **Arc Raiders module updated** — knows the five trinkets of the latest patch (Dead Flowers, Fancy Plate, Mask Fragment, Railway Lantern, Rock Salt) and recognises more tiles of a real stash.
+- **Ready for Arc's update 2.6.0** — the Autoscrapper scrolls through your stash again (#104, thanks @mtterry). On V1.4 this module update comes on its own already: the tray offers *Install Arc Raiders …*.
+- **Cold Snap** — the Map Scanner recognises the new map condition and shows its name.
 
 ## 🔧 Fixed
 
@@ -60,7 +62,7 @@ Adding a game used to mean starting it first. Now BrightRaider can look for the 
 - **Setup and settings** — the setup shows your own keys and clicking through it changes nothing, *Reset* on a module page keeps the module on with its own defaults, *Reset all* covers every profile and game, and text fields take spaces again.
 - **Auto-Brightness** — the ranges are set up on the screen your game is on and spread over the profiles you use, and ranges that touch now give the right profile.
 - **Colours and the driver** — colours go back on the right screen after you pick another one, *Undo* of the G-SYNC / FreeSync setup says so when the driver didn't answer, and a screen plugged in while BrightRaider runs gets its colours back. AMD: profiles land after a switch.
-- **Map Scanner** — the timers no longer run late during a long raid, and the cursor is back where it was after a scan.
+- **Map Scanner** — the timers no longer run late during a long raid, the cursor is back where it was after a scan, and Blue Gate's Warehouse no longer shows a few seconds off when a hatch icon sits on its timer.
 - **HDR and dimming** — HDR you switch by hand stays as you set it until the game ends, and screens you dim get your profile back afterwards.
 - **Settings** — *Apply* no longer undoes what you changed from the tray, and finishing the Auto-Brightness setup keeps your other edits waiting for OK or Cancel.
 - **Mouse buttons** — Mouse 4 or 5 bound in BrightRaider no longer sends your browser back.
@@ -91,5 +93,7 @@ Prices only go up with big steps, and never down: the next one comes with Helldi
 ---
 
 **Download `BrightRaider.exe` and double-click it** — or, with V1.4, take it from the tray: *Update*. Unsigned single EXE — if SmartScreen flags it, choose **More info → Run anyway** (known false positive).
+
+**Also on GitLab:** every release is on [brightraider.gitlab.io/BrightRaider](https://brightraider.gitlab.io/BrightRaider/) too. From V1.5, updates, modules and the links in the app go there by themselves when GitHub can't be reached.
 
 <!-- TODO at the RC: SHA-256 of BrightRaider.exe and arc_raiders.dll, VirusTotal and Microsoft results, as in V1.4. -->

@@ -122,7 +122,8 @@ the number of open evacuation points: **Night Raid** (2 points, hatches closed),
 **Electromagnetic Storm** (3 points, hatches closed), **Husk Graveyard**,
 **Locked Gate**, **Uncovered Caches**, and **Hidden Bunker** (Spaceport — 3
 points, hatches closed), and the **ARC Frigate** event (all evac points open).
-The condition name appears in the overlay.
+The condition name appears in the overlay, for the others too (**Cold Snap**,
+Hurricane, Harvester, ...).
 
 **Your own names for the exits** (new in V1.4): *Advanced: your own names for
 the exits* lists every exit of every map. Type what you call it — a landmark, a

@@ -42,6 +42,10 @@
   - The setup offers the Arc Raiders module switched on.
   - Arc Raiders module updated: the five trinkets of the latest patch, more
     tiles of a real stash recognised.
+  - Ready for Arc's update 2.6.0: the Autoscrapper scrolls through the stash
+    again (#104, thanks @mtterry). V1.4 gets this module update from the
+    tray already.
+  - Map Scanner: recognises the Cold Snap map condition.
 
   Fixed
   - Module keys, the Footstep Booster and per-game Autorun work with Switch
@@ -62,7 +66,8 @@
     ranges that touch give the right profile.
   - Colours go back on the right screen; G-SYNC / FreeSync Undo says when the
     driver didn't answer; AMD profiles land after a switch.
-  - Map Scanner timers no longer run late; the cursor comes back after a scan.
+  - Map Scanner timers no longer run late; the cursor comes back after a scan;
+    Blue Gate's Warehouse no longer reads a few seconds off under a hatch icon.
   - HDR switched by hand stays until the game ends; dimmed screens get the
     profile back.
   - Apply keeps what the tray changed; Mouse 4/5 bound in BrightRaider no
@@ -73,6 +78,8 @@
   - The language choice is gone until German texts exist.
   - Started twice: an older version running is named, the same version opens
     its settings.
+  - When GitHub can't be reached, updates, modules and the links in the app
+    come from GitLab (brightraider.gitlab.io/BrightRaider).
 
   Pro and modules
   - Pro (the app) EUR 5.99, Pro + All Modules EUR 7.99, Upgrade: All Modules
