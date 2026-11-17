@@ -54,7 +54,7 @@ Adding a game used to mean starting it first. Now BrightRaider can look for the 
 
 ## 🔧 Fixed
 
-- **Keys work with *Switch automatically* off** — QuickSelect, QuickSave, the Map Scanner and Autoscrapper keys, the Footstep Booster and per-game Autorun all follow the game again (#95, thanks @Josh987X).
+- **Keys work with *Switch automatically* off** — QuickSelect, QuickSave, the Map Scanner and Autoscrapper keys, the Footstep Booster and per-game Autorun all follow the game again (#95, thanks @shuA987).
 - **The Autoscrapper is more careful with your items** — every tile is read once more right before it is touched, items you marked with the eye stay, a stack whose count can't be read stays, and a page with things to scrap and to sell is done one after the other. Esc or leaving the game stops the reading too, and rules you change in the review count from the next press. It also works with the game on your second screen.
 - **Off is off** — with BrightRaider switched off, an Alt-Tab no longer brings colours or the FPS limit back, and the cursor lock and the key guards end with it.
 - **Footstep Booster** — finds a game whose sound starts late or moves to another device, and a crash no longer leaves the game quieter.

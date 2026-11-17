@@ -49,7 +49,7 @@
 
   Fixed
   - Module keys, the Footstep Booster and per-game Autorun work with Switch
-    automatically off (#95, thanks @Josh987X).
+    automatically off (#95, thanks @shuA987).
   - Autoscrapper: every tile read again right before it is touched, items
     marked with the eye and stacks that can't be counted stay, Esc or leaving
     the game stops the reading, rules changed in the review count at once,
