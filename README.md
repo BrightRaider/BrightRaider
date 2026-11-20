@@ -2,16 +2,18 @@
 
 **See enemies in the dark. No alt-tab, no game files modified.**
 
-BrightRaider is a small Windows tray tool that switches brightness, contrast and digital vibrance with a single key — per game, applied the moment your game comes to the front. It works with **any** PC game, and does more than colours: FPS limit, G-SYNC / FreeSync setup, sound, crosshair, autorun. Game-specific tools come as **modules** you switch on only if you play that game — the first one is Arc Raiders (Map Scanner, Autoscrapper, QuickSelect, QuickSave).
+BrightRaider is a small Windows tray tool that switches brightness, contrast and digital vibrance with a single key — per game, applied the moment your game comes to the front. It works with **any** PC game, and does more than colours: FPS limit, G-SYNC / FreeSync setup, sound, crosshair, autorun. More tools come as **modules** you switch on only if you want them — Arc Raiders (Map Scanner, Autoscrapper, QuickSelect, QuickSave), Helldivers 2 (preview), Rewind for clips and Playtime.
 
 One EXE under 6 MB, nothing to install, ready 0.2 s after you start it. Works with any keyboard — numpad, no numpad, or fully custom keys.
 
 ![Windows](https://img.shields.io/badge/Windows-10%2F11-blue) ![NVIDIA](https://img.shields.io/badge/NVIDIA-supported-green) ![AMD](https://img.shields.io/badge/AMD-supported-red)
 [![Downloads](https://img.shields.io/github/downloads/BrightRaider/BrightRaider/total?label=Downloads&color=brightgreen)](https://github.com/BrightRaider/BrightRaider/releases)
 
-**[⬇ Download](../../releases/latest)** · **[🌐 Website](https://brightraider.github.io/BrightRaider/)** · **[⭐ Get Pro + All Modules — €7.99 once](https://brightraider.lemonsqueezy.com/checkout/buy/bf871daf-c96e-44ae-92b1-59ca7c1556d3)** · 🇩🇪 [Deutsch](#deutsch)
+**[⬇ Download](../../releases/latest)** · **[🌐 Website](https://brightraider.github.io/BrightRaider/)** · **[⭐ Get Pro + All Modules — €8.99 once](https://brightraider.lemonsqueezy.com/checkout/buy/bf871daf-c96e-44ae-92b1-59ca7c1556d3)** · 🇩🇪 [Deutsch](#deutsch)
 
 ## 🆕 What's new
+
+**V1.6 — every game:** Rewind keeps the last minutes of your game for a clip on one key, Playtime shows how long you play, Helldivers 2 comes as a preview, Night colours warm up your desktop in the evening, and every game can have its own resolution, refresh rate and borderless window. New modules now find you, and modules keep themselves up to date. [Release notes](https://github.com/BrightRaider/BrightRaider/releases/tag/v1.6.0) · [Changelog](docs/CHANGELOG_PUBLIC.txt)
 
 **V1.5:** finds your installed games, a PC check for the Windows settings that matter in games, no standby and no language switch mid-game, and you see which window took your game away. [Release notes](https://github.com/BrightRaider/BrightRaider/releases/tag/v1.5.0)
 
@@ -135,12 +137,14 @@ BrightRaider's display and colour features work like your NVIDIA or AMD control 
 - **A setup that walks you through**, a **guide beside every settings page**, Ctrl+F finds any setting.
 - **Find my games** in Steam, Epic, GOG, Battle.net, Ubisoft and Riot, and a **PC check** for the Windows settings that matter in games — each set and put back with one click.
 - **Updates in one click** from the tray, signed and checked.
+- **Night colours** — warmer colours on the desktop in the evening, by the sun or by the clock; your game keeps its own colours.
+- **Resolution, refresh rate and borderless window per game** — set when the game comes up, back when it ends.
 - **Your calibration stays safe** — your own colour calibration is saved at the first start and put back on exit, even after a crash.
 - NVIDIA, AMD and Intel · multi-monitor · break reminder · start with Windows.
 
 ### Pro — €5.99 once, for every game
 
-One key unlocks everything below, in every game. **[Pro + All Modules](https://brightraider.lemonsqueezy.com/checkout/buy/bf871daf-c96e-44ae-92b1-59ca7c1556d3) (€7.99)** adds every module too — Arc Raiders now and every one after it. Already Pro? **[Upgrade to all modules](https://brightraider.lemonsqueezy.com/checkout/buy/badff43f-c1cd-49d7-ae15-291c1c36cf2e)** for €2.99. Pro bought before V1.5 keeps every module.
+One key unlocks everything below, in every game. **[Pro + All Modules](https://brightraider.lemonsqueezy.com/checkout/buy/bf871daf-c96e-44ae-92b1-59ca7c1556d3) (€8.99)** adds every module too — Arc Raiders now and every one after it. Already Pro? **[Upgrade to all modules](https://brightraider.lemonsqueezy.com/checkout/buy/badff43f-c1cd-49d7-ae15-291c1c36cf2e)** for €2.99. Pro bought before V1.5 keeps every module.
 
 - **Auto-Brightness** — reads how bright the scene is and blends between your profiles; set up in two clicks. 📖 [Guide](docs/AutoBrightness_Guide.md)
 - **Profile editor + profiles 4–9.**
@@ -152,9 +156,15 @@ One key unlocks everything below, in every game. **[Pro + All Modules](https://b
 - **Autorun** — CapsLock runs for you; sprint, hold or toggle and tap mode per game.
 - **Process Optimizer** — high priority and physical cores only for the game in front.
 
-### Modules — tools for one game
+### Modules — more tools, only if you want them
 
-Switch a module on in the setup or under *Modules*: it downloads by itself, updates on its own, and loads only with BrightRaider's signature. If you don't play that game, you never get it.
+Switch a module on in the setup or under *Modules*: it downloads by itself, updates on its own, and loads only with BrightRaider's signature. A new module shows itself to you once — what it does, whether it's free. If you don't want it, you never get it.
+
+**[Rewind](docs/modules/rewind/README.md)** (in Pro + All Modules) — the last minutes of your game as a clip on Alt+F2, recorded by your graphics card, only your game's sound; a clip list to keep, cut and copy for Discord.
+
+**[Playtime](docs/modules/playtime/README.md)** (free) — how long you play, per game and per day; private on your PC, break reminders and limits if you want them.
+
+**[Helldivers 2](docs/modules/helldivers-2/README.md)** (preview, in Pro + All Modules) — stratagems on a key of your own: one press calls it.
 
 **[Arc Raiders](docs/modules/arc-raiders/README.md)** (8 MB, in Pro + All Modules)
 - **Map Scanner** — hold M on the map: evac timers, map conditions and hatch states as a colour-coded overlay, plus an evac alarm; name the exits yourself. 📖 [Guide](docs/modules/arc-raiders/MapScanner_Guide.md)
@@ -192,7 +202,7 @@ On Free, profiles 1–3 switch as they are; for your own colours per game, use *
 1. **[Download](../../releases/latest)** `BrightRaider.exe` and start it — no installation.
 2. The setup walks you through: keyboard, brightness, your games, FPS, sound, crosshair, notifications, modules.
 3. Press a profile key — the brightness switches at once, even in fullscreen.
-4. **Pro:** buy a key — **[Pro + All Modules (€7.99)](https://brightraider.lemonsqueezy.com/checkout/buy/bf871daf-c96e-44ae-92b1-59ca7c1556d3)** or **[Pro (€5.99)](https://brightraider.lemonsqueezy.com/checkout/buy/dbe250fc-e9da-41fc-9bef-d9a66665931d)** — then *Settings → App & License → Activate Pro license…* and paste it. No subscription; internet once for activation, offline after that.
+4. **Pro:** buy a key — **[Pro + All Modules (€8.99)](https://brightraider.lemonsqueezy.com/checkout/buy/bf871daf-c96e-44ae-92b1-59ca7c1556d3)** or **[Pro (€5.99)](https://brightraider.lemonsqueezy.com/checkout/buy/dbe250fc-e9da-41fc-9bef-d9a66665931d)** — then *Settings → App & License → Activate Pro license…* and paste it. No subscription; internet once for activation, offline after that.
 
 **Coming from an older version?** Download the new EXE — settings, profiles, keys and your Pro key carry over. Keys from V9.x still work; enter them once. One key is for one PC: moving to a new one, deactivate it on the old one first (*App & License → Deactivate on this PC*). Key not arrived, or activation limit reached? See the [known-issues post](https://github.com/BrightRaider/BrightRaider/issues/74).
 
@@ -243,6 +253,7 @@ Every tool that sends input is optional and off until you switch it on. In games
 
 - 📘 **[Manual](docs/Manual.md)** — every feature, English and Deutsch
 - 🧩 **[Arc Raiders module](docs/modules/arc-raiders/README.md)** — its tools, keys, guides and anti-cheat notes
+- 🎬 **[Rewind](docs/modules/rewind/README.md)** · ⏱ **[Playtime](docs/modules/playtime/README.md)** · 🪖 **[Helldivers 2](docs/modules/helldivers-2/README.md)**
 - 🔆 [Auto-Brightness Guide](docs/AutoBrightness_Guide.md) · 🔊 [Footstep Booster Guide](docs/FootstepBooster_Guide.md)
 - 🛡️ [Anti-cheat and antivirus](docs/Safety.md) · 📜 [Changelog](docs/CHANGELOG_PUBLIC.txt)
 
@@ -290,15 +301,17 @@ Found a bug or have an idea? [Open an issue](https://github.com/BrightRaider/Bri
 
 **Feinde im Dunkeln sehen. Kein Alt-Tab, keine Spieldateien verändert.**
 
-BrightRaider ist ein kleines Windows-Tray-Tool, das Helligkeit, Kontrast und Digital Vibrance auf eine Taste legt — pro Spiel, angewendet, sobald dein Spiel vorne ist. Es funktioniert mit **jedem** PC-Spiel und kann mehr als Farben: FPS-Limit, G-SYNC / FreeSync, Sound, Fadenkreuz, Autorun. Werkzeuge für ein einzelnes Spiel kommen als **Module**, die du nur einschaltest, wenn du das Spiel spielst — das erste ist Arc Raiders (Map Scanner, Autoscrapper, QuickSelect, QuickSave).
+BrightRaider ist ein kleines Windows-Tray-Tool, das Helligkeit, Kontrast und Digital Vibrance auf eine Taste legt — pro Spiel, angewendet, sobald dein Spiel vorne ist. Es funktioniert mit **jedem** PC-Spiel und kann mehr als Farben: FPS-Limit, G-SYNC / FreeSync, Sound, Fadenkreuz, Autorun. Weitere Werkzeuge kommen als **Module**, die du nur einschaltest, wenn du sie willst — Arc Raiders (Map Scanner, Autoscrapper, QuickSelect, QuickSave), Helldivers 2 (Vorschau), Rewind für Clips und Playtime.
 
 Eine EXE unter 6 MB, nichts zu installieren, 0,2 s nach dem Start bereit. Für jede Tastatur — mit Numpad, ohne Numpad oder ganz selbst belegt.
 
-**[⬇ Download](../../releases/latest)** · **[🌐 Website](https://brightraider.github.io/BrightRaider/)** · **[⭐ Pro + alle Module — 7,99 € einmalig](https://brightraider.lemonsqueezy.com/checkout/buy/bf871daf-c96e-44ae-92b1-59ca7c1556d3)**
+**[⬇ Download](../../releases/latest)** · **[🌐 Website](https://brightraider.github.io/BrightRaider/)** · **[⭐ Pro + alle Module — 8,99 € einmalig](https://brightraider.lemonsqueezy.com/checkout/buy/bf871daf-c96e-44ae-92b1-59ca7c1556d3)**
 
 ### 🆕 Neu
 
 **V1.5:** findet deine installierten Spiele, ein PC-Check für die Windows-Einstellungen, die im Spiel zählen, kein Standby und kein Sprachwechsel mitten im Spiel, und du siehst, welches Fenster dir das Spiel weggenommen hat. [Release Notes](https://github.com/BrightRaider/BrightRaider/releases/tag/v1.5.0)
+
+**V1.6 — jedes Spiel:** Rewind hält die letzten Minuten deines Spiels für einen Clip auf einer Taste bereit, Playtime zeigt, wie lange du spielst, Helldivers 2 kommt als Vorschau, Night colours machen den Desktop abends wärmer, und jedes Spiel kann seine eigene Auflösung, Bildwiederholrate und ein randloses Fenster haben. Neue Module finden dich jetzt, und Module halten sich selbst aktuell. [Release Notes](https://github.com/BrightRaider/BrightRaider/releases/tag/v1.6.0) · [Changelog](docs/CHANGELOG_PUBLIC.txt)
 
 **V1.4 — wieder leicht:** in 0,2 s bereit, 24 MB im Tray, 14 MB auf der Platte. Ein Assistent, der durch alles führt, ein neues Einstellungsfenster mit einer Anleitung neben jeder Seite, G-SYNC / FreeSync nach Blur Busters, **Updates mit einem Klick**, die Windows-Taste im Spiel gesperrt, das Mikrofon auf einer Taste — und Module, die sich selbst laden und aktualisieren. [Release Notes](https://github.com/BrightRaider/BrightRaider/releases/tag/v1.4.0) · [Changelog](docs/CHANGELOG_PUBLIC.txt)
 
@@ -319,14 +332,19 @@ Die Anzeige- und Farbfunktionen arbeiten wie die Systemsteuerung von NVIDIA oder
 - **Windows-Taste im Spiel gesperrt** · **Maus bleibt auf dem Spielbildschirm** · **Mikrofon auf einer Taste**.
 - **Deine Spiele finden** (Steam, Epic, GOG, Battle.net, Ubisoft, Riot) und ein **PC-Check** für die Windows-Einstellungen, die im Spiel zählen.
 - Jede Taste frei belegbar, doppelt belegte Tasten werden gefunden · Assistent, Anleitung neben jeder Seite, Suche mit Strg+F · **Updates mit einem Klick** · deine Farbkalibrierung bleibt sicher.
+- **Night colours** — abends wärmere Farben auf dem Desktop, nach der Sonne oder nach Uhrzeit; dein Spiel behält seine eigenen Farben.
+- **Auflösung, Bildwiederholrate und randloses Fenster pro Spiel** — gesetzt, wenn das Spiel startet, zurück, wenn es endet.
 
-**Pro — 5,99 € einmalig, für jedes Spiel** · **[Pro + alle Module](https://brightraider.lemonsqueezy.com/checkout/buy/bf871daf-c96e-44ae-92b1-59ca7c1556d3) (7,99 €)** bringt dazu jedes Modul, auch die späteren · schon Pro? **[Upgrade](https://brightraider.lemonsqueezy.com/checkout/buy/badff43f-c1cd-49d7-ae15-291c1c36cf2e)** für 2,99 € · Pro, gekauft vor V1.5, behält alle Module.
+**Pro — 5,99 € einmalig, für jedes Spiel** · **[Pro + alle Module](https://brightraider.lemonsqueezy.com/checkout/buy/bf871daf-c96e-44ae-92b1-59ca7c1556d3) (8,99 €)** bringt dazu jedes Modul, auch die späteren · schon Pro? **[Upgrade](https://brightraider.lemonsqueezy.com/checkout/buy/badff43f-c1cd-49d7-ae15-291c1c36cf2e)** für 2,99 € · Pro, gekauft vor V1.5, behält alle Module.
 - **Auto-Helligkeit**, **Profil-Editor und Profile 4–9**.
 - **Footstep Booster**, **nur das Spiel stumm** (tippen: stumm, halten: leiser), **Mitspieler stumm**, **Lautsprecher ↔ Headset** auf einer Taste.
 - **Fadenkreuz** pro Spiel, **Autorun**, **Prozess-Optimierer**.
 
 **Module** — einschalten im Assistenten oder unter *Modules*; sie laden sich selbst und aktualisieren sich selbst.
 - **[Arc Raiders](docs/modules/arc-raiders/README.md)** — Map Scanner (M auf der Karte gedrückt halten: alle Evac-Timer farbig, Kartenzustand, Evac-Alarm), Autoscrapper, QuickSelect, QuickSave.
+- **[Rewind](docs/modules/rewind/README.md#deutsch)** — die letzten Minuten deines Spiels als Clip auf Alt+F2, nur der Ton des Spiels; Clip-Liste zum Behalten, Schneiden und Kopieren für Discord.
+- **[Playtime](docs/modules/playtime/README.md#deutsch)** (kostenlos) — wie lange du spielst, pro Spiel und Tag, privat auf deinem PC.
+- **[Helldivers 2](docs/modules/helldivers-2/README.md#deutsch)** (Vorschau) — Stratageme auf einer eigenen Taste.
 
 ### Tasten und Profile (Standard)
 
@@ -348,7 +366,7 @@ Die Tasten des Arc-Moduls stehen [beim Modul](docs/modules/arc-raiders/README.md
 
 1. **[Herunterladen](../../releases/latest)**, `BrightRaider.exe` starten — keine Installation.
 2. Der Assistent führt durch alles: Tastatur, Helligkeit, deine Spiele, FPS, Sound, Fadenkreuz, Meldungen, Module.
-3. **Pro:** Schlüssel kaufen — **[Pro + alle Module (7,99 €)](https://brightraider.lemonsqueezy.com/checkout/buy/bf871daf-c96e-44ae-92b1-59ca7c1556d3)** oder **[Pro (5,99 €)](https://brightraider.lemonsqueezy.com/checkout/buy/dbe250fc-e9da-41fc-9bef-d9a66665931d)** — dann *Settings → App & License → Activate Pro license…*. Kein Abo; Internet einmal zur Aktivierung.
+3. **Pro:** Schlüssel kaufen — **[Pro + alle Module (8,99 €)](https://brightraider.lemonsqueezy.com/checkout/buy/bf871daf-c96e-44ae-92b1-59ca7c1556d3)** oder **[Pro (5,99 €)](https://brightraider.lemonsqueezy.com/checkout/buy/dbe250fc-e9da-41fc-9bef-d9a66665931d)** — dann *Settings → App & License → Activate Pro license…*. Kein Abo; Internet einmal zur Aktivierung.
 
 Von einer älteren Version? Neue EXE laden — Einstellungen, Profile, Tasten und Pro-Schlüssel werden übernommen. Ein Schlüssel ist für einen PC: Wechselst du den Rechner, gib ihn auf dem alten zuerst frei (*App & License → Deactivate on this PC*). Beim ersten Start fragt Windows einmal nach Adminrechten, für den vollen Helligkeitsbereich; ganz wirkt er nach einem Windows-Neustart. Virenscanner-Warnung? Ein bekannter Fehlalarm — geprüft von Microsoft und VirusTotal: **[Sicherheit](docs/Safety.md#deutsch)**.
 

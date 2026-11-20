@@ -25,9 +25,11 @@ on top: you only get them if you play ARC Raiders and switch them on.
 
 Switch it on in the setup, or on its own page: *Settings → Modules → Arc
 Raiders*. It downloads by itself (about 8 MB) and only loads when it carries
-BrightRaider's signature. Updates come on their own: when the module needs a
-fix, the tray offers *Install Arc Raiders …* and only the module is downloaded —
-nothing installs without your click, and never while a game is in front.
+BrightRaider's signature. Updates come on their own: when the game's patch
+needs a module fix, only the module is downloaded and used from BrightRaider's
+next start — never while a game is in front, and you're told once. With *App &
+License → Advanced → Modules update by themselves* off, the tray offers
+*Install Arc Raiders …* instead.
 
 It comes with **Pro + All Modules** or the **Upgrade: All Modules** — and every
 Pro key bought before V1.5 unlocks it, every later module too. Without it, every
@@ -284,9 +286,11 @@ sie einschaltest.
 Im Einrichtungsassistenten einschalten, oder auf seiner eigenen Seite:
 *Einstellungen → Modules → Arc Raiders*. Es lädt sich selbst herunter (etwa 8 MB)
 und wird nur mit BrightRaiders Signatur geladen. Updates kommen von selbst:
-Braucht das Modul einen Fix, bietet das Tray *Install Arc Raiders …* an, und nur
-das Modul wird geladen — nichts installiert sich ohne deinen Klick, und nie,
-während ein Spiel vorne ist.
+Braucht das Modul nach einem Patch des Spiels einen Fix, wird nur das Modul
+geladen und ab dem nächsten Start von BrightRaider genutzt — nie, während ein
+Spiel vorne ist, und du bekommst einmal Bescheid. Ist *App & License → Advanced
+→ Modules update by themselves* aus, bietet das Tray stattdessen *Install Arc
+Raiders …* an.
 
 Es gehört zu **Pro + All Modules** oder zum **Upgrade: All Modules** — und jeder
 vor V1.5 gekaufte Pro-Schlüssel schaltet es frei, jedes spätere Modul ebenso.

@@ -3,6 +3,51 @@
 ================================================================
 
 
+[ V1.6.0 ] - Every game
+
+  Settings, profiles, keys and your license carry over.
+
+  Modules
+  - New modules find you: BrightRaider shows a new module once - what it is,
+    what each tool does, whether it's free - when no game is in front.
+    Switched on, it's there in seconds, no restart. No new BrightRaider
+    needed for a new module.
+  - Modules update by themselves and are used from their next start; you're
+    told once. Never while you play. App & License > Advanced: switch it off
+    and the tray offers each update as before. BrightRaider itself still
+    updates only when you click.
+  - Rewind (Pro + All Modules): the last 30 seconds to 15 minutes of your
+    game as a clip on Alt+F2, recorded by the graphics card. Only in games,
+    only the game's sound (microphone and voice chat on tracks of their own
+    if you want). Markers on Alt+F3 and a recap of the evening; a clip list
+    to keep, rename, cut and copy for Discord. Everything stays on your PC.
+  - Playtime (Free): how long you play, per game and per day. Only games, no
+    window titles, nothing leaves your PC. A small timer in the game; break
+    reminders and daily limits if you switch them on.
+  - Helldivers 2 (preview, Pro + All Modules): stratagems on a key of your
+    own. Off until you switch it on.
+  - Arc Raiders module updated.
+
+  In your games
+  - Resolution and refresh rate per game (Games & FPS): set when the game
+    first comes to the front, back when it ends. Windows doesn't store it.
+  - Borderless window per game: a windowed game loses its frame and fills
+    the screen. Only the window changes.
+
+  Night colours (Free, Colour profiles)
+  - Warmer colours on the desktop in the evening, the game's own colours in
+    the game. By the sun for a city near you (worked out on your PC) or by
+    your own times, fading over half an hour. A pause key, also in the tray.
+    Not on HDR screens.
+
+  Fixed
+  - Setup: the Modules page fits four modules and more.
+
+  Pro and modules
+  - Pro + All Modules EUR 8.99 (Rewind and Helldivers 2 joined it). Pro
+    EUR 5.99 and Upgrade: All Modules EUR 2.99 stay.
+  - Pro + All Modules and Pro bought before V1.5 get every new module.
+
 [ V1.5.0 ] - Your PC, ready to play
 
   Settings, profiles, keys and your license carry over.

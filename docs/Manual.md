@@ -58,6 +58,11 @@ launch.
 - **In the game:** no standby or screen saver, no language switch on
   Alt+Shift (optional), the window that took your game's focus named, a note
   when the game comes up muted (new in V1.5)
+- **Night colours** — warmer colours on the desktop in the evening, your
+  game's own colours in the game (new in V1.6)
+- **Resolution, refresh rate and borderless window per game** (new in V1.6)
+- **New modules find you, and modules keep themselves up to date** (new in V1.6)
+- **The Playtime module** — how long you play, private on your PC (new in V1.6)
 - Works with Shift held down (no conflicts)
 - Notifications can be turned on/off and shown on **the screen you choose**
   (*App & License → Notifications*), **color-coded**: green = good news (update
@@ -71,7 +76,7 @@ launch.
 - Resets everything to normal on exit
 - Break Reminder — orange toast after a configurable interval; never interrupts gameplay
 
-### Pro features (€5.99 once — with every module €7.99)
+### Pro features (€5.99 once — with every module €8.99)
 
 Every Pro page can be opened and set up without Pro — the tool runs in your
 games once Pro is active.
@@ -100,12 +105,16 @@ games once Pro is active.
 - **Hz check** — told once per game start when your screen runs below the
   refresh rate it offers (new in V1.5).
 
-**Modules** come with **Pro + All Modules** (€7.99 once), or as **Upgrade: All
+**Modules** come with **Pro + All Modules** (€8.99 once), or as **Upgrade: All
 Modules** (€2.99) for Pro owners — every module, the ones that come later
 included. **Pro bought before V1.5 keeps everything, every module included.**
 
 - **The Arc Raiders module** — Map Scanner, Evac Alarm, Autoscrapper,
   QuickSelect and QuickSave: [its own manual](modules/arc-raiders/README.md).
+- **Rewind** — the last minutes of your game as a clip on one key
+  ([its manual](modules/rewind/README.md), new in V1.6).
+- **Helldivers 2** (preview) — stratagems on a key of your own
+  ([its manual](modules/helldivers-2/README.md), new in V1.6).
 
 ### Default profiles
 
@@ -404,6 +413,27 @@ Map Scanner, Evac Alarm, QuickSelect, QuickSave and the Autoscrapper are the
 Arc Raiders module. Their manual, keys, anti-cheat notes and guides are on the
 module's own page: **[Arc Raiders module](modules/arc-raiders/README.md)**.
 
+### More modules — new in V1.6
+
+- **Rewind** (Pro + All Modules) — the last 30 seconds to 15 minutes of your
+  game as a clip on **Alt+F2**, markers on **Alt+F3**, a clip list to keep,
+  cut and copy for Discord: **[Rewind](modules/rewind/README.md)**.
+- **Playtime** (Free) — how long you play, per game and per day, private on
+  your PC: **[Playtime](modules/playtime/README.md)**.
+- **Helldivers 2** (preview, Pro + All Modules) — stratagems on a key of your
+  own: **[Helldivers 2](modules/helldivers-2/README.md)**.
+
+**New modules find you.** When a new module comes out, BrightRaider shows it
+once — what it is, what each tool does, whether it's free — the next time no
+game is in front. Switch on what you want; it's there in a few seconds, no
+restart, and you can change it any time under *Modules*.
+
+**Modules update by themselves.** A module follows its game's patches, so
+BrightRaider fetches its new version by itself and uses it from its next
+start (right after BrightRaider starts: at once), then tells you. Never while
+you play. Switched off under *App & License → Advanced → Modules update by
+themselves*, the tray offers each module update instead.
+
 ### Crosshair Overlay (Pro)
 
 A transparent, click-through crosshair drawn on screen (works in fullscreen; same
@@ -607,6 +637,43 @@ with a real, known effect.
   new cable can reset it. Nothing is changed — set it in *Windows Settings →
   Display → Advanced display*.
 
+### Night colours (Free) — new in V1.6
+
+*Colour profiles → Night colours.* In the evening the desktop gets warmer —
+easier on the eyes. In a game, its own colours stay; back on the desktop the
+warmth is back at once.
+
+- **By the sun** — from sunset to sunrise where you live. Pick a city near you,
+  or *Own coordinates* and enter latitude and longitude. It's worked out on
+  your PC; nothing goes online. Switched off: from and until a time of your own.
+- **How warm** — 6500 K is neutral, lower is warmer; 3400 K is a good start.
+  The warmth comes and goes over half an hour.
+- **Pause for an hour** — a key of your own (none by default) and a line in
+  the tray: an hour neutral for photo editing or a film, press again to bring
+  it back.
+- With *Switch automatically* (*Games & FPS*) off, BrightRaider doesn't tell
+  the desktop from a game — then it stays warm in games too, and the page says so.
+- **Another warm-colour tool or Windows' Night light** fights over the same
+  colours — the page names it; switch it off and let Night colours do it.
+- Not on HDR screens: Windows gives them no colour curve. If a very warm
+  setting doesn't land, the *extended gamma range* on the same page helps.
+
+### Resolution, refresh rate and borderless window per game (Free) — new in V1.6
+
+*Games & FPS*, pick the game:
+
+- **Resolution** and **Refresh rate** — the game's own, from what your screen
+  offers. Set once when the game first comes to the front (so Alt-Tab doesn't
+  blank the screen each time) and back to your desktop's when the game ends —
+  also when BrightRaider exits or after a crash. Windows doesn't store it.
+  Stretched or with bars is your graphics driver's setting. A mode the screen
+  refuses is never set: you're told instead.
+- **Borderless window** — set the game to *windowed* in its own settings and
+  switch this on: BrightRaider takes the frame away and fills the screen.
+  Alt-Tab is instant and overlays like the crosshair show on top. Only the
+  window changes, nothing in the game. Small windows (a launcher, a login)
+  are left alone.
+
 ### Global ON/OFF (Numpad Del — Free)
 
 The key and an on/off switch sit on *App & License → Hotkeys*. Two flavours,
@@ -651,8 +718,8 @@ click. If it cannot be installed in place, the download page opens instead.
   Pre-releases come before the stable version: newest features, less tested.
 - **Coming from V1.2.3:** download V1.4 once by hand; from then on updates come
   this way.
-- **Modules** update the same way, on their own line in the tray (see
-  *Modules* above).
+- **Modules** update by themselves from V1.6 (see *More modules* above); with
+  that switched off, they come on their own line in the tray.
 
 ### Uninstall
 
@@ -718,6 +785,11 @@ durch alles.
 - **Im Spiel:** kein Standby und kein Bildschirmschoner, kein Sprachwechsel
   auf Alt+Shift (optional), das Fenster, das dem Spiel den Fokus nimmt, wird
   genannt, ein Hinweis, wenn das Spiel stumm startet (neu in V1.5)
+- **Night colours** — abends wärmere Farben auf dem Desktop, im Spiel seine
+  eigenen Farben (neu in V1.6)
+- **Auflösung, Bildwiederholrate und randloses Fenster pro Spiel** (neu in V1.6)
+- **Neue Module finden dich, und Module halten sich selbst aktuell** (neu in V1.6)
+- **Das Playtime-Modul** — wie lange du spielst, privat auf deinem PC (neu in V1.6)
 - Funktioniert auch mit gedrückter Shift-Taste
 - Benachrichtigungen ein/ausschaltbar und auf **dem Bildschirm deiner Wahl**
   (*App & License → Notifications*), **farbkodiert**: grün = gute Nachricht
@@ -731,7 +803,7 @@ durch alles.
 - Setzt beim Beenden alles auf Normal zurück
 - Pausen-Erinnerung — oranger Toast nach einstellbarem Intervall; stört nie das Spiel
 
-### Pro-Funktionen (5,99 € einmalig — mit allen Modulen 7,99 €)
+### Pro-Funktionen (5,99 € einmalig — mit allen Modulen 8,99 €)
 
 Jede Pro-Seite lässt sich auch ohne Pro öffnen und einrichten — im Spiel läuft
 das Werkzeug, sobald Pro aktiv ist.
@@ -759,12 +831,16 @@ das Werkzeug, sobald Pro aktiv ist.
 - **Hz-Check** — einmal pro Spielstart der Hinweis, wenn dein Bildschirm unter
   seiner möglichen Bildwiederholrate läuft (neu in V1.5).
 
-**Module** gibt es mit **Pro + All Modules** (7,99 € einmalig) oder als
+**Module** gibt es mit **Pro + All Modules** (8,99 € einmalig) oder als
 **Upgrade: All Modules** (2,99 €) für Pro-Besitzer — jedes Modul, auch die
 späteren. **Pro, gekauft vor V1.5, behält alles, jedes Modul inklusive.**
 
 - **Das Arc-Raiders-Modul** — Map Scanner, Evac-Alarm, Autoscrapper, QuickSelect
   und QuickSave: [sein eigenes Handbuch](modules/arc-raiders/README.md#deutsch).
+- **Rewind** — die letzten Minuten deines Spiels als Clip auf einer Taste
+  ([sein Handbuch](modules/rewind/README.md#deutsch), neu in V1.6).
+- **Helldivers 2** (Vorschau) — Stratageme auf einer eigenen Taste
+  ([sein Handbuch](modules/helldivers-2/README.md#deutsch), neu in V1.6).
 
 ### Profile (Standard)
 
@@ -1069,6 +1145,28 @@ Map Scanner, Evac-Alarm, QuickSelect, QuickSave und der Autoscrapper sind das
 Arc-Raiders-Modul. Handbuch, Tasten, Anti-Cheat-Hinweise und Anleitungen stehen
 auf seiner eigenen Seite: **[Arc-Raiders-Modul](modules/arc-raiders/README.md#deutsch)**.
 
+### Weitere Module — neu in V1.6
+
+- **Rewind** (Pro + All Modules) — die letzten 30 Sekunden bis 15 Minuten
+  deines Spiels als Clip auf **Alt+F2**, Markierungen auf **Alt+F3**, eine
+  Clip-Liste zum Behalten, Schneiden und Kopieren für Discord:
+  **[Rewind](modules/rewind/README.md#deutsch)**.
+- **Playtime** (Kostenlos) — wie lange du spielst, pro Spiel und pro Tag,
+  privat auf deinem PC: **[Playtime](modules/playtime/README.md#deutsch)**.
+- **Helldivers 2** (Vorschau, Pro + All Modules) — Stratageme auf einer
+  eigenen Taste: **[Helldivers 2](modules/helldivers-2/README.md#deutsch)**.
+
+**Neue Module finden dich.** Kommt ein neues Modul heraus, zeigt BrightRaider
+es dir einmal — was es ist, was jedes Werkzeug tut, ob es kostenlos ist —,
+sobald kein Spiel vorne ist. Schalte ein, was du willst; nach ein paar Sekunden
+ist es da, ohne Neustart, und unter *Modules* kannst du es jederzeit ändern.
+
+**Module aktualisieren sich selbst.** Ein Modul folgt den Patches seines
+Spiels: BrightRaider holt die neue Version selbst und nutzt sie ab dem nächsten
+Start (direkt nach dem Start von BrightRaider: sofort) und sagt dir dann
+Bescheid. Nie, während du spielst. Ausgeschaltet unter *App & License →
+Advanced → Modules update by themselves* bietet das Tray jedes Modul-Update an.
+
 ### Crosshair-Overlay (Pro)
 
 Ein transparentes, click-through Fadenkreuz auf dem Bildschirm (Vollbild-tauglich;
@@ -1282,6 +1380,48 @@ bekannter Wirkung.
   wird nichts geändert — einstellen unter *Windows-Einstellungen → Anzeige →
   Erweiterte Anzeige*.
 
+### Night colours (Kostenlos) — neu in V1.6
+
+*Colour profiles → Night colours.* Abends wird der Desktop wärmer — angenehmer
+für die Augen. Im Spiel bleiben seine eigenen Farben; zurück auf dem Desktop
+ist die Wärme sofort wieder da.
+
+- **Nach der Sonne** — von Sonnenuntergang bis Sonnenaufgang, wo du wohnst.
+  Wähle eine Stadt in deiner Nähe oder *Own coordinates* und trage Breiten- und
+  Längengrad ein. Gerechnet wird auf deinem PC, nichts geht ins Netz.
+  Ausgeschaltet: von und bis zu Uhrzeiten deiner Wahl.
+- **Wie warm** — 6500 K ist neutral, niedriger ist wärmer; 3400 K ist ein guter
+  Anfang. Die Wärme kommt und geht über eine halbe Stunde.
+- **Eine Stunde Pause** — eine eigene Taste (vorab keine) und eine Zeile im
+  Tray: eine Stunde neutral für Bildbearbeitung oder einen Film, nochmal
+  drücken holt sie zurück.
+- Ist *Switch automatically* (*Games & FPS*) aus, unterscheidet BrightRaider
+  Desktop und Spiel nicht — dann bleibt es auch im Spiel warm, und die Seite
+  sagt das.
+- **Ein anderes Programm für warme Farben oder das Nachtlicht von Windows**
+  kämpft um dieselben Farben — die Seite nennt es; schalte es aus und lass
+  Night colours das machen.
+- Nicht auf HDR-Bildschirmen: Windows gibt ihnen keine Farbkurve. Kommt eine
+  sehr warme Einstellung nicht an, hilft der *erweiterte Gamma-Bereich* auf
+  derselben Seite.
+
+### Auflösung, Bildwiederholrate und randloses Fenster pro Spiel (Kostenlos) — neu in V1.6
+
+*Games & FPS*, Spiel wählen:
+
+- **Resolution** und **Refresh rate** — die eigenen des Spiels, aus dem, was
+  dein Bildschirm anbietet. Einmal gesetzt, wenn das Spiel zum ersten Mal nach
+  vorne kommt (damit Alt-Tab nicht jedes Mal schwarz wird), und zurück auf die
+  des Desktops, wenn das Spiel endet — auch beim Beenden von BrightRaider oder
+  nach einem Absturz. Windows speichert davon nichts. Gestreckt oder mit
+  Balken ist die Einstellung deines Grafiktreibers. Einen Modus, den der
+  Bildschirm ablehnt, setzt BrightRaider nie, du bekommst stattdessen Bescheid.
+- **Borderless window** — stell das Spiel in seinen eigenen Einstellungen auf
+  *Fenster* und schalte das ein: BrightRaider nimmt den Rahmen weg und füllt den
+  Bildschirm. Alt-Tab geht sofort, und Overlays wie das Fadenkreuz liegen
+  darüber. Es ändert sich nur das Fenster, nichts im Spiel. Kleine Fenster
+  (ein Launcher, ein Login) bleiben, wie sie sind.
+
 ### Global EIN/AUS (Numpad Entf — Kostenlos)
 
 Taste und Ein/Aus-Schalter sitzen auf *App & License → Hotkeys*. Zwei Modi,
@@ -1330,8 +1470,8 @@ die Download-Seite.
   Vorabversionen kommen vor der stabilen: neueste Funktionen, weniger getestet.
 - **Von V1.2.3 kommend:** V1.4 einmal von Hand herunterladen; danach kommen
   Updates auf diesem Weg.
-- **Module** aktualisieren sich genauso, mit eigener Zeile im Tray (siehe
-  *Module* oben).
+- **Module** aktualisieren sich ab V1.6 selbst (siehe *Weitere Module* oben);
+  ist das ausgeschaltet, kommen sie mit eigener Zeile im Tray.
 
 ### Deinstallation
 
