@@ -138,7 +138,7 @@ BrightRaider's display and colour features work like your NVIDIA or AMD control 
 
 ### Pro — €5.99 once, for every game
 
-One key unlocks everything below, in every game. **[Pro + All Modules](https://brightraider.lemonsqueezy.com/checkout/buy/bf871daf-c96e-44ae-92b1-59ca7c1556d3) (€7.99)** adds every module too — Arc Raiders now and every one after it. Already Pro? **[Upgrade to all modules](https://brightraider.lemonsqueezy.com/checkout/buy/badff43f-c1cd-49d7-ae15-291c1c36cf2e)** for €2.99. Pro bought before V1.5 keeps every module.
+One key unlocks everything below, in every game. **[Pro + All Modules](https://brightraider.lemonsqueezy.com/checkout/buy/bf871daf-c96e-44ae-92b1-59ca7c1556d3) (€7.99)** adds every module too — Arc Raiders now and every one after it. New modules are already lined up — Helldivers 2 is next. Already Pro? **[Upgrade to all modules](https://brightraider.lemonsqueezy.com/checkout/buy/badff43f-c1cd-49d7-ae15-291c1c36cf2e)** for €2.99. Pro bought before V1.5 keeps every module.
 
 - **Auto-Brightness** — reads how bright the scene is and blends between your profiles; set up in two clicks. 📖 [Guide](docs/AutoBrightness_Guide.md)
 - **Profile editor + profiles 4–9.**
@@ -363,7 +363,7 @@ Die Anzeige- und Farbfunktionen arbeiten wie die Systemsteuerung von NVIDIA oder
 - **Deine Spiele finden** (Steam, Epic, GOG, Battle.net, Ubisoft, Riot) und ein **PC-Check** für die Windows-Einstellungen, die im Spiel zählen.
 - Jede Taste frei belegbar, doppelt belegte Tasten werden gefunden · Assistent, Anleitung neben jeder Seite, Suche mit Strg+F · **Updates mit einem Klick** · deine Farbkalibrierung bleibt sicher.
 
-**Pro — 5,99 € einmalig, für jedes Spiel** · **[Pro + alle Module](https://brightraider.lemonsqueezy.com/checkout/buy/bf871daf-c96e-44ae-92b1-59ca7c1556d3) (7,99 €)** bringt dazu jedes Modul, auch die späteren · schon Pro? **[Upgrade](https://brightraider.lemonsqueezy.com/checkout/buy/badff43f-c1cd-49d7-ae15-291c1c36cf2e)** für 2,99 € · Pro, gekauft vor V1.5, behält alle Module.
+**Pro — 5,99 € einmalig, für jedes Spiel** · **[Pro + alle Module](https://brightraider.lemonsqueezy.com/checkout/buy/bf871daf-c96e-44ae-92b1-59ca7c1556d3) (7,99 €)** bringt dazu jedes Modul, auch die späteren – neue stehen schon in den Startlöchern, Helldivers 2 ist das nächste · schon Pro? **[Upgrade](https://brightraider.lemonsqueezy.com/checkout/buy/badff43f-c1cd-49d7-ae15-291c1c36cf2e)** für 2,99 € · Pro, gekauft vor V1.5, behält alle Module.
 - **Auto-Helligkeit**, **Profil-Editor und Profile 4–9**.
 - **Footstep Booster**, **nur das Spiel stumm** (tippen: stumm, halten: leiser), **Mitspieler stumm**, **Lautsprecher ↔ Headset** auf einer Taste.
 - **Fadenkreuz** pro Spiel, **Autorun**, **Prozess-Optimierer**.
