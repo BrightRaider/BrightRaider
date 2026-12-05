@@ -13,9 +13,7 @@ One EXE under 6 MB, nothing to install, ready 0.2 s after you start it. Works wi
 
 ## 🆕 What's new
 
-**V1.5:** finds your installed games, a PC check for the Windows settings that matter in games, no standby and no language switch mid-game, and you see which window took your game away. [Release notes](https://gitlab.com/BrightRaider/BrightRaider/-/releases/v1.5.0)
-
-**V1.4 — back to light:** ready in 0.2 s, 24 MB in the tray, 14 MB on disk. A setup that walks you through, a new settings window with a guide beside every page, the G-SYNC / FreeSync setup the Blur Busters way, **updates in one click**, the Windows key blocked in games, your microphone on one key — and modules that download and update by themselves. [Release notes](https://gitlab.com/BrightRaider/BrightRaider/-/releases/v1.4.0) · [Changelog](docs/CHANGELOG_PUBLIC.txt)
+**V1.5:** finds your installed games, a PC check for the Windows settings that matter in games, no standby and no language switch mid-game, and you see which window took your game away. [Release notes](https://gitlab.com/BrightRaider/BrightRaider/-/releases/v1.5.0) · [Changelog](docs/CHANGELOG_PUBLIC.txt)
 
 ## Before / After
 
@@ -341,9 +339,7 @@ Eine EXE unter 6 MB, nichts zu installieren, 0,2 s nach dem Start bereit. Für j
 
 ### 🆕 Neu
 
-**V1.5:** findet deine installierten Spiele, ein PC-Check für die Windows-Einstellungen, die im Spiel zählen, kein Standby und kein Sprachwechsel mitten im Spiel, und du siehst, welches Fenster dir das Spiel weggenommen hat. [Release Notes](https://gitlab.com/BrightRaider/BrightRaider/-/releases/v1.5.0)
-
-**V1.4 — wieder leicht:** in 0,2 s bereit, 24 MB im Tray, 14 MB auf der Platte. Ein Assistent, der durch alles führt, ein neues Einstellungsfenster mit einer Anleitung neben jeder Seite, G-SYNC / FreeSync nach Blur Busters, **Updates mit einem Klick**, die Windows-Taste im Spiel gesperrt, das Mikrofon auf einer Taste — und Module, die sich selbst laden und aktualisieren. [Release Notes](https://gitlab.com/BrightRaider/BrightRaider/-/releases/v1.4.0) · [Changelog](docs/CHANGELOG_PUBLIC.txt)
+**V1.5:** findet deine installierten Spiele, ein PC-Check für die Windows-Einstellungen, die im Spiel zählen, kein Standby und kein Sprachwechsel mitten im Spiel, und du siehst, welches Fenster dir das Spiel weggenommen hat. [Release Notes](https://gitlab.com/BrightRaider/BrightRaider/-/releases/v1.5.0) · [Changelog](docs/CHANGELOG_PUBLIC.txt)
 
 ### Warum BrightRaider?
 
