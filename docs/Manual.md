@@ -51,6 +51,13 @@ launch.
 - **Windows key blocked in games** and **the mouse kept on the game's screen**,
   both optional (new in V1.4)
 - **Microphone key** — mutes your microphone in every app (new in V1.4)
+- **Find my games** — the games installed in Steam, Epic, GOG, Battle.net,
+  Ubisoft and Riot in every game list, after you say yes (new in V1.5)
+- **PC check** — Windows settings that matter for games, one click to set,
+  one to put back (new in V1.5)
+- **In the game:** no standby or screen saver, no language switch on
+  Alt+Shift (optional), the window that took your game's focus named, a note
+  when the game comes up muted (new in V1.5)
 - Works with Shift held down (no conflicts)
 - Notifications can be turned on/off and shown on **the screen you choose**
   (*App & License → Notifications*), **color-coded**: green = good news (update
@@ -64,7 +71,7 @@ launch.
 - Resets everything to normal on exit
 - Break Reminder — orange toast after a configurable interval; never interrupts gameplay
 
-### Pro features (€5.49 one-time)
+### Pro features (€5.99 once — with every module €7.99)
 
 Every Pro page can be opened and set up without Pro — the tool runs in your
 games once Pro is active.
@@ -90,6 +97,13 @@ games once Pro is active.
   brighter profile.
 - **Game Mute**, **Background Mute**, **Process Optimizer**, and an **offline
   license** (no internet needed after activation).
+- **Hz check** — told once per game start when your screen runs below the
+  refresh rate it offers (new in V1.5).
+
+**Modules** come with **Pro + All Modules** (€7.99 once), or as **Upgrade: All
+Modules** (€2.99) for Pro owners — every module, the ones that come later
+included. **Pro bought before V1.5 keeps everything, every module included.**
+
 - **The Arc Raiders module** — Map Scanner, Evac Alarm, Autoscrapper,
   QuickSelect and QuickSave: [its own manual](modules/arc-raiders/README.md).
 
@@ -259,9 +273,11 @@ setup…* → Keyboard.
    page, or tray → **Enter License…**
 4. Paste your key — Pro unlocks instantly and is saved locally; a short welcome
    shows what is now yours, each tool with a way straight to its page
-5. **Moving to a new PC?** Use *App & License → Deactivate on this PC* to free
-   your activation slot yourself, then activate on the new machine — no support
-   ticket needed.
+5. **One key, one PC.** Your key is for your own PC. Moving to a new one? Use
+   *App & License → Deactivate on this PC*, then activate on the new machine —
+   no support ticket needed. Reinstalled Windows? Just enter your key again.
+6. **Upgrade: All Modules** — activate your Pro key first, then the upgrade key
+   the same way. Both stay on this PC; deactivating Pro frees the upgrade too.
 
 ### Autorun (Pro)
 
@@ -327,8 +343,8 @@ Alt-Tab out*.
 ### Mute Teammates (Pro)
 
 One key mutes or unmutes your voice chat while you play. Bind it on the
-*Audio* page (*Mute teammates key*); the apps it silences are in the list right
-below it. New installs start with Discord, TeamSpeak 3 and the new TeamSpeak,
+*Audio* page (*Mute teammates key*); the apps it silences are in the list under
+*Audio → Advanced*. New installs start with Discord, TeamSpeak 3 and the new TeamSpeak,
 Mumble, Teams and Zoom in it; **+ Add app** picks any running program,
 **Remove** takes one out, and **Add the usual** puts the usual ones back. Apps that are not running are skipped. Unbound
 by default. Only the listed apps are touched, every instance of them; this is
@@ -368,6 +384,9 @@ The icon follows the game's real state: it also shows when the game was muted
 elsewhere, for example in the Windows mixer, or because Windows kept the mute
 from last time. BrightRaider never lifts such a mute by itself; the key reads
 the real state each time, so one press brings the sound back.
+With the icon switched off — and in Free, which has no icon — a game that comes
+up muted from last time gets a short note instead, once, saying how to bring
+the sound back (new in V1.5).
 
 ### Audio Output Switcher (Pro)
 
@@ -379,7 +398,7 @@ Voice chat (Discord …) stays on its device unless you switch on *Audio →
 Advanced → Voice chat follows the device switch* — leave that off with
 TeamSpeak.
 
-### Arc Raiders module (Pro)
+### Arc Raiders module (Pro + All Modules)
 
 Map Scanner, Evac Alarm, QuickSelect, QuickSave and the Autoscrapper are the
 Arc Raiders module. Their manual, keys, anti-cheat notes and guides are on the
@@ -523,6 +542,70 @@ usual.
   stays on the screen the game is on, so a fast flick can't slide onto the other
   screen and click the game away. Alt-Tab frees it at once. With one monitor
   there is nothing to do.
+- **Block the language switch in games** (new in V1.5, on *All keys*, off by
+  default) — Alt+Shift and Ctrl+Shift no longer switch the keyboard layout while
+  a game is in front. When you leave the game they are back, exactly as they
+  were (if you changed them yourself in between, yours stays).
+
+### Find my games (Free) — new in V1.5
+
+Thanks to @sabala for the idea (#87).
+
+The first time you add a game — in *Games & FPS*, the setup or any list —
+BrightRaider asks whether it may look for the games you have installed. Say yes
+and it reads the game libraries of Steam, Epic, GOG, Battle.net, Ubisoft and
+Riot **on your PC** — nothing is sent anywhere. Your games then show at the top
+of every game list, above the programs running right now; *Search again* looks
+once more, and every start finds newly installed games. *Not now* keeps it off.
+
+### PC check (Free) — new in V1.5
+
+*App & License → PC check* (click it to unfold) shows Windows settings that
+change how your games play or sound, each with how it stands now:
+
+- **Calls turn the game down** — Windows lowers other sound (by 80 % unless
+  you changed it) while a Discord or Teams call runs. *Set it* chooses *Do nothing*.
+- **Enhance pointer precision** — mouse acceleration: fast movements go further
+  than slow ones. Games with raw input ignore it; menus and many other games
+  don't.
+- **Game Bar background recording** — Windows keeps recording the last minutes
+  of your game, which keeps the video encoder busy.
+- **Xbox button opens Game Bar** — a press of the controller's Xbox button opens
+  an overlay over your game.
+- **Game Mode** — Windows holds back updates and background work while you play.
+- **Hardware-accelerated GPU scheduling** — needed for frame generation
+  (DLSS 3). Changing it takes administrator rights and a restart, so the button
+  opens Windows' page.
+- **Resizable BAR** — on, the processor reaches all of the graphics memory at
+  once; some games run faster with it, the graphics driver picks which. It is
+  switched on in the BIOS (Resizable BAR and Above 4G Decoding; AMD: Smart
+  Access Memory), so it is only shown.
+- **Graphics card slot** — how many PCIe lanes the card uses, and whether that
+  is all it can (x8 instead of x16 often means the wrong slot, a riser cable or
+  lanes shared with an SSD). The speed drops while the card idles — that is
+  normal, so only the lanes count.
+- **Windows Update active hours** — outside them Windows may restart for an
+  update, also during your evening game. The button opens Windows' page.
+- **Do not disturb while playing** — Windows can hold back notifications while
+  a game runs full screen; no program can read or set it, so the button opens
+  Windows' page.
+
+*Set it* changes that one setting. *Put it back* restores exactly what was
+there — only while it still stands as BrightRaider left it; if you or Windows
+changed it since, that wins. Nothing here is sold as a speed-up: only settings
+with a real, known effect.
+
+### Standby, focus and refresh rate in games — new in V1.5
+
+- **No standby mid-game** (Free) — while a game is in front, the screen saver
+  and sleep wait, so a long cutscene or a controller-only game isn't cut off.
+- **Who took your game away?** (Free) — when another window jumps in front of
+  your game without you pressing a key or clicking (a launcher, an updater, a
+  chat), a short note names it.
+- **Hz check** (Pro) — once per game start: if the game's screen runs below the
+  refresh rate it offers at its resolution, you're told. A driver update or a
+  new cable can reset it. Nothing is changed — set it in *Windows Settings →
+  Display → Advanced display*.
 
 ### Global ON/OFF (Numpad Del — Free)
 
@@ -628,6 +711,13 @@ durch alles.
 - **Windows-Taste im Spiel gesperrt** und **die Maus bleibt auf dem
   Spielbildschirm**, beides optional (neu in V1.4)
 - **Mikrofon-Taste** — schaltet dein Mikrofon in jeder App stumm (neu in V1.4)
+- **Spiele finden** — die installierten Spiele aus Steam, Epic, GOG, Battle.net,
+  Ubisoft und Riot in jeder Spielauswahl, nach deinem Ja (neu in V1.5)
+- **PC-Check** — Windows-Einstellungen, die für Spiele zählen, ein Klick zum
+  Setzen, einer zum Zurückstellen (neu in V1.5)
+- **Im Spiel:** kein Standby und kein Bildschirmschoner, kein Sprachwechsel
+  auf Alt+Shift (optional), das Fenster, das dem Spiel den Fokus nimmt, wird
+  genannt, ein Hinweis, wenn das Spiel stumm startet (neu in V1.5)
 - Funktioniert auch mit gedrückter Shift-Taste
 - Benachrichtigungen ein/ausschaltbar und auf **dem Bildschirm deiner Wahl**
   (*App & License → Notifications*), **farbkodiert**: grün = gute Nachricht
@@ -641,7 +731,7 @@ durch alles.
 - Setzt beim Beenden alles auf Normal zurück
 - Pausen-Erinnerung — oranger Toast nach einstellbarem Intervall; stört nie das Spiel
 
-### Pro-Funktionen (5,49 € einmalig)
+### Pro-Funktionen (5,99 € einmalig — mit allen Modulen 7,99 €)
 
 Jede Pro-Seite lässt sich auch ohne Pro öffnen und einrichten — im Spiel läuft
 das Werkzeug, sobald Pro aktiv ist.
@@ -666,6 +756,13 @@ das Werkzeug, sobald Pro aktiv ist.
 - **Auto-Helligkeit** — Bildschirmanalyse erkennt dunkle Szenen und wechselt das Profil.
 - **Spiel stumm**, **Background Mute**, **Process Optimizer** und eine
   **Offline-Lizenz** (nach Aktivierung kein Internet nötig).
+- **Hz-Check** — einmal pro Spielstart der Hinweis, wenn dein Bildschirm unter
+  seiner möglichen Bildwiederholrate läuft (neu in V1.5).
+
+**Module** gibt es mit **Pro + All Modules** (7,99 € einmalig) oder als
+**Upgrade: All Modules** (2,99 €) für Pro-Besitzer — jedes Modul, auch die
+späteren. **Pro, gekauft vor V1.5, behält alles, jedes Modul inklusive.**
+
 - **Das Arc-Raiders-Modul** — Map Scanner, Evac-Alarm, Autoscrapper, QuickSelect
   und QuickSave: [sein eigenes Handbuch](modules/arc-raiders/README.md#deutsch).
 
@@ -836,9 +933,13 @@ setup…* → Keyboard.
 4. Schlüssel einfügen — Pro ist sofort freigeschaltet und lokal gespeichert; ein
    kurzes Willkommen zeigt, was jetzt dir gehört, jedes Werkzeug mit einem Weg
    direkt zu seiner Seite
-5. **Neuer PC?** Über *App & License → Deactivate on this PC* gibst du
-   deinen Aktivierungs-Slot selbst frei und aktivierst dann am neuen Gerät — kein
-   Support-Ticket nötig.
+5. **Ein Schlüssel, ein PC.** Dein Schlüssel ist für deinen eigenen PC. Neuer PC?
+   Über *App & License → Deactivate on this PC* gibst du ihn frei und aktivierst
+   dann am neuen Gerät — kein Support-Ticket nötig. Windows neu installiert? Gib
+   deinen Schlüssel einfach wieder ein.
+6. **Upgrade: All Modules** — erst den Pro-Schlüssel aktivieren, dann den
+   Upgrade-Schlüssel genauso. Beide bleiben auf diesem PC; wer Pro deaktiviert,
+   gibt das Upgrade mit frei.
 
 ### Autorun (Pro)
 
@@ -907,7 +1008,7 @@ when you Alt-Tab out*.
 
 Eine Taste schaltet deinen Voice-Chat während des Spiels stumm und wieder laut.
 Belegen auf der Seite *Audio* (*Mute teammates key*); welche Apps stumm
-geschaltet werden, steht direkt darunter in der Liste. Neuinstallationen starten
+geschaltet werden, steht in der Liste unter *Audio → Advanced*. Neuinstallationen starten
 mit Discord, TeamSpeak 3 und dem neuen TeamSpeak, Mumble, Teams und Zoom;
 **+ Add app** wählt ein laufendes Programm, **Remove** nimmt eines heraus,
 **Add the usual** stellt die üblichen wieder her. Apps, die nicht laufen, werden übersprungen. Standardmäßig nicht belegt.
@@ -949,6 +1050,9 @@ erscheint auch, wenn das Spiel anderswo stumm geschaltet wurde, etwa im
 Windows-Mixer oder weil Windows die Stummschaltung vom letzten Mal behalten hat.
 BrightRaider hebt so eine Stummschaltung nie von selbst auf; die Taste liest
 jedes Mal den echten Zustand, ein Druck macht das Spiel wieder laut.
+Ist das Symbol aus — und in Free, das kein Symbol hat —, bekommt ein Spiel, das
+vom letzten Mal stumm startet, stattdessen einmal einen kurzen Hinweis, wie der
+Ton zurückkommt (neu in V1.5).
 
 ### Audio-Ausgabe-Umschalter (Pro)
 
@@ -959,7 +1063,7 @@ Spiel-Ende das vorherige Gerät wieder her. Der Voice-Chat (Discord …) bleibt 
 seinem Gerät, außer du schaltest *Audio → Advanced → Voice chat follows the
 device switch* ein — mit TeamSpeak aus lassen.
 
-### Arc-Raiders-Modul (Pro)
+### Arc-Raiders-Modul (Pro + All Modules)
 
 Map Scanner, Evac-Alarm, QuickSelect, QuickSave und der Autoscrapper sind das
 Arc-Raiders-Modul. Handbuch, Tasten, Anti-Cheat-Hinweise und Anleitungen stehen
@@ -1107,6 +1211,76 @@ alles wie gewohnt.
   der Mauszeiger auf dem Bildschirm des Spiels, ein schneller Schwenk rutscht
   nicht auf den anderen Bildschirm und klickt das Spiel weg. Alt-Tab gibt ihn
   sofort frei. Mit einem Monitor gibt es nichts zu tun.
+- **Block the language switch in games** (neu in V1.5, auf *All keys*,
+  standardmäßig aus) — Alt+Shift und Strg+Shift wechseln im Spiel nicht mehr die
+  Tastatursprache. Wenn du das Spiel verlässt, sind sie genau wie vorher zurück
+  (hast du sie zwischendurch selbst geändert, bleibt deins).
+
+### Spiele finden (Kostenlos) — neu in V1.5
+
+Danke an @sabala für die Idee (#87).
+
+Wenn du zum ersten Mal ein Spiel hinzufügst — in *Games & FPS*, in der
+Einrichtung oder in einer Liste —, fragt BrightRaider, ob es nach deinen
+installierten Spielen suchen darf. Sagst du ja, liest es die Spielebibliotheken
+von Steam, Epic, GOG, Battle.net, Ubisoft und Riot **auf deinem PC** — es wird
+nichts gesendet. Deine Spiele stehen dann oben in jeder Spielauswahl, über den
+gerade laufenden Programmen; *Search again* sucht noch einmal, und bei jedem
+Start werden neu installierte Spiele gefunden. *Not now* lässt es aus.
+
+### PC-Check (Kostenlos) — neu in V1.5
+
+*App & License → PC check* (zum Aufklappen anklicken) zeigt Windows-Einstellungen,
+die verändern, wie deine Spiele laufen oder klingen, jede mit ihrem aktuellen Stand:
+
+- **Calls turn the game down** — Windows senkt anderen Ton (ohne Änderung um
+  80 %), solange ein Discord- oder Teams-Anruf läuft. *Set it* wählt *Nichts unternehmen*.
+- **Enhance pointer precision** — Mausbeschleunigung: schnelle Bewegungen gehen
+  weiter als langsame. Spiele mit Raw Input ignorieren sie, Menüs und viele
+  andere Spiele nicht.
+- **Game Bar background recording** — Windows nimmt laufend die letzten Minuten
+  deines Spiels auf und hält damit den Video-Encoder beschäftigt.
+- **Xbox button opens Game Bar** — die Xbox-Taste am Controller öffnet ein
+  Overlay über deinem Spiel.
+- **Game Mode** — Windows hält Updates und Hintergrundarbeit zurück, solange du
+  spielst.
+- **Hardware-accelerated GPU scheduling** — nötig für Frame Generation
+  (DLSS 3). Zum Ändern braucht es Administratorrechte und einen Neustart, darum
+  öffnet der Knopf die Seite von Windows.
+- **Resizable BAR** — an, erreicht der Prozessor den ganzen Grafikspeicher auf
+  einmal; manche Spiele laufen damit schneller, welche, wählt der
+  Grafiktreiber. Eingeschaltet wird es im BIOS (Resizable BAR und Above 4G
+  Decoding; AMD: Smart Access Memory), darum wird es nur gezeigt.
+- **Graphics card slot** — wie viele PCIe-Lanes die Karte nutzt und ob das
+  alle sind, die sie kann (x8 statt x16 heißt oft: falscher Steckplatz,
+  Riser-Kabel oder Lanes mit einer SSD geteilt). Im Leerlauf sinkt das Tempo —
+  das ist normal, darum zählen nur die Lanes.
+- **Windows Update active hours** — außerhalb davon darf Windows für ein Update
+  neu starten, auch während deines Abendspiels. Der Knopf öffnet die Seite von
+  Windows.
+- **Do not disturb while playing** — Windows kann Benachrichtigungen
+  zurückhalten, solange ein Spiel im Vollbild läuft; kein Programm kann das lesen
+  oder setzen, darum öffnet der Knopf die Seite von Windows.
+
+*Set it* ändert genau diese eine Einstellung. *Put it back* stellt genau das
+wieder her, was vorher da war — nur solange es noch so steht, wie BrightRaider
+es hinterlassen hat; hast du oder Windows es inzwischen geändert, gilt das.
+Nichts davon wird als Beschleunigung verkauft: nur Einstellungen mit echter,
+bekannter Wirkung.
+
+### Standby, Fokus und Bildwiederholrate im Spiel — neu in V1.5
+
+- **Kein Standby mitten im Spiel** (Kostenlos) — solange ein Spiel vorne ist,
+  warten Bildschirmschoner und Energiesparmodus; eine lange Zwischensequenz oder
+  ein reines Controller-Spiel wird nicht unterbrochen.
+- **Wer hat dir das Spiel weggenommen?** (Kostenlos) — springt ein anderes
+  Fenster vor dein Spiel, ohne dass du eine Taste gedrückt oder geklickt hast
+  (ein Launcher, ein Updater, ein Chat), nennt es ein kurzer Hinweis.
+- **Hz-Check** (Pro) — einmal pro Spielstart: Läuft der Bildschirm des Spiels
+  unter der Bildwiederholrate, die er bei seiner Auflösung kann, bekommst du
+  Bescheid. Ein Treiber-Update oder ein neues Kabel kann sie zurücksetzen. Es
+  wird nichts geändert — einstellen unter *Windows-Einstellungen → Anzeige →
+  Erweiterte Anzeige*.
 
 ### Global EIN/AUS (Numpad Entf — Kostenlos)
 

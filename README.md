@@ -9,11 +9,13 @@ One EXE under 6 MB, nothing to install, ready 0.2 s after you start it. Works wi
 ![Windows](https://img.shields.io/badge/Windows-10%2F11-blue) ![NVIDIA](https://img.shields.io/badge/NVIDIA-supported-green) ![AMD](https://img.shields.io/badge/AMD-supported-red)
 [![Downloads](https://img.shields.io/github/downloads/BrightRaider/BrightRaider/total?label=Downloads&color=brightgreen)](https://github.com/BrightRaider/BrightRaider/releases)
 
-**[⬇ Download](https://gitlab.com/BrightRaider/BrightRaider/-/releases/permalink/latest)** · **[🌐 Website](https://brightraider.gitlab.io/BrightRaider/)** · **[⭐ Get Pro — €5.49 once](https://brightraider.lemonsqueezy.com/checkout/buy/9b93d8c0-262f-43a4-bd41-167557efb156)** · 🇩🇪 [Deutsch](#deutsch)
+**[⬇ Download](https://gitlab.com/BrightRaider/BrightRaider/-/releases/permalink/latest)** · **[🌐 Website](https://brightraider.gitlab.io/BrightRaider/)** · **[⭐ Get Pro + All Modules — €7.99 once](https://brightraider.lemonsqueezy.com/checkout/buy/bf871daf-c96e-44ae-92b1-59ca7c1556d3)** · 🇩🇪 [Deutsch](#deutsch)
 
-## 🆕 What's new in V1.4
+## 🆕 What's new
 
-**Back to light:** ready in 0.2 s, 24 MB in the tray, 14 MB on disk. A setup that walks you through, a new settings window with a guide beside every page, the G-SYNC / FreeSync setup the Blur Busters way, **updates in one click**, the Windows key blocked in games, your microphone on one key — and modules that download and update by themselves. [Release notes](https://gitlab.com/BrightRaider/BrightRaider/-/releases/v1.4.0) · [Changelog](docs/CHANGELOG_PUBLIC.txt)
+**V1.5:** finds your installed games, a PC check for the Windows settings that matter in games, no standby and no language switch mid-game, and you see which window took your game away. [Release notes](https://gitlab.com/BrightRaider/BrightRaider/-/releases/v1.5.0)
+
+**V1.4 — back to light:** ready in 0.2 s, 24 MB in the tray, 14 MB on disk. A setup that walks you through, a new settings window with a guide beside every page, the G-SYNC / FreeSync setup the Blur Busters way, **updates in one click**, the Windows key blocked in games, your microphone on one key — and modules that download and update by themselves. [Release notes](https://gitlab.com/BrightRaider/BrightRaider/-/releases/v1.4.0) · [Changelog](docs/CHANGELOG_PUBLIC.txt)
 
 ## Before / After
 
@@ -23,10 +25,10 @@ One EXE under 6 MB, nothing to install, ready 0.2 s after you start it. Works wi
 
 **Games & FPS — the Free killer feature.** Colours and FPS limit per game, switched by themselves on Alt-Tab; the G-SYNC / FreeSync setup under *Advanced*.
 
-<img src="assets/screenshots/v1.4/settings-games-fps.png" alt="Games & FPS page" width="780">
+<img src="assets/screenshots/v1.5/settings-games-fps.png" alt="Games & FPS page" width="780">
 
 <details>
-<summary><b>📸 See the settings window</b> (click to expand — 8 more screenshots)</summary>
+<summary><b>📸 See the settings window</b> (click to expand — more screenshots, V1.5)</summary>
 
 <br>
 
@@ -34,33 +36,61 @@ One EXE under 6 MB, nothing to install, ready 0.2 s after you start it. Works wi
 
 <img src="assets/screenshots/v1.0/mapscanner-overlay.png" alt="Map Scanner overlay in the game" width="476">
 
+**App & License with the PC check.** Language, theme, notifications, your licence — and the PC check: the Windows settings that quietly hurt your games, each set (and put back) with one click.
+
+<img src="assets/screenshots/v1.5/settings-app-license.png" alt="App & License page with the PC check" width="780">
+
+**Find my games.** *+ Add game* lists the games installed on this PC, not only the running ones.
+
+<img src="assets/screenshots/v1.5/settings-find-my-games.png" alt="Game picker with the installed games" width="780">
+
 **Colour profiles.** 9 profiles, each with Gamma / Contrast / Vibrance / Shadow Boost, its key right next to it, and dimming for your other screens.
 
-<img src="assets/screenshots/v1.4/settings-colour-profiles.png" alt="Colour profiles page" width="780">
+<img src="assets/screenshots/v1.5/settings-colour-profiles.png" alt="Colour profiles page" width="780">
 
-**A guide beside every page.** What happens, how to set it up, what to try when something is off — here for the Map Scanner.
+**Auto-Brightness (Pro).** Reads how bright the scene is and blends between your profiles.
 
-<img src="assets/screenshots/v1.4/settings-mapscanner-guide.png" alt="Map Scanner page with its guide" width="780">
+<img src="assets/screenshots/v1.5/settings-auto-brightness.png" alt="Auto-Brightness page" width="780">
 
 **Audio (Pro).** Mute only the game, mute teammates, Footstep Booster, output switcher — every key on the page.
 
-<img src="assets/screenshots/v1.4/settings-audio.png" alt="Audio page" width="780">
+<img src="assets/screenshots/v1.5/settings-audio.png" alt="Audio page" width="780">
 
 **Crosshair (Pro).** Click-through overlay, 6 styles, colour, outline, live preview — remembered per game.
 
-<img src="assets/screenshots/v1.4/settings-crosshair.png" alt="Crosshair page" width="780">
+<img src="assets/screenshots/v1.5/settings-crosshair.png" alt="Crosshair page" width="780">
 
-**Arc Raiders module.** All four tools on one page with their keys and one switch — the module downloads and updates by itself.
+**Movement (Pro).** Autorun on one key, with sprint — in any game.
 
-<img src="assets/screenshots/v1.4/settings-arc-raiders.png" alt="Arc Raiders module page" width="780">
+<img src="assets/screenshots/v1.5/settings-movement.png" alt="Movement page" width="780">
+
+**Performance (Pro).** High priority for your game while it runs.
+
+<img src="assets/screenshots/v1.5/settings-performance.png" alt="Performance page" width="780">
+
+**Arc Raiders module.** All four tools on one page with their keys and one switch — the module downloads and updates by itself. Part of *Pro + All Modules*.
+
+<img src="assets/screenshots/v1.5/settings-arc-raiders.png" alt="Arc Raiders module page" width="780">
+
+**A guide beside every page.** What happens, how to set it up, what to try when something is off — here for the Map Scanner.
+
+<img src="assets/screenshots/v1.5/settings-mapscanner-guide.png" alt="Map Scanner page with its guide" width="780">
+
+**Autoscrapper.** Your rules decide what is scrapped or sold; a test run touches nothing.
+
+<img src="assets/screenshots/v1.5/settings-autoscrapper.png" alt="Autoscrapper page" width="780">
 
 **QuickSelect.** Your game keys once in *Setup*, then one row per item; *All columns* shows the rest.
 
-<img src="assets/screenshots/v1.4/settings-quickselect.png" alt="QuickSelect page" width="780">
+<img src="assets/screenshots/v1.5/settings-quickselect.png" alt="QuickSelect page" width="780">
+
+**QuickSave.** One key moves an item into your safe pocket and back.
+
+<img src="assets/screenshots/v1.5/settings-quicksave.png" alt="QuickSave page" width="780">
 
 **All keys.** Every key in one place, with conflicts — each one is also on its feature's page.
 
-<img src="assets/screenshots/v1.4/settings-all-keys.png" alt="All keys page" width="780">
+<img src="assets/screenshots/v1.5/settings-all-keys.png" alt="All keys page" width="780">
 
 </details>
 
@@ -101,13 +131,14 @@ BrightRaider's display and colour features work like your NVIDIA or AMD control 
 - **No Windows key in games** (no Start menu, no Sticky Keys pop-up) · **the mouse stays on the game's screen** · **your microphone on one key**.
 - **Keys your way** — every key rebindable, with Ctrl / Alt / Shift, mouse buttons and the wheel; a key bound twice is found and shown.
 - **A setup that walks you through**, a **guide beside every settings page**, Ctrl+F finds any setting.
+- **Find my games** in Steam, Epic, GOG, Battle.net, Ubisoft and Riot, and a **PC check** for the Windows settings that matter in games — each set and put back with one click.
 - **Updates in one click** from the tray, signed and checked.
 - **Your calibration stays safe** — your own colour calibration is saved at the first start and put back on exit, even after a crash.
 - NVIDIA, AMD and Intel · multi-monitor · break reminder · start with Windows.
 
-### Pro — €5.49 once, for every game
+### Pro — €5.99 once, for every game
 
-One key unlocks everything below, in every game — and every module, Arc Raiders now and every one after it.
+One key unlocks everything below, in every game. **[Pro + All Modules](https://brightraider.lemonsqueezy.com/checkout/buy/bf871daf-c96e-44ae-92b1-59ca7c1556d3) (€7.99)** adds every module too — Arc Raiders now and every one after it. Already Pro? **[Upgrade to all modules](https://brightraider.lemonsqueezy.com/checkout/buy/badff43f-c1cd-49d7-ae15-291c1c36cf2e)** for €2.99. Pro bought before V1.5 keeps every module.
 
 - **Auto-Brightness** — reads how bright the scene is and blends between your profiles; set up in two clicks. 📖 [Guide](docs/AutoBrightness_Guide.md)
 - **Profile editor + profiles 4–9.**
@@ -123,7 +154,7 @@ One key unlocks everything below, in every game — and every module, Arc Raider
 
 Switch a module on in the setup or under *Modules*: it downloads by itself, updates on its own, and loads only with BrightRaider's signature. If you don't play that game, you never get it.
 
-**[Arc Raiders](docs/modules/arc-raiders/README.md)** (8 MB, Pro)
+**[Arc Raiders](docs/modules/arc-raiders/README.md)** (8 MB, in Pro + All Modules)
 - **Map Scanner** — hold M on the map: evac timers, map conditions and hatch states as a colour-coded overlay, plus an evac alarm; name the exits yourself. 📖 [Guide](docs/modules/arc-raiders/MapScanner_Guide.md)
 - **Autoscrapper** — press F5 with the stash open: it reads the whole stash and scraps or sells by your rules — by default only after you confirm the list. 📖 [Guide](docs/modules/arc-raiders/Autoscrapper_Guide.md)
 - **QuickSelect** — one key uses an item from your quick-use wheel. 📖 [Guide](docs/modules/arc-raiders/QuickSelect_Guide.md)
@@ -161,12 +192,12 @@ On Free, profiles 1–3 switch as they are; for your own colours per game, use *
 
 ## Get started
 
-1. **[Download](https://gitlab.com/BrightRaider/BrightRaider/-/releases/permalink/latest)** `BrightRaider-1.4.0.zip`, unpack it anywhere and start `BrightRaider.exe` — no installation. The Arc Raiders module is in the ZIP too (folder `plugins` next to the EXE). Also on [GitHub](https://github.com/BrightRaider/BrightRaider/releases/latest). Only took `arc_raiders.dll`? Put it in a folder `plugins` next to `BrightRaider.exe` and restart BrightRaider.
+1. **[Download](https://gitlab.com/BrightRaider/BrightRaider/-/releases/permalink/latest)** `BrightRaider.exe` and start it — no installation. Also on [GitHub](https://github.com/BrightRaider/BrightRaider/releases/latest).
 2. The setup walks you through: keyboard, brightness, your games, FPS, sound, crosshair, notifications, modules.
 3. Press a profile key — the brightness switches at once, even in fullscreen.
-4. **Pro:** buy a key at **[Lemon Squeezy (€5.49)](https://brightraider.lemonsqueezy.com/checkout/buy/9b93d8c0-262f-43a4-bd41-167557efb156)**, then *Settings → App & License → Activate Pro license…* and paste it. No subscription; internet once for activation, offline after that.
+4. **Pro:** buy a key — **[Pro + All Modules (€7.99)](https://brightraider.lemonsqueezy.com/checkout/buy/bf871daf-c96e-44ae-92b1-59ca7c1556d3)** or **[Pro (€5.99)](https://brightraider.lemonsqueezy.com/checkout/buy/dbe250fc-e9da-41fc-9bef-d9a66665931d)** — then *Settings → App & License → Activate Pro license…* and paste it. No subscription; internet once for activation, offline after that.
 
-**Coming from an older version?** Exit it in the tray first (right-click → **Exit**), then start the new `BrightRaider.exe` — settings, profiles, keys and your Pro key carry over. Keys from V9.x still work; enter them once. Key not arrived, or activation limit reached? See the [known-issues post](https://github.com/BrightRaider/BrightRaider/issues/74).
+**Coming from an older version?** Exit it in the tray first (right-click → **Exit**), then start the new `BrightRaider.exe` — settings, profiles, keys and your Pro key carry over. Keys from V9.x still work; enter them once. One key is for one PC: moving to a new one, deactivate it on the old one first (*App & License → Deactivate on this PC*). Key not arrived, or activation limit reached? See the [known-issues post](https://github.com/BrightRaider/BrightRaider/issues/74).
 
 **First start:** Windows asks once for admin rights. BrightRaider sets one registry value that lets Windows apply the full brightness range — the same one display calibration tools use, harmless, removable any time:
 
@@ -248,7 +279,7 @@ Brightness, colours, FPS limit and the overlays work next to the game, not in it
 <details>
 <summary><b>Do I need Pro?</b></summary>
 
-No. Free covers what most players need: profiles on a key, colours and FPS limit per game, the G-SYNC / FreeSync setup. Pro adds sound, crosshair, Auto-Brightness, Autorun and every module.
+No. Free covers what most players need: profiles on a key, colours and FPS limit per game, the G-SYNC / FreeSync setup. Pro adds sound, crosshair, Auto-Brightness and Autorun; *Pro + All Modules* adds every module.
 
 </details>
 
@@ -306,11 +337,13 @@ BrightRaider ist ein kleines Windows-Tray-Tool, das Helligkeit, Kontrast und Dig
 
 Eine EXE unter 6 MB, nichts zu installieren, 0,2 s nach dem Start bereit. Für jede Tastatur — mit Numpad, ohne Numpad oder ganz selbst belegt.
 
-**[⬇ Download](https://gitlab.com/BrightRaider/BrightRaider/-/releases/permalink/latest)** · **[🌐 Website](https://brightraider.gitlab.io/BrightRaider/)** · **[⭐ Pro — 5,49 € einmalig](https://brightraider.lemonsqueezy.com/checkout/buy/9b93d8c0-262f-43a4-bd41-167557efb156)**
+**[⬇ Download](https://gitlab.com/BrightRaider/BrightRaider/-/releases/permalink/latest)** · **[🌐 Website](https://brightraider.gitlab.io/BrightRaider/)** · **[⭐ Pro + alle Module — 7,99 € einmalig](https://brightraider.lemonsqueezy.com/checkout/buy/bf871daf-c96e-44ae-92b1-59ca7c1556d3)**
 
-### 🆕 Neu in V1.4
+### 🆕 Neu
 
-**Wieder leicht:** in 0,2 s bereit, 24 MB im Tray, 14 MB auf der Platte. Ein Assistent, der durch alles führt, ein neues Einstellungsfenster mit einer Anleitung neben jeder Seite, G-SYNC / FreeSync nach Blur Busters, **Updates mit einem Klick**, die Windows-Taste im Spiel gesperrt, das Mikrofon auf einer Taste — und Module, die sich selbst laden und aktualisieren. [Release Notes](https://gitlab.com/BrightRaider/BrightRaider/-/releases/v1.4.0) · [Changelog](docs/CHANGELOG_PUBLIC.txt)
+**V1.5:** findet deine installierten Spiele, ein PC-Check für die Windows-Einstellungen, die im Spiel zählen, kein Standby und kein Sprachwechsel mitten im Spiel, und du siehst, welches Fenster dir das Spiel weggenommen hat. [Release Notes](https://gitlab.com/BrightRaider/BrightRaider/-/releases/v1.5.0)
+
+**V1.4 — wieder leicht:** in 0,2 s bereit, 24 MB im Tray, 14 MB auf der Platte. Ein Assistent, der durch alles führt, ein neues Einstellungsfenster mit einer Anleitung neben jeder Seite, G-SYNC / FreeSync nach Blur Busters, **Updates mit einem Klick**, die Windows-Taste im Spiel gesperrt, das Mikrofon auf einer Taste — und Module, die sich selbst laden und aktualisieren. [Release Notes](https://gitlab.com/BrightRaider/BrightRaider/-/releases/v1.4.0) · [Changelog](docs/CHANGELOG_PUBLIC.txt)
 
 ### Warum BrightRaider?
 
@@ -327,9 +360,10 @@ Die Anzeige- und Farbfunktionen arbeiten wie die Systemsteuerung von NVIDIA oder
 - **Jedes Spiel sein eigenes** — Gamma / Kontrast / Vibrance / Farbton und FPS-Limit pro Spiel, aktiv, solange das Spiel vorne ist.
 - **G-SYNC / FreeSync** nach Blur Busters, mit genauem Rückgängig · **HDR pro Spiel** · **andere Bildschirme abdunkeln**.
 - **Windows-Taste im Spiel gesperrt** · **Maus bleibt auf dem Spielbildschirm** · **Mikrofon auf einer Taste**.
+- **Deine Spiele finden** (Steam, Epic, GOG, Battle.net, Ubisoft, Riot) und ein **PC-Check** für die Windows-Einstellungen, die im Spiel zählen.
 - Jede Taste frei belegbar, doppelt belegte Tasten werden gefunden · Assistent, Anleitung neben jeder Seite, Suche mit Strg+F · **Updates mit einem Klick** · deine Farbkalibrierung bleibt sicher.
 
-**Pro — 5,49 € einmalig, für jedes Spiel und jedes Modul**
+**Pro — 5,99 € einmalig, für jedes Spiel** · **[Pro + alle Module](https://brightraider.lemonsqueezy.com/checkout/buy/bf871daf-c96e-44ae-92b1-59ca7c1556d3) (7,99 €)** bringt dazu jedes Modul, auch die späteren · schon Pro? **[Upgrade](https://brightraider.lemonsqueezy.com/checkout/buy/badff43f-c1cd-49d7-ae15-291c1c36cf2e)** für 2,99 € · Pro, gekauft vor V1.5, behält alle Module.
 - **Auto-Helligkeit**, **Profil-Editor und Profile 4–9**.
 - **Footstep Booster**, **nur das Spiel stumm** (tippen: stumm, halten: leiser), **Mitspieler stumm**, **Lautsprecher ↔ Headset** auf einer Taste.
 - **Fadenkreuz** pro Spiel, **Autorun**, **Prozess-Optimierer**.
@@ -355,11 +389,11 @@ Die Tasten des Arc-Moduls stehen [beim Modul](docs/modules/arc-raiders/README.md
 
 ### Loslegen
 
-1. **[Herunterladen](https://gitlab.com/BrightRaider/BrightRaider/-/releases/permalink/latest)**: `BrightRaider-1.4.0.zip` irgendwo entpacken, `BrightRaider.exe` starten — keine Installation. Das Arc-Raiders-Modul ist mit in der ZIP (Ordner `plugins` neben der EXE). Auch auf [GitHub](https://github.com/BrightRaider/BrightRaider/releases/latest). Nur `arc_raiders.dll` geladen? In einen Ordner `plugins` neben `BrightRaider.exe` legen und BrightRaider neu starten.
+1. **[Herunterladen](https://gitlab.com/BrightRaider/BrightRaider/-/releases/permalink/latest)**, `BrightRaider.exe` starten — keine Installation. Auch auf [GitHub](https://github.com/BrightRaider/BrightRaider/releases/latest).
 2. Der Assistent führt durch alles: Tastatur, Helligkeit, deine Spiele, FPS, Sound, Fadenkreuz, Meldungen, Module.
-3. **Pro:** Schlüssel bei **[Lemon Squeezy (5,49 €)](https://brightraider.lemonsqueezy.com/checkout/buy/9b93d8c0-262f-43a4-bd41-167557efb156)** kaufen, dann *Settings → App & License → Activate Pro license…*. Kein Abo; Internet einmal zur Aktivierung.
+3. **Pro:** Schlüssel kaufen — **[Pro + alle Module (7,99 €)](https://brightraider.lemonsqueezy.com/checkout/buy/bf871daf-c96e-44ae-92b1-59ca7c1556d3)** oder **[Pro (5,99 €)](https://brightraider.lemonsqueezy.com/checkout/buy/dbe250fc-e9da-41fc-9bef-d9a66665931d)** — dann *Settings → App & License → Activate Pro license…*. Kein Abo; Internet einmal zur Aktivierung.
 
-Von einer älteren Version? Erst die alte im Tray beenden (Rechtsklick → **Exit**), dann die neue `BrightRaider.exe` starten — Einstellungen, Profile, Tasten und Pro-Schlüssel werden übernommen. Beim ersten Start fragt Windows einmal nach Adminrechten, für den vollen Helligkeitsbereich; ganz wirkt er nach einem Windows-Neustart. Virenscanner-Warnung? Ein bekannter Fehlalarm — geprüft von Microsoft und VirusTotal: **[Sicherheit](docs/Safety.md#deutsch)**.
+Von einer älteren Version? Erst die alte im Tray beenden (Rechtsklick → **Exit**), dann die neue `BrightRaider.exe` starten — Einstellungen, Profile, Tasten und Pro-Schlüssel werden übernommen. Ein Schlüssel ist für einen PC: Wechselst du den Rechner, gib ihn auf dem alten zuerst frei (*App & License → Deactivate on this PC*). Beim ersten Start fragt Windows einmal nach Adminrechten, für den vollen Helligkeitsbereich; ganz wirkt er nach einem Windows-Neustart. Virenscanner-Warnung? Ein bekannter Fehlalarm — geprüft von Microsoft und VirusTotal: **[Sicherheit](docs/Safety.md#deutsch)**.
 
 <a name="anti-cheat-de"></a>
 
@@ -371,7 +405,7 @@ BrightRaider verändert **keine** Spieldateien und keinen Spielspeicher, injizie
 
 **Funktioniert es mit anderen Spielen?** Ja — BrightRaider ändert die Anzeige, nicht das Spiel.
 
-**Brauche ich Pro?** Nein. Free deckt ab, was die meisten brauchen: Profile auf Taste, Farben und FPS-Limit pro Spiel, G-SYNC / FreeSync. Pro bringt Sound, Fadenkreuz, Auto-Helligkeit, Autorun und jedes Modul.
+**Brauche ich Pro?** Nein. Free deckt ab, was die meisten brauchen: Profile auf Taste, Farben und FPS-Limit pro Spiel, G-SYNC / FreeSync. Pro bringt Sound, Fadenkreuz, Auto-Helligkeit und Autorun; *Pro + alle Module* dazu jedes Modul.
 
 **Fadenkreuz oder Map Scanner sind nicht zu sehen.** Stell das Spiel auf **randloses Fenster** — über exklusivem Vollbild zeichnet Windows nichts.
 

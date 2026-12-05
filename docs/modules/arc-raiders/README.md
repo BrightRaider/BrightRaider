@@ -29,8 +29,9 @@ BrightRaider's signature. Updates come on their own: when the module needs a
 fix, the tray offers *Install Arc Raiders …* and only the module is downloaded —
 nothing installs without your click, and never while a game is in front.
 
-Your Pro key unlocks it — every key, including the ones bought before V1.4.
-Without Pro, every page can still be opened and set up.
+It comes with **Pro + All Modules** or the **Upgrade: All Modules** — and every
+Pro key bought before V1.5 unlocks it, every later module too. Without it, every
+page can still be opened and set up.
 
 The module lives in `%LOCALAPPDATA%\BrightRaider\modules\`.
 
@@ -121,7 +122,8 @@ the number of open evacuation points: **Night Raid** (2 points, hatches closed),
 **Electromagnetic Storm** (3 points, hatches closed), **Husk Graveyard**,
 **Locked Gate**, **Uncovered Caches**, and **Hidden Bunker** (Spaceport — 3
 points, hatches closed), and the **ARC Frigate** event (all evac points open).
-The condition name appears in the overlay.
+The condition name appears in the overlay, for the others too (**Cold Snap**,
+Hurricane, Harvester, ...).
 
 **Your own names for the exits** (new in V1.4): *Advanced: your own names for
 the exits* lists every exit of every map. Type what you call it — a landmark, a
@@ -286,8 +288,9 @@ Braucht das Modul einen Fix, bietet das Tray *Install Arc Raiders …* an, und n
 das Modul wird geladen — nichts installiert sich ohne deinen Klick, und nie,
 während ein Spiel vorne ist.
 
-Dein Pro-Schlüssel schaltet es frei — jeder Schlüssel, auch die vor V1.4
-gekauften. Ohne Pro lässt sich jede Seite trotzdem öffnen und einrichten.
+Es gehört zu **Pro + All Modules** oder zum **Upgrade: All Modules** — und jeder
+vor V1.5 gekaufte Pro-Schlüssel schaltet es frei, jedes spätere Modul ebenso.
+Ohne lässt sich jede Seite trotzdem öffnen und einrichten.
 
 Das Modul liegt in `%LOCALAPPDATA%\BrightRaider\modules\`.
 

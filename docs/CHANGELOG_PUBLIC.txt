@@ -3,6 +3,89 @@
 ================================================================
 
 
+[ V1.5.0 ] - Your PC, ready to play
+
+  Settings, profiles, keys and your license carry over.
+
+  Find my games (#87, thanks @sabala)
+  - BrightRaider can look for the games installed in Steam, Epic, GOG,
+    Battle.net, Ubisoft and Riot. It asks first and only reads the game
+    libraries on your PC - nothing is sent. The games show at the top of every
+    place that picks one (Games & FPS, the setup, the lists) and are found
+    again at every start.
+
+  PC check (App & License)
+  - Windows settings that change how games play or sound, each with how it
+    stands: calls turning the game down, Enhance pointer precision, Game Bar
+    background recording, the Xbox button opening Game Bar, Game Mode.
+    "Set it" changes one, "Put it back" restores exactly what was there while
+    nobody changed it since.
+  - Resizable BAR and the graphics card's PCIe lanes (x8 instead of x16
+    often means the wrong slot) - shown, set in the BIOS or by the slot.
+  - GPU scheduling, Windows Update active hours and Do not disturb while
+    playing are shown with Windows' own page to change them.
+
+  In your games
+  - Standby and the screen saver wait while a game is in front.
+  - New switch on All keys: Block the language switch in games - Alt+Shift
+    and Ctrl+Shift no longer switch the keyboard layout mid-game.
+  - A window that jumps in front of your game without you pressing anything
+    is named in a short note.
+  - A game that comes up muted from last time, with no mute icon to show it,
+    gets a short note how to bring the sound back - Free too.
+  - Hz check (Pro): once per game start, told when the screen runs below the
+    refresh rate it offers. Nothing is changed.
+  - Win+Shift+S (the snipping tool) no longer dims the other screen.
+  - A chosen screen that is unplugged or renumbered by Windows no longer stops the profiles: they go to all screens.
+
+  Modules
+  - The setup offers the Arc Raiders module switched on.
+  - Arc Raiders module updated: the five trinkets of the latest patch, more
+    tiles of a real stash recognised.
+  - Ready for Arc's update 2.6.0: the Autoscrapper scrolls through the stash
+    again (#104, thanks @mtterry). V1.4 gets this module update from the
+    tray already.
+  - Map Scanner: recognises the Cold Snap map condition.
+
+  Fixed
+  - Module keys, the Footstep Booster and per-game Autorun work with Switch
+    automatically off (#95, thanks @shuA987).
+  - Autoscrapper: every tile read again right before it is touched, items
+    marked with the eye and stacks that can't be counted stay, Esc or leaving
+    the game stops the reading, rules changed in the review count at once,
+    works on a second screen.
+  - Off is off: no colours, FPS limit, cursor lock or key guards while
+    BrightRaider is switched off.
+  - Footstep Booster finds late or moved game sound; a crash no longer leaves
+    the game quieter.
+  - Autorun on F stays; keys held through an Alt-Tab, quick second presses and
+    one key with different modifiers behave.
+  - Setup shows your own keys and clicking through changes nothing; Reset keeps
+    a module on; Reset all covers every profile and game.
+  - Auto-Brightness set up on the game's screen and over the profiles in use;
+    ranges that touch give the right profile.
+  - Colours go back on the right screen; G-SYNC / FreeSync Undo says when the
+    driver didn't answer; AMD profiles land after a switch.
+  - Map Scanner timers no longer run late; the cursor comes back after a scan;
+    Blue Gate's Warehouse no longer reads a few seconds off under a hatch icon.
+  - HDR switched by hand stays until the game ends; dimmed screens get the
+    profile back.
+  - Apply keeps what the tray changed; Mouse 4/5 bound in BrightRaider no
+    longer send the browser back; one game straight to another releases the
+    first.
+  - App & License and Audio fit without scrolling: the PC check folds, the
+    voice chat apps are under Audio > Advanced.
+  - The language choice is gone until German texts exist.
+  - Started twice: an older version running is named, the same version opens
+    its settings.
+  - When GitHub can't be reached, updates, modules and the links in the app
+    come from GitLab (brightraider.gitlab.io/BrightRaider).
+
+  Pro and modules
+  - Pro (the app) EUR 5.99, Pro + All Modules EUR 7.99, Upgrade: All Modules
+    for Pro owners EUR 2.99.
+  - Pro bought before V1.5 keeps everything, every module included.
+
 [ V1.4.0 ] - Lighter, faster, and Arc Raiders as a module
 
   Coming from V1.2.3? V1.3.0 was a test version only - everything listed
