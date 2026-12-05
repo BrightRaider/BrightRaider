@@ -27,11 +27,12 @@ The app runs silently in your system tray and uses almost no resources. **One
 EXE, no installation.** A short setup walks you through everything on first
 launch.
 
-> **New in V1.4 — BrightRaider grows up.** The core is a tool for **every PC
-> game**: colours, FPS, sound, crosshair, autorun. The ARC Raiders helpers (Map
-> Scanner, Autoscrapper, QuickSelect, QuickSave) are its first **module**, with
-> their own page and one switch: *Settings → Modules → Arc Raiders*. Every
-> settings page has a **Guide** beside it. Everything about the module:
+> **New in V1.6 — every game.** Rewind keeps the last minutes of your game for
+> a clip on one key, Playtime shows how long you play, Helldivers 2 comes as a
+> preview, Night colours warm up your desktop in the evening, and every game can
+> have its own resolution, refresh rate and borderless window. Modules are
+> switched on under *Settings → Modules*; new ones find you in the setup.
+> Everything about the Arc Raiders tools:
 > **[Arc Raiders module](modules/arc-raiders/README.md)**.
 
 ### Free features
@@ -45,12 +46,12 @@ launch.
 - Per-game Auto-HDR — turn Windows HDR on/off automatically per game
 - Dim other displays — darkens your other screens while the game is in front
 - **G-SYNC / FreeSync setup** the Blur Busters way — V-SYNC, low latency and the
-  right FPS limit in the driver, with an exact Undo (new in V1.4)
-- **Setup assistant** and a **Guide** beside every settings page (new in V1.4)
-- **Updates in one click** from the tray, signed and checked (new in V1.4)
+  right FPS limit in the driver, with an exact Undo
+- **Setup assistant** and a **Guide** beside every settings page
+- **Updates in one click** from the tray, signed and checked
 - **Windows key blocked in games** and **the mouse kept on the game's screen**,
-  both optional (new in V1.4)
-- **Microphone key** — mutes your microphone in every app (new in V1.4)
+  both optional
+- **Microphone key** — mutes your microphone in every app
 - **Find my games** — the games installed in Steam, Epic, GOG, Battle.net,
   Ubisoft and Riot in every game list, after you say yes (new in V1.5)
 - **PC check** — Windows settings that matter for games, one click to set,
@@ -93,7 +94,7 @@ games once Pro is active.
 - **Mute Teammates** — one key mutes your voice chat apps (Discord, TeamSpeak …),
   with mute icons on screen.
 - **Crosshair Overlay** — click-through crosshair, 6 styles, custom colour, size
-  (1–50 px), optional outline; remembered per game (new in V1.4).
+  (1–50 px), optional outline; remembered per game.
 - **Audio Output Switcher** — cycle the default output device with a hotkey;
   optional auto-switch when a game starts/closes.
 - **Up to 9 profiles** (Numpad 1–9) with a full custom editor (Gamma, Contrast,
@@ -128,7 +129,7 @@ included. **Pro bought before V1.5 keeps everything, every module included.**
 ### System requirements
 
 - Windows 10 or 11 (x64)
-- Nothing to install — one EXE under 6 MB; the Arc Raiders module downloads
+- Nothing to install — one EXE under 7 MB; the Arc Raiders module downloads
   when you switch it on
 - NVIDIA (GeForce, RTX, Quadro) or AMD (Radeon, RX) GPU
 - Also works on Intel / other GPUs (Gamma + Contrast only)
@@ -155,7 +156,7 @@ allows gamma adjustments:
 
 The UAC prompt appears only once. After that, the app runs without admin rights.
 
-### Setup and the settings window (new in V1.4)
+### Setup and the settings window
 
 **The setup** opens at the first start — and **once after updating to 1.4**
 from an older version. Every page already shows what you have: **Next** keeps it,
@@ -193,12 +194,12 @@ layout).
   runs in your games once Pro is active.
 - **Search** (Ctrl+F, top of the sidebar) jumps to any setting. **Size**
   (*App & License*, also Ctrl + / −) makes everything 70–150 % as large; on a
-  wide window the cards sit side by side (new in V1.4).
+  wide window the cards sit side by side.
 - **Report a problem…** (*App & License*) puts your version, system and the end
   of the log together and opens a new issue for you to check and send
-  (new in V1.4).
+ .
 
-**Modules** (new in V1.4): the Arc Raiders tools are a module. Switch it on in
+**Modules**: the Arc Raiders tools are a module. Switch it on in
 the setup or on *Modules → Arc Raiders*, and BrightRaider downloads it (8 MB)
 into `%LOCALAPPDATA%\BrightRaider\modules` and loads it — only with
 BrightRaider's signature. When a newer Arc Raiders module is out, a notice and
@@ -367,7 +368,7 @@ next start — Windows would otherwise remember the mute. An app that is not
 running yet at that point (Discord starting after BrightRaider at logon) is
 unmuted as soon as it shows up.
 
-### Microphone key (Free) — new in V1.4
+### Microphone key (Free)
 
 One key mutes your microphone in Windows itself: Discord, TeamSpeak, the game's
 own voice chat — nobody hears you, in any app, until you press it again. A short
@@ -441,7 +442,7 @@ overlay mechanism as Discord / GeForce Experience). Toggle with Numpad + (or
 Insert). 6 styles, custom colour and size (1–50 px), optional outline, and *Aim
 pixel* for games that aim one pixel up and left. *Settings → Crosshair*.
 
-**Per game** (new in V1.4): any overlay on top of a game can cost it G-SYNC, so
+**Per game**: any overlay on top of a game can cost it G-SYNC, so
 the crosshair is remembered per game — switched on in one game, it stays off in
 the others until you switch it on there too.
 
@@ -501,7 +502,7 @@ of its own, already when you tab out); a cap you set yourself in the NVIDIA
 Control Panel is not touched. The driver reads the limit when the game starts, so **after you add or
 change a limit, close the game once and start it again.**
 
-### G-SYNC / FreeSync setup (Free) — new in V1.4
+### G-SYNC / FreeSync setup (Free)
 
 The variable-refresh setup the experts recommend ([Blur Busters — G-SYNC 101](https://blurbusters.com/gsync/gsync101-input-lag-tests-and-settings/14/)),
 done in the driver for you — in the setup, or under *Games & FPS → Advanced:
@@ -556,7 +557,7 @@ windowed-mode play. The one exception is the Global ON/OFF key when it sits on
 the numpad (the default): it keeps working everywhere. If you move it to an
 ordinary key, it follows this switch too.
 
-### Windows key and mouse in games (Free) — new in V1.4
+### Windows key and mouse in games (Free)
 
 Two switches on *All keys* and in the setup (page *Alt-Tab*; the mouse one only
 with two or more screens), both off by default. They work
@@ -709,7 +710,7 @@ that is automatic and needs no launcher.
   contrast work, vibrance and FPS limits don't).
 - If something looks wrong: just exit the app — everything resets automatically.
 
-### Updates in one click (Free) — new in V1.4
+### Updates in one click (Free)
 
 BrightRaider looks for a new version a few seconds after it starts and then once
 a day (*App & License → Check for updates*, on by default). When one is out, a
@@ -759,12 +760,13 @@ Die App läuft leise im System-Tray und verbraucht kaum Ressourcen. **Eine EXE,
 keine Installation.** Ein kurzer Einrichtungsassistent führt beim ersten Start
 durch alles.
 
-> **Neu in V1.4 — BrightRaider wird erwachsen.** Der Kern ist ein Tool für
-> **jedes PC-Spiel**: Farben, FPS, Ton, Fadenkreuz, Autorun. Die
-> ARC-Raiders-Helfer (Map Scanner, Autoscrapper, QuickSelect, QuickSave) sind
-> sein erstes **Modul**, mit eigener Seite und einem Schalter: *Einstellungen →
-> Modules → Arc Raiders*. Jede Einstellungsseite hat einen **Guide** daneben.
-> Alles zum Modul: **[Arc-Raiders-Modul](modules/arc-raiders/README.md#deutsch)**.
+> **Neu in V1.6 — jedes Spiel.** Rewind hält die letzten Minuten deines Spiels
+> für einen Clip auf einer Taste bereit, Playtime zeigt, wie lange du spielst,
+> Helldivers 2 kommt als Vorschau, Night colours machen den Desktop abends
+> wärmer, und jedes Spiel kann seine eigene Auflösung, Bildwiederholrate und ein
+> randloses Fenster haben. Module schaltest du unter *Einstellungen → Modules*
+> ein; neue finden dich im Assistenten. Alles zu den Arc-Raiders-Werkzeugen:
+> **[Arc-Raiders-Modul](modules/arc-raiders/README.md#deutsch)**.
 
 ### Kostenlose Funktionen
 
@@ -777,12 +779,12 @@ durch alles.
 - Auto-HDR pro Spiel — Windows-HDR automatisch an/aus pro Spiel
 - Andere Bildschirme abdunkeln — dunkelt deine anderen Bildschirme, solange das Spiel vorne ist
 - **G-SYNC-/FreeSync-Einrichtung** nach Blur Busters — V-SYNC, niedrige Latenz
-  und das passende FPS-Limit im Treiber, mit exaktem Rückgängig (neu in V1.4)
-- **Einrichtungsassistent** und ein **Guide** neben jeder Einstellungsseite (neu in V1.4)
-- **Updates mit einem Klick** aus dem Tray, signiert und geprüft (neu in V1.4)
+  und das passende FPS-Limit im Treiber, mit exaktem Rückgängig
+- **Einrichtungsassistent** und ein **Guide** neben jeder Einstellungsseite
+- **Updates mit einem Klick** aus dem Tray, signiert und geprüft
 - **Windows-Taste im Spiel gesperrt** und **die Maus bleibt auf dem
-  Spielbildschirm**, beides optional (neu in V1.4)
-- **Mikrofon-Taste** — schaltet dein Mikrofon in jeder App stumm (neu in V1.4)
+  Spielbildschirm**, beides optional
+- **Mikrofon-Taste** — schaltet dein Mikrofon in jeder App stumm
 - **Spiele finden** — die installierten Spiele aus Steam, Epic, GOG, Battle.net,
   Ubisoft und Riot in jeder Spielauswahl, nach deinem Ja (neu in V1.5)
 - **PC-Check** — Windows-Einstellungen, die für Spiele zählen, ein Klick zum
@@ -825,7 +827,7 @@ das Werkzeug, sobald Pro aktiv ist.
 - **Mitspieler stummschalten** — eine Taste schaltet deine Voice-Chat-Apps
   (Discord, TeamSpeak …) stumm, mit Stumm-Symbolen auf dem Bildschirm.
 - **Crosshair-Overlay** — Click-through-Fadenkreuz, 6 Stile, freie Farbe, Größe
-  (1–50 px), optionaler Umriss; pro Spiel gemerkt (neu in V1.4).
+  (1–50 px), optionaler Umriss; pro Spiel gemerkt.
 - **Audio-Ausgabe-Umschalter** — Standard-Ausgabegerät per Hotkey durchwechseln;
   optional automatisch beim Spielstart/-ende.
 - **Bis zu 9 Profile** (Numpad 1–9) mit vollem Editor (Gamma, Kontrast, Vibrance,
@@ -859,7 +861,7 @@ späteren. **Pro, gekauft vor V1.5, behält alles, jedes Modul inklusive.**
 ### Systemvoraussetzungen
 
 - Windows 10 oder 11 (x64)
-- Nichts zu installieren — eine EXE unter 6 MB; das Arc-Raiders-Modul kommt,
+- Nichts zu installieren — eine EXE unter 7 MB; das Arc-Raiders-Modul kommt,
   wenn du es einschaltest
 - NVIDIA (GeForce, RTX, Quadro) oder AMD (Radeon, RX) GPU
 - Läuft auch auf Intel / anderen GPUs (nur Gamma + Kontrast)
@@ -886,7 +888,7 @@ damit Windows Gamma-Anpassungen erlaubt:
 
 Die UAC-Abfrage kommt nur **einmal**. Danach läuft die App ohne Admin-Rechte.
 
-### Einrichtung und Einstellungsfenster (neu in V1.4)
+### Einrichtung und Einstellungsfenster
 
 **Der Einrichtungsassistent** öffnet beim ersten Start — und **einmal nach dem
 Update auf 1.4** von einer älteren Version. Jede Seite zeigt schon, was du hast:
@@ -924,12 +926,12 @@ Run the setup…* (dort wählst du auch ein anderes Tastaturlayout).
   dass das Werkzeug im Spiel läuft, sobald Pro aktiv ist.
 - **Suche** (Strg+F, oben in der Seitenleiste) springt zu jeder Einstellung.
   **Größe** (*App & License*, auch Strg + / −) macht alles 70–150 % groß; im
-  breiten Fenster stehen die Karten nebeneinander (neu in V1.4).
+  breiten Fenster stehen die Karten nebeneinander.
 - **Report a problem…** (*App & License*) stellt Version, System und das Ende
   des Logs zusammen und öffnet ein neues Issue, das du prüfst und abschickst
-  (neu in V1.4).
+ .
 
-**Module** (neu in V1.4): Die Arc-Raiders-Werkzeuge sind ein Modul. Im
+**Module**: Die Arc-Raiders-Werkzeuge sind ein Modul. Im
 Einrichtungsassistenten oder unter *Modules → Arc Raiders* einschalten, und
 BrightRaider lädt es herunter (8 MB) nach `%LOCALAPPDATA%\BrightRaider\modules`
 und lädt es — nur mit BrightRaiders Signatur. Gibt es ein neueres
@@ -1104,7 +1106,7 @@ sie beim nächsten Start wieder laut — Windows würde sich die Stummschaltung 
 merken. Eine App, die dann noch nicht läuft (Discord startet nach BrightRaider),
 wird laut geschaltet, sobald sie auftaucht.
 
-### Mikrofon-Taste (Kostenlos) — neu in V1.4
+### Mikrofon-Taste (Kostenlos)
 
 Eine Taste schaltet dein Mikrofon in Windows selbst stumm: Discord, TeamSpeak,
 der Voice-Chat des Spiels — niemand hört dich, in keiner App, bis du wieder
@@ -1180,7 +1182,7 @@ gleicher Mechanismus wie Discord / GeForce Experience). Umschalten mit Numpad +
 *Aim pixel* für Spiele, die einen Pixel links oben zielen. *Einstellungen →
 Crosshair*.
 
-**Pro Spiel** (neu in V1.4): Jedes Overlay über einem Spiel kann ihm G-SYNC
+**Pro Spiel**: Jedes Overlay über einem Spiel kann ihm G-SYNC
 kosten, deshalb merkt sich BrightRaider das Fadenkreuz pro Spiel — in einem
 Spiel eingeschaltet, bleibt es in den anderen aus, bis du es dort auch
 einschaltest.
@@ -1237,7 +1239,7 @@ NVIDIA-Systemsteuerung gesetzt hast, bleibt unberührt. Der Treiber liest das
 Limit beim Spielstart — **nach dem Hinzufügen oder Ändern das Spiel einmal neu
 starten.**
 
-### G-SYNC-/FreeSync-Einrichtung (Kostenlos) — neu in V1.4
+### G-SYNC-/FreeSync-Einrichtung (Kostenlos)
 
 Die Variable-Refresh-Einrichtung, die die Experten empfehlen ([Blur Busters —
 G-SYNC 101](https://blurbusters.com/gsync/gsync101-input-lag-tests-and-settings/14/)),
@@ -1297,7 +1299,7 @@ ist die Global-EIN/AUS-Taste, solange sie auf dem Ziffernblock liegt (Standard):
 sie wirkt überall. Liegt sie auf einer normalen Taste, folgt sie dem Schalter
 auch.
 
-### Windows-Taste und Maus im Spiel (Kostenlos) — neu in V1.4
+### Windows-Taste und Maus im Spiel (Kostenlos)
 
 Zwei Schalter auf *All keys* und in der Einrichtung (Seite *Alt-Tab*; der für die
 Maus nur mit zwei oder mehr Bildschirmen), beide standardmäßig aus.
@@ -1466,7 +1468,7 @@ Gamma-Registry-Eintrag — das ist automatisch und braucht keinen Starter.
 - Falls etwas komisch aussieht: einfach die App beenden — alles wird automatisch
   zurückgesetzt.
 
-### Updates mit einem Klick (Kostenlos) — neu in V1.4
+### Updates mit einem Klick (Kostenlos)
 
 BrightRaider sucht ein paar Sekunden nach dem Start und danach einmal am Tag nach
 einer neuen Version (*App & License → Check for updates*, standardmäßig an). Ist

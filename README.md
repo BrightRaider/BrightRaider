@@ -4,7 +4,7 @@
 
 BrightRaider is a small Windows tray tool that switches brightness, contrast and digital vibrance with a single key — per game, applied the moment your game comes to the front. It works with **any** PC game, and does more than colours: FPS limit, G-SYNC / FreeSync setup, sound, crosshair, autorun. More tools come as **modules** you switch on only if you want them — Arc Raiders (Map Scanner, Autoscrapper, QuickSelect, QuickSave), Helldivers 2 (preview), Rewind for clips and Playtime.
 
-One EXE under 6 MB, nothing to install, ready 0.2 s after you start it. Works with any keyboard — numpad, no numpad, or fully custom keys.
+One EXE under 7 MB, nothing to install, ready the moment you start it. Works with any keyboard — numpad, no numpad, or fully custom keys.
 
 ![Windows](https://img.shields.io/badge/Windows-10%2F11-blue) ![NVIDIA](https://img.shields.io/badge/NVIDIA-supported-green) ![AMD](https://img.shields.io/badge/AMD-supported-red)
 [![Downloads](https://img.shields.io/github/downloads/BrightRaider/BrightRaider/total?label=Downloads&color=brightgreen)](https://github.com/BrightRaider/BrightRaider/releases)
@@ -16,8 +16,6 @@ One EXE under 6 MB, nothing to install, ready 0.2 s after you start it. Works wi
 **V1.6 — every game:** Rewind keeps the last minutes of your game for a clip on one key, Playtime shows how long you play, Helldivers 2 comes as a preview, Night colours warm up your desktop in the evening, and every game can have its own resolution, refresh rate and borderless window. New modules now find you, and modules keep themselves up to date. [Release notes](https://github.com/BrightRaider/BrightRaider/releases/tag/v1.6.0) · [Changelog](docs/CHANGELOG_PUBLIC.txt)
 
 **V1.5:** finds your installed games, a PC check for the Windows settings that matter in games, no standby and no language switch mid-game, and you see which window took your game away. [Release notes](https://github.com/BrightRaider/BrightRaider/releases/tag/v1.5.0)
-
-**V1.4 — back to light:** ready in 0.2 s, 24 MB in the tray, 14 MB on disk. A setup that walks you through, a new settings window with a guide beside every page, the G-SYNC / FreeSync setup the Blur Busters way, **updates in one click**, the Windows key blocked in games, your microphone on one key — and modules that download and update by themselves. [Release notes](https://github.com/BrightRaider/BrightRaider/releases/tag/v1.4.0) · [Changelog](docs/CHANGELOG_PUBLIC.txt)
 
 ## Before / After
 
@@ -144,7 +142,7 @@ BrightRaider's display and colour features work like your NVIDIA or AMD control 
 
 ### Pro — €5.99 once, for every game
 
-One key unlocks everything below, in every game. **[Pro + All Modules](https://brightraider.lemonsqueezy.com/checkout/buy/bf871daf-c96e-44ae-92b1-59ca7c1556d3) (€8.99)** adds every module too — Arc Raiders now and every one after it. Already Pro? **[Upgrade to all modules](https://brightraider.lemonsqueezy.com/checkout/buy/badff43f-c1cd-49d7-ae15-291c1c36cf2e)** for €2.99. Pro bought before V1.5 keeps every module.
+One key unlocks everything below, in every game. **[Pro + All Modules](https://brightraider.lemonsqueezy.com/checkout/buy/bf871daf-c96e-44ae-92b1-59ca7c1556d3) (€8.99)** adds every module too — Arc Raiders, Rewind, Helldivers 2 and every one after it. Already Pro? **[Upgrade to all modules](https://brightraider.lemonsqueezy.com/checkout/buy/badff43f-c1cd-49d7-ae15-291c1c36cf2e)** for €2.99. Pro bought before V1.5 keeps every module.
 
 - **Auto-Brightness** — reads how bright the scene is and blends between your profiles; set up in two clicks. 📖 [Guide](docs/AutoBrightness_Guide.md)
 - **Profile editor + profiles 4–9.**
@@ -187,6 +185,7 @@ The setup asks for your keyboard — full-size, no numpad, or French — and set
 | CapsLock | Autorun | Pro |
 | Numpad \* · M on the map | Map Scanner overlay · scan the map | Arc Raiders |
 | F5 · Numpad − · Numpad / | Autoscrapper · QuickSelect on / off · QuickSave on / off | Arc Raiders |
+| Alt+F2 · Alt+F3 | Save a clip · mark a moment | Rewind |
 
 | Profile | Gamma | Contrast | Vibrance |
 |---|---|---|---|
@@ -214,7 +213,7 @@ HKLM\SOFTWARE\Microsoft\Windows NT\CurrentVersion\ICM → GdiIcmGammaRange = 256
 
 It takes full effect after one Windows restart; until then BrightRaider applies the strongest part Windows accepts.
 
-> ⚠️ **Antivirus warning?** A known false positive — BrightRaider is an unsigned single EXE with a keyboard hook for its keys (the same as Logitech G Hub, Razer Synapse or Discord push-to-talk). V1.4 was checked by Microsoft and on VirusTotal — the results: **[Safety](docs/Safety.md#antivirus)**.
+> ⚠️ **Antivirus warning?** A known false positive — BrightRaider is an unsigned single EXE with a keyboard hook for its keys (the same as Logitech G Hub, Razer Synapse or Discord push-to-talk). Every release is checked by Microsoft and on VirusTotal — the results: **[Safety](docs/Safety.md#antivirus)**.
 
 ## How it works
 
@@ -303,17 +302,15 @@ Found a bug or have an idea? [Open an issue](https://github.com/BrightRaider/Bri
 
 BrightRaider ist ein kleines Windows-Tray-Tool, das Helligkeit, Kontrast und Digital Vibrance auf eine Taste legt — pro Spiel, angewendet, sobald dein Spiel vorne ist. Es funktioniert mit **jedem** PC-Spiel und kann mehr als Farben: FPS-Limit, G-SYNC / FreeSync, Sound, Fadenkreuz, Autorun. Weitere Werkzeuge kommen als **Module**, die du nur einschaltest, wenn du sie willst — Arc Raiders (Map Scanner, Autoscrapper, QuickSelect, QuickSave), Helldivers 2 (Vorschau), Rewind für Clips und Playtime.
 
-Eine EXE unter 6 MB, nichts zu installieren, 0,2 s nach dem Start bereit. Für jede Tastatur — mit Numpad, ohne Numpad oder ganz selbst belegt.
+Eine EXE unter 7 MB, nichts zu installieren, sofort nach dem Start bereit. Für jede Tastatur — mit Numpad, ohne Numpad oder ganz selbst belegt.
 
 **[⬇ Download](../../releases/latest)** · **[🌐 Website](https://brightraider.github.io/BrightRaider/)** · **[⭐ Pro + alle Module — 8,99 € einmalig](https://brightraider.lemonsqueezy.com/checkout/buy/bf871daf-c96e-44ae-92b1-59ca7c1556d3)**
 
 ### 🆕 Neu
 
-**V1.5:** findet deine installierten Spiele, ein PC-Check für die Windows-Einstellungen, die im Spiel zählen, kein Standby und kein Sprachwechsel mitten im Spiel, und du siehst, welches Fenster dir das Spiel weggenommen hat. [Release Notes](https://github.com/BrightRaider/BrightRaider/releases/tag/v1.5.0)
-
 **V1.6 — jedes Spiel:** Rewind hält die letzten Minuten deines Spiels für einen Clip auf einer Taste bereit, Playtime zeigt, wie lange du spielst, Helldivers 2 kommt als Vorschau, Night colours machen den Desktop abends wärmer, und jedes Spiel kann seine eigene Auflösung, Bildwiederholrate und ein randloses Fenster haben. Neue Module finden dich jetzt, und Module halten sich selbst aktuell. [Release Notes](https://github.com/BrightRaider/BrightRaider/releases/tag/v1.6.0) · [Changelog](docs/CHANGELOG_PUBLIC.txt)
 
-**V1.4 — wieder leicht:** in 0,2 s bereit, 24 MB im Tray, 14 MB auf der Platte. Ein Assistent, der durch alles führt, ein neues Einstellungsfenster mit einer Anleitung neben jeder Seite, G-SYNC / FreeSync nach Blur Busters, **Updates mit einem Klick**, die Windows-Taste im Spiel gesperrt, das Mikrofon auf einer Taste — und Module, die sich selbst laden und aktualisieren. [Release Notes](https://github.com/BrightRaider/BrightRaider/releases/tag/v1.4.0) · [Changelog](docs/CHANGELOG_PUBLIC.txt)
+**V1.5:** findet deine installierten Spiele, ein PC-Check für die Windows-Einstellungen, die im Spiel zählen, kein Standby und kein Sprachwechsel mitten im Spiel, und du siehst, welches Fenster dir das Spiel weggenommen hat. [Release Notes](https://github.com/BrightRaider/BrightRaider/releases/tag/v1.5.0)
 
 ### Warum BrightRaider?
 
@@ -359,6 +356,7 @@ Der Assistent fragt nach deiner Tastatur — mit Numpad, ohne Numpad oder franz�
 | Pause | Nächstes Audiogerät | Pro |
 | Numpad + | Fadenkreuz an / aus | Pro |
 | Feststelltaste | Autorun | Pro |
+| Alt+F2 · Alt+F3 | Clip speichern · Moment markieren | Rewind |
 
 Die Tasten des Arc-Moduls stehen [beim Modul](docs/modules/arc-raiders/README.md).
 
