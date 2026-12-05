@@ -52,6 +52,7 @@ Stratagems on a key of your own: one press opens the list, enters the code and c
 
 - **Resolution and refresh rate per game** — *Games & FPS*, pick the game: its own resolution (stretched or with bars is your graphics driver's choice) and refresh rate. Set once when the game first comes to the front, so Alt-Tab doesn't blank the screen; your desktop's mode is back when the game ends. Windows doesn't store it — after a crash or a restart, everything is as it was.
 - **Borderless window per game** — set the game to *windowed* and switch *Borderless window* on: BrightRaider takes the frame away and fills the screen. Alt-Tab is instant, and overlays like the crosshair show on top. Only the window changes, nothing in the game.
+- **PC check: Resizable BAR** — the PC check now shows *Above 4G Decoding* too. If your graphics card can use Resizable BAR (GeForce RTX 30 or newer, Radeon RX 6000 or newer, Intel Arc) and it's off, BrightRaider tells you once and marks the PC check with a red dot until it's on — some games run faster with it. Both are switched on in the BIOS.
 
 ## 🌙 Night colours (Free)
 
