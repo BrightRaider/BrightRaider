@@ -4,6 +4,8 @@
 
 Playtime is a module of BrightRaider. The module's overview is on [its page](README.md).
 
+<img src="../../../assets/screenshots/v1.6/settings-playtime.png" alt="Playtime's page in the settings" width="780">
+
 ---
 
 ## How It Works

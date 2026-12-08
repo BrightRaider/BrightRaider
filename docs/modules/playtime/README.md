@@ -5,6 +5,8 @@ An optional, free module of [BrightRaider](../../../README.md).
 
 > 🇬🇧 **English** below · 🇩🇪 **[Deutsch weiter unten](#deutsch)**
 
+<img src="../../../assets/screenshots/v1.6/settings-playtime.png" alt="Playtime's page in the settings" width="780">
+
 ---
 
 ## English

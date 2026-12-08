@@ -4,6 +4,8 @@
 
 Rewind is a module of BrightRaider and part of **Pro + All Modules**. The module's overview is on [its page](README.md).
 
+<img src="../../../assets/screenshots/v1.6/settings-rewind.png" alt="Rewind's page in the settings" width="780">
+
 ---
 
 ## How It Works

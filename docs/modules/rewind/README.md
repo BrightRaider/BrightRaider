@@ -5,6 +5,8 @@ An optional module of [BrightRaider](../../../README.md), part of Pro + All Modu
 
 > 🇬🇧 **English** below · 🇩🇪 **[Deutsch weiter unten](#deutsch)**
 
+<img src="../../../assets/screenshots/v1.6/settings-rewind.png" alt="Rewind's page in the settings" width="780">
+
 ---
 
 ## English

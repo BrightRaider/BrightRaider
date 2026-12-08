@@ -4,6 +4,8 @@ Every game can have **its own resolution and refresh rate**, and a game that run
 
 All of this is free.
 
+<img src="../assets/screenshots/v1.6/settings-games-fps.png" alt="Games & FPS with a game's resolution, refresh rate and borderless window" width="780">
+
 ---
 
 ## How It Works

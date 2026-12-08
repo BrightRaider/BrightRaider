@@ -4,6 +4,8 @@
 
 Night colours are free.
 
+<img src="../assets/screenshots/v1.6/settings-colour-profiles.png" alt="Colour profiles with Night colours on the right" width="780">
+
 ---
 
 ## How It Works

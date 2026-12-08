@@ -4,6 +4,8 @@ The **Helldivers 2** module puts stratagems on keys of your own. One press opens
 
 The module is a **preview**, part of **Pro + All Modules**. The module's overview is on [its page](README.md).
 
+<img src="../../../assets/screenshots/v1.6/settings-helldivers-2.png" alt="The Helldivers 2 page in the settings" width="780">
+
 ---
 
 ## How It Works
