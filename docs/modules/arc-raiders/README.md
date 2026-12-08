@@ -1,7 +1,7 @@
 # BrightRaider — Arc Raiders module
 
 **Map Scanner, Evac Alarm, Autoscrapper, QuickSelect and QuickSave for ARC Raiders.**
-An optional module of [BrightRaider](../../../README.md), part of Pro.
+An optional module of [BrightRaider](../../../README.md), part of Pro + All Modules.
 
 > 🇬🇧 **English** below · 🇩🇪 **[Deutsch weiter unten](#deutsch)**
 

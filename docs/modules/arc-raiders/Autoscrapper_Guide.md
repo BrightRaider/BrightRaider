@@ -8,7 +8,7 @@ The **Autoscrapper** reads your ARC Raiders stash from the screen, works out wha
 
 ## Requirements
 
-- **BrightRaider Pro license**
+- The **Arc Raiders module**, part of **Pro + All Modules** (also in the Upgrade: All Modules, and in every Pro key bought before V1.5)
 - BrightRaider V1.2 or later (running without the review: V1.2.1)
 - ARC Raiders running, with the **stash open** when you press the trigger key
 - The game on your **main display** (with several screens, the Autoscrapper reads the main one)

@@ -662,7 +662,9 @@ warmth is back at once.
 - **Another warm-colour tool or Windows' Night light** fights over the same
   colours — the page names it; switch it off and let Night colours do it.
 - Not on HDR screens: Windows gives them no colour curve. If a very warm
-  setting doesn't land, the *extended gamma range* on the same page helps.
+  setting doesn't land, *Full brightness range → Unlock* on the same page helps.
+
+Step by step and troubleshooting: [Night Colours Guide](NightColours_Guide.md).
 
 ### Resolution, refresh rate and borderless window per game (Free) — new in V1.6
 
@@ -679,6 +681,8 @@ warmth is back at once.
   Alt-Tab is instant and overlays like the crosshair show on top. Only the
   window changes, nothing in the game. Small windows (a launcher, a login)
   are left alone.
+
+Step by step and troubleshooting: [Resolution, refresh rate and borderless window guide](PerGameDisplay_Guide.md).
 
 ### Global ON/OFF (Numpad Del — Free)
 
@@ -1415,8 +1419,10 @@ ist die Wärme sofort wieder da.
   kämpft um dieselben Farben — die Seite nennt es; schalte es aus und lass
   Night colours das machen.
 - Nicht auf HDR-Bildschirmen: Windows gibt ihnen keine Farbkurve. Kommt eine
-  sehr warme Einstellung nicht an, hilft der *erweiterte Gamma-Bereich* auf
+  sehr warme Einstellung nicht an, hilft *Full brightness range → Unlock* auf
   derselben Seite.
+
+Schritt für Schritt und Hilfe bei Problemen: [Night Colours Guide](NightColours_Guide.md) (Englisch).
 
 ### Auflösung, Bildwiederholrate und randloses Fenster pro Spiel (Kostenlos) — neu in V1.6
 
@@ -1434,6 +1440,8 @@ ist die Wärme sofort wieder da.
   Bildschirm. Alt-Tab geht sofort, und Overlays wie das Fadenkreuz liegen
   darüber. Es ändert sich nur das Fenster, nichts im Spiel. Kleine Fenster
   (ein Launcher, ein Login) bleiben, wie sie sind.
+
+Schritt für Schritt und Hilfe bei Problemen: [Guide zu Auflösung, Bildwiederholrate und randlosem Fenster](PerGameDisplay_Guide.md) (Englisch).
 
 ### Global EIN/AUS (Numpad Entf — Kostenlos)
 
@@ -1509,7 +1517,8 @@ die Download-Seite.
 | `%LOCALAPPDATA%\BrightRaider\modules\` | Downloaded modules (Arc Raiders) / Geladene Module |
 | `%APPDATA%\BrightRaider\BrightRaider.lic` | License / Lizenzdatei |
 | `%APPDATA%\BrightRaider\debug.log` | Diagnostic log / Diagnose-Log |
+| `%APPDATA%\BrightRaider\playtime_data.json` | Playtime: your time per day, last 60 days / deine Zeit pro Tag, letzte 60 Tage |
+| `Videos\Rewind\` | Rewind clips (changeable) / Rewind-Clips (änderbar) |
 
-**Guides (`docs/`):** `AutoBrightness_Guide.md` · `FootstepBooster_Guide.md`.
-The Arc Raiders module's guides and its manual: `docs/modules/arc-raiders/`
-([Arc Raiders module](modules/arc-raiders/README.md)).
+**Guides (`docs/`):** [Auto-Brightness](AutoBrightness_Guide.md) · [Footstep Booster](FootstepBooster_Guide.md) · [Night colours](NightColours_Guide.md) · [Resolution, refresh rate and borderless window](PerGameDisplay_Guide.md).
+**Modules (`docs/modules/`):** [Arc Raiders](modules/arc-raiders/README.md) · [Rewind](modules/rewind/README.md) ([Guide](modules/rewind/Rewind_Guide.md)) · [Playtime](modules/playtime/README.md) ([Guide](modules/playtime/Playtime_Guide.md)) · [Helldivers 2](modules/helldivers-2/README.md) ([Guide](modules/helldivers-2/Helldivers2_Guide.md)).

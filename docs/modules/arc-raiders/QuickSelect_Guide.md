@@ -27,7 +27,7 @@ Each step is independently controllable. Everything happens in the background wh
 
 ## Requirements
 
-- **BrightRaider Pro license** (€5.49 one-time)
+- The **Arc Raiders module**, part of **Pro + All Modules** (also in the Upgrade: All Modules, and in every Pro key bought before V1.5)
 - BrightRaider V1.3 or later for the steps below (the settings window changed in V1.3)
 
 ---

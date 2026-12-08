@@ -9,13 +9,16 @@ An optional module of [BrightRaider](../../../README.md), part of Pro + All Modu
 
 ## English
 
+Step by step, every setting and what to do if something doesn't work:
+**[Rewind Guide](Rewind_Guide.md)**.
+
 ### What it is
 
 Rewind keeps the last minutes of your game ready. Something great happened?
 Press **Alt+F2** and it's a clip — no need to have started a recording.
 
 - **Always the last minutes** — 30 seconds up to 15 minutes (2 minutes by
-  default), plus a few seconds after the press if you want.
+  default), plus 5 seconds after the press (adjustable, or off).
 - **Recorded by your graphics card** — the encoder on your GPU does the work,
   not the parts your game needs. *Best settings for this PC* measures your
   hardware once (about 15 seconds, never in a game) and picks format, frame
@@ -39,6 +42,7 @@ before V1.5 unlocks it.
 |---|---|
 | **Alt+F2** | Save the last minutes as a clip |
 | **Alt+F3** | Mark this moment |
+| (none) | Save only the last 15, 30 or 60 seconds |
 | (none) | Screenshot of the game in full resolution |
 
 No pop-up in the game: a key press ticks, a saved clip or screenshot chimes.
@@ -79,6 +83,9 @@ Under *More*: don't record a game at all, or keep a longer buffer for one.
 
 ## Deutsch
 
+Schritt für Schritt, jede Einstellung und was hilft, wenn etwas nicht geht:
+**[Rewind Guide](Rewind_Guide.md)** (Englisch).
+
 ### Was es ist
 
 Rewind hält die letzten Minuten deines Spiels bereit. Ist gerade etwas
@@ -86,7 +93,7 @@ Großartiges passiert? **Alt+F2** drücken, und es ist ein Clip — ohne vorher 
 Aufnahme gestartet zu haben.
 
 - **Immer die letzten Minuten** — 30 Sekunden bis 15 Minuten (vorab 2 Minuten),
-  auf Wunsch ein paar Sekunden nach dem Tastendruck dazu.
+  dazu 5 Sekunden nach dem Tastendruck (einstellbar oder aus).
 - **Von der Grafikkarte aufgenommen** — der Encoder deiner GPU macht die Arbeit,
   nicht die Teile, die dein Spiel braucht. *Best settings for this PC* misst
   deine Hardware einmal (etwa 15 Sekunden, nie im Spiel) und wählt Format,
@@ -110,6 +117,7 @@ und jeder Pro-Schlüssel, gekauft vor V1.5, schaltet es frei.
 |---|---|
 | **Alt+F2** | Die letzten Minuten als Clip speichern |
 | **Alt+F3** | Diesen Moment markieren |
+| (keine) | Nur die letzten 15, 30 oder 60 Sekunden speichern |
 | (keine) | Screenshot des Spiels in voller Auflösung |
 
 Keine Einblendung im Spiel: Ein Tastendruck tickt, ein gespeicherter Clip oder

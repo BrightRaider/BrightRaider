@@ -21,7 +21,7 @@ The whole sampling pipeline runs in a few microseconds; no measurable performanc
 
 ## Requirements
 
-- **BrightRaider Pro license** (€5.49 one-time)
+- **BrightRaider Pro**
 - BrightRaider V1.3 or later for the steps below (the settings window changed in V1.3)
 - A foreground game in fullscreen or borderless (windowed can also work but sampling includes window chrome)
 

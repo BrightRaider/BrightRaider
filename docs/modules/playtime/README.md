@@ -9,6 +9,9 @@ An optional, free module of [BrightRaider](../../../README.md).
 
 ## English
 
+Step by step, every setting and what to do if something doesn't work:
+**[Playtime Guide](Playtime_Guide.md)**.
+
 ### What it is
 
 How long did you really play today, and this week? Playtime counts it while
@@ -20,8 +23,9 @@ BrightRaider runs — no second program, nothing sent anywhere.
   change that) the time counts as away, not as playing.
 - **Launchers aren't playing** — browsing a store or waiting in a lobby is
   told apart from playing.
-- **In the game** — a small timer in a corner shows today's time (green, then
-  yellow and red near a limit). Switch it off if you don't want it.
+- **In the game** — a small timer in a corner shows today's time (green, amber
+  from 80 % of a limit, red when it's reached). Switch it off if you don't want
+  it. A key of your own (none by default) shows today's time as a short note.
 
 ### Private from the start
 
@@ -43,8 +47,9 @@ All off until you switch them on:
 
 ### Exports
 
-A summary, a report, a table for Excel or LibreOffice — to your desktop, with
-window titles only if you saved them.
+Four exports from the dashboard, to your desktop: an overview (*Boss Report*), a
+short report (Markdown), a table for Excel or LibreOffice (CSV), and a JSON file
+for an AI assistant. Window titles are in them only if you saved them.
 
 ### Switching it on
 
@@ -55,6 +60,9 @@ In the setup, or *Settings → Modules → Playtime*. It's free.
 <a name="deutsch"></a>
 
 ## Deutsch
+
+Schritt für Schritt, jede Einstellung und was hilft, wenn etwas nicht geht:
+**[Playtime Guide](Playtime_Guide.md)** (Englisch).
 
 ### Was es ist
 
@@ -68,7 +76,9 @@ während BrightRaider läuft — kein zweites Programm, nichts wird verschickt.
 - **Launcher sind kein Spielen** — im Store stöbern oder in der Lobby warten
   wird vom Spielen unterschieden.
 - **Im Spiel** — ein kleiner Zähler in einer Ecke zeigt die heutige Zeit (grün,
-  nahe an einem Limit gelb und rot). Schalte ihn aus, wenn du ihn nicht willst.
+  ab 80 % eines Limits gelb, rot, wenn es erreicht ist). Schalte ihn aus, wenn du
+  ihn nicht willst. Eine eigene Taste (vorab keine) zeigt die heutige Zeit als
+  kurzen Hinweis.
 
 ### Privat ab Werk
 
@@ -90,8 +100,10 @@ Alles aus, bis du es einschaltest:
 
 ### Exporte
 
-Eine Zusammenfassung, ein Bericht, eine Tabelle für Excel oder LibreOffice — auf
-deinen Desktop, mit Fenstertiteln nur, wenn du sie gespeichert hast.
+Vier Exporte aus dem Dashboard, auf deinen Desktop: eine Übersicht (*Boss
+Report*), ein kurzer Bericht (Markdown), eine Tabelle für Excel oder LibreOffice
+(CSV) und eine JSON-Datei für einen KI-Assistenten. Fenstertitel stehen nur
+drin, wenn du sie gespeichert hast.
 
 ### Einschalten
 

@@ -133,8 +133,8 @@ BrightRaider's display and colour features work like your NVIDIA or AMD control 
 - **A setup that walks you through**, a **guide beside every settings page**, Ctrl+F finds any setting.
 - **Find my games** in Steam, Epic, GOG, Battle.net, Ubisoft and Riot, and a **PC check** for the Windows settings that matter in games — each set and put back with one click.
 - **Updates in one click** from the tray, signed and checked.
-- **Night colours** — warmer colours on the desktop in the evening, by the sun or by the clock; your game keeps its own colours.
-- **Resolution, refresh rate and borderless window per game** — set when the game comes up, back when it ends.
+- **Night colours** — warmer colours on the desktop in the evening, by the sun or by the clock; your game keeps its own colours. 📖 [Guide](docs/NightColours_Guide.md)
+- **Resolution, refresh rate and borderless window per game** — set when the game comes up, back when it ends. 📖 [Guide](docs/PerGameDisplay_Guide.md)
 - **Your calibration stays safe** — your own colour calibration is saved at the first start and put back on exit, even after a crash.
 - NVIDIA, AMD and Intel · multi-monitor · break reminder · start with Windows.
 
@@ -156,11 +156,11 @@ One key unlocks everything below, in every game. **[Pro + All Modules](https://b
 
 Switch a module on in the setup or under *Modules*: it downloads by itself, updates on its own, and loads only with BrightRaider's signature. A new module shows itself to you once — what it does, whether it's free. If you don't want it, you never get it.
 
-**[Rewind](docs/modules/rewind/README.md)** (in Pro + All Modules) — the last minutes of your game as a clip on Alt+F2, recorded by your graphics card, only your game's sound; a clip list to keep, cut and copy for Discord.
+**[Rewind](docs/modules/rewind/README.md)** (in Pro + All Modules) — the last minutes of your game as a clip on Alt+F2, recorded by your graphics card, only your game's sound; a clip list to keep, cut and copy for Discord. 📖 [Guide](docs/modules/rewind/Rewind_Guide.md)
 
-**[Playtime](docs/modules/playtime/README.md)** (free) — how long you play, per game and per day; private on your PC, break reminders and limits if you want them.
+**[Playtime](docs/modules/playtime/README.md)** (free) — how long you play, per game and per day; private on your PC, break reminders and limits if you want them. 📖 [Guide](docs/modules/playtime/Playtime_Guide.md)
 
-**[Helldivers 2](docs/modules/helldivers-2/README.md)** (preview, in Pro + All Modules) — stratagems on a key of your own: one press calls it.
+**[Helldivers 2](docs/modules/helldivers-2/README.md)** (preview, in Pro + All Modules) — stratagems on a key of your own: one press calls it. 📖 [Guide](docs/modules/helldivers-2/Helldivers2_Guide.md)
 
 **[Arc Raiders](docs/modules/arc-raiders/README.md)** (8 MB, in Pro + All Modules)
 - **Map Scanner** — hold M on the map: evac timers, map conditions and hatch states as a colour-coded overlay, plus an evac alarm; name the exits yourself. 📖 [Guide](docs/modules/arc-raiders/MapScanner_Guide.md)
@@ -262,8 +262,8 @@ Every tool that sends input is optional and off until you switch it on. In games
 
 - 📘 **[Manual](docs/Manual.md)** — every feature, English and Deutsch
 - 🧩 **[Arc Raiders module](docs/modules/arc-raiders/README.md)** — its tools, keys, guides and anti-cheat notes
-- 🎬 **[Rewind](docs/modules/rewind/README.md)** · ⏱ **[Playtime](docs/modules/playtime/README.md)** · 🪖 **[Helldivers 2](docs/modules/helldivers-2/README.md)**
-- 🔆 [Auto-Brightness Guide](docs/AutoBrightness_Guide.md) · 🔊 [Footstep Booster Guide](docs/FootstepBooster_Guide.md)
+- 🎬 **[Rewind](docs/modules/rewind/README.md)** ([Guide](docs/modules/rewind/Rewind_Guide.md)) · ⏱ **[Playtime](docs/modules/playtime/README.md)** ([Guide](docs/modules/playtime/Playtime_Guide.md)) · 🪖 **[Helldivers 2](docs/modules/helldivers-2/README.md)** ([Guide](docs/modules/helldivers-2/Helldivers2_Guide.md))
+- 🔆 [Auto-Brightness Guide](docs/AutoBrightness_Guide.md) · 🔊 [Footstep Booster Guide](docs/FootstepBooster_Guide.md) · 🌙 [Night Colours Guide](docs/NightColours_Guide.md) · 🖥 [Resolution and borderless window per game](docs/PerGameDisplay_Guide.md)
 - 🛡️ [Anti-cheat and antivirus](docs/Safety.md) · 📜 [Changelog](docs/CHANGELOG_PUBLIC.txt)
 
 **System requirements:**
@@ -372,8 +372,8 @@ Die Anzeige- und Farbfunktionen arbeiten wie die Systemsteuerung von NVIDIA oder
 - **Windows-Taste im Spiel gesperrt** · **Maus bleibt auf dem Spielbildschirm** · **Mikrofon auf einer Taste**.
 - **Deine Spiele finden** (Steam, Epic, GOG, Battle.net, Ubisoft, Riot) und ein **PC-Check** für die Windows-Einstellungen, die im Spiel zählen.
 - Jede Taste frei belegbar, doppelt belegte Tasten werden gefunden · Assistent, Anleitung neben jeder Seite, Suche mit Strg+F · **Updates mit einem Klick** · deine Farbkalibrierung bleibt sicher.
-- **Night colours** — abends wärmere Farben auf dem Desktop, nach der Sonne oder nach Uhrzeit; dein Spiel behält seine eigenen Farben.
-- **Auflösung, Bildwiederholrate und randloses Fenster pro Spiel** — gesetzt, wenn das Spiel startet, zurück, wenn es endet.
+- **Night colours** — abends wärmere Farben auf dem Desktop, nach der Sonne oder nach Uhrzeit; dein Spiel behält seine eigenen Farben. 📖 [Guide](docs/NightColours_Guide.md)
+- **Auflösung, Bildwiederholrate und randloses Fenster pro Spiel** — gesetzt, wenn das Spiel startet, zurück, wenn es endet. 📖 [Guide](docs/PerGameDisplay_Guide.md)
 
 **Pro — 5,99 € einmalig, für jedes Spiel** · **[Pro + alle Module](https://brightraider.lemonsqueezy.com/checkout/buy/bf871daf-c96e-44ae-92b1-59ca7c1556d3) (8,99 €)** bringt dazu jedes Modul, auch die späteren · schon Pro? **[Upgrade](https://brightraider.lemonsqueezy.com/checkout/buy/badff43f-c1cd-49d7-ae15-291c1c36cf2e)** für 2,99 € · Pro, gekauft vor V1.5, behält alle Module.
 - **Auto-Helligkeit**, **Profil-Editor und Profile 4–9**.
@@ -382,9 +382,9 @@ Die Anzeige- und Farbfunktionen arbeiten wie die Systemsteuerung von NVIDIA oder
 
 **Module** — einschalten im Assistenten oder unter *Modules*; sie laden sich selbst und aktualisieren sich selbst.
 - **[Arc Raiders](docs/modules/arc-raiders/README.md)** — Map Scanner (M auf der Karte gedrückt halten: alle Evac-Timer farbig, Kartenzustand, Evac-Alarm), Autoscrapper, QuickSelect, QuickSave.
-- **[Rewind](docs/modules/rewind/README.md#deutsch)** — die letzten Minuten deines Spiels als Clip auf Alt+F2, nur der Ton des Spiels; Clip-Liste zum Behalten, Schneiden und Kopieren für Discord.
-- **[Playtime](docs/modules/playtime/README.md#deutsch)** (kostenlos) — wie lange du spielst, pro Spiel und Tag, privat auf deinem PC.
-- **[Helldivers 2](docs/modules/helldivers-2/README.md#deutsch)** (Vorschau) — Stratageme auf einer eigenen Taste.
+- **[Rewind](docs/modules/rewind/README.md#deutsch)** — die letzten Minuten deines Spiels als Clip auf Alt+F2, nur der Ton des Spiels; Clip-Liste zum Behalten, Schneiden und Kopieren für Discord. 📖 [Guide](docs/modules/rewind/Rewind_Guide.md)
+- **[Playtime](docs/modules/playtime/README.md#deutsch)** (kostenlos) — wie lange du spielst, pro Spiel und Tag, privat auf deinem PC. 📖 [Guide](docs/modules/playtime/Playtime_Guide.md)
+- **[Helldivers 2](docs/modules/helldivers-2/README.md#deutsch)** (Vorschau) — Stratageme auf einer eigenen Taste. 📖 [Guide](docs/modules/helldivers-2/Helldivers2_Guide.md)
 
 ### Tasten und Profile (Standard)
 

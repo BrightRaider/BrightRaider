@@ -9,6 +9,9 @@ An optional module of [BrightRaider](../../../README.md), part of Pro + All Modu
 
 ## English
 
+Step by step, every setting and what to do if something doesn't work:
+**[Helldivers 2 Guide](Helldivers2_Guide.md)**.
+
 ### What it is
 
 Calling a stratagem means holding the stratagem key and typing its arrow code
@@ -26,7 +29,9 @@ or a discussion on GitHub.
 
 *Settings → Modules → Helldivers 2*:
 
-- **Eight slots** — each with its own key and stratagem.
+- **Stratagem keys** — a stratagem and a key in each row; eight rows at
+  first, add as many as you like. A key of your own switches them all off and
+  on while you play (for the chat).
 - **Your game's controls** — arrows or WASD for the codes, holding or
   toggling the stratagem key, and which key opens the list — set them as they
   are in your game.
@@ -49,6 +54,9 @@ I don't either. More on this: [Safety](../../Safety.md).
 
 ## Deutsch
 
+Schritt für Schritt, jede Einstellung und was hilft, wenn etwas nicht geht:
+**[Helldivers 2 Guide](Helldivers2_Guide.md)** (Englisch).
+
 ### Was es ist
 
 Ein Stratagem ruft man, indem man die Stratagem-Taste hält und unter Beschuss
@@ -67,7 +75,9 @@ einem Issue oder einer Diskussion auf GitHub.
 
 *Settings → Modules → Helldivers 2*:
 
-- **Acht Plätze** — jeder mit eigener Taste und eigenem Stratagem.
+- **Stratagem-Tasten** — in jeder Zeile ein Stratagem und eine Taste; zuerst
+  acht Zeilen, beliebig viele mehr. Eine eigene Taste schaltet alle während des
+  Spiels aus und wieder an (für den Chat).
 - **Die Steuerung deines Spiels** — Pfeile oder WASD für die Codes, die
   Stratagem-Taste halten oder umschalten, und welche Taste die Liste öffnet —
   stell sie ein, wie sie in deinem Spiel sind.

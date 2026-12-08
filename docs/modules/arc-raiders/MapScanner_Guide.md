@@ -19,7 +19,7 @@ Scanning takes ~1–2 seconds. The overlay refreshes from each fresh scan — lo
 
 ## Requirements
 
-- **BrightRaider Pro license** (€5.49 one-time)
+- The **Arc Raiders module**, part of **Pro + All Modules** (also in the Upgrade: All Modules, and in every Pro key bought before V1.5)
 - Arc Raiders, played at the standard map zoom (BrightRaider handles the scroll-out automatically)
 - BrightRaider V1.0 or later
 

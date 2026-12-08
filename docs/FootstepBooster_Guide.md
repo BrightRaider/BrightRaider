@@ -28,7 +28,7 @@ It's a feedback-based limiter, not a true lookahead compressor. This approach re
 
 ## Requirements
 
-- **BrightRaider Pro license** (€5.49 one-time)
+- **BrightRaider Pro**
 - BrightRaider V1.0 or later
 - Windows 10/11 (Core Audio API)
 - The game must produce its own audio session (true for Arc Raiders and effectively all modern games)
