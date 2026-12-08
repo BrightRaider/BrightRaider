@@ -23,7 +23,7 @@ One EXE under 7 MB, nothing to install, ready the moment you start it. Works wit
 
 ## Screenshots
 
-**Games & FPS — the Free killer feature.** Colours, FPS limit, resolution, refresh rate and a borderless window per game, switched by themselves on Alt-Tab; the G-SYNC / FreeSync setup under *Advanced*.
+**Games & FPS — the Free killer feature.** Colours, FPS limit, resolution, refresh rate and a borderless window per game, switched by themselves on Alt-Tab; the G-SYNC / FreeSync setup under *Advanced*. 📖 [Guide](docs/PerGameDisplay_Guide.md)
 
 <img src="assets/screenshots/v1.6/settings-games-fps.png" alt="Games & FPS page" width="780">
 
@@ -44,7 +44,7 @@ One EXE under 7 MB, nothing to install, ready the moment you start it. Works wit
 
 <img src="assets/screenshots/v1.5/settings-find-my-games.png" alt="Game picker with the installed games" width="780">
 
-**Colour profiles and Night colours.** 9 profiles, each with Gamma / Contrast / Vibrance / Shadow Boost and its key right next to it, dimming for your other screens, and Night colours for a warm desktop in the evening.
+**Colour profiles and Night colours.** 9 profiles, each with Gamma / Contrast / Vibrance / Shadow Boost and its key right next to it, dimming for your other screens, and Night colours for a warm desktop in the evening. 📖 [Night colours guide](docs/NightColours_Guide.md)
 
 <img src="assets/screenshots/v1.6/settings-colour-profiles.png" alt="Colour profiles page" width="780">
 
@@ -72,15 +72,15 @@ One EXE under 7 MB, nothing to install, ready the moment you start it. Works wit
 
 <img src="assets/screenshots/v1.6/setup-modules.png" alt="The setup's module cards: Arc Raiders, Helldivers 2, Playtime, Rewind" width="780">
 
-**Rewind (Pro + All Modules).** The last minutes of your game as a clip on Alt+F2, recorded by your graphics card, only your game's sound.
+**Rewind (Pro + All Modules).** The last minutes of your game as a clip on Alt+F2, recorded by your graphics card, only your game's sound. 📖 [Guide](docs/modules/rewind/Rewind_Guide.md)
 
 <img src="assets/screenshots/v1.6/settings-rewind.png" alt="Rewind page" width="780">
 
-**Playtime (free).** How long you play, per game and per day, with limits and a break reminder if you want them. Private on your PC.
+**Playtime (free).** How long you play, per game and per day, with limits and a break reminder if you want them. Private on your PC. 📖 [Guide](docs/modules/playtime/Playtime_Guide.md)
 
 <img src="assets/screenshots/v1.6/settings-playtime.png" alt="Playtime page" width="780">
 
-**Helldivers 2 (preview, Pro + All Modules).** Stratagems on keys of your own: one press calls it.
+**Helldivers 2 (preview, Pro + All Modules).** Stratagems on keys of your own: one press calls it. 📖 [Guide](docs/modules/helldivers-2/Helldivers2_Guide.md)
 
 <img src="assets/screenshots/v1.6/settings-helldivers-2.png" alt="Helldivers 2 page" width="780">
 
