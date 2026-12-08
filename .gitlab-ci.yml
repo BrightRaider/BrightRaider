@@ -1,0 +1,13 @@
+# GitLab Pages: the website and the update feed (docs/), the same files
+# GitHub Pages serves - https://brightraider.gitlab.io/BrightRaider/
+pages:
+  image: alpine:3.20
+  stage: deploy
+  script:
+    - mkdir -p public
+    - cp -r docs/. public/
+  artifacts:
+    paths:
+      - public
+  rules:
+    - if: $CI_COMMIT_BRANCH == $CI_DEFAULT_BRANCH

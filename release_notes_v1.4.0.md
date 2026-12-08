@@ -2,10 +2,11 @@
 
 BrightRaider started as a tiny tool that did one thing, instantly. **V1.4 is that tool again** — small, instant, quiet in your tray — and it does more than ever: a setup that walks you through, a new settings window, the G-SYNC / FreeSync setup, updates in one click, and modules for your games.
 
-> ### ⚡ Ready in 0.2 s · 24 MB in the tray · 14 MB on disk
-> Against V1.2.3: **almost four times faster to start**, **a third of the memory**, **a fifth of the disk**.
-
 ✅ **Everything carries over** — settings, profiles, keys and your license. No re-activation.
+
+⚠️ **Coming from an older version?** Exit it in the tray first (right-click the BrightRaider icon → **Exit**), then start the new `BrightRaider.exe` — that's the only file you need. While the old one runs, the new one closes again.
+
+🥚 **One more thing:** V1.4 hides a secret in the settings. The code inside works **three times** — first come, first served, even if the app says "once".
 
 ## ⚡ Back to light
 
@@ -91,11 +92,9 @@ Every setting from V1.1 to V1.2.3 was checked key by key — if anything is not 
 
 💶 **Pricing:** Until 1.5, Pro costs €5.49 and includes every module for good — Arc Raiders now, Helldivers 2 and every one after it. From 1.5 there will be Pro (€5.99) and Pro + All Modules (€7.99); prices only go up with big steps, like Helldivers 2 in 1.6. Everyone who already has Pro keeps every module too.
 
-🥚 **One more thing:** V1.4 hides a secret in the settings. The first three to find it get Pro.
-
 ---
 
-**Download `BrightRaider.exe` and double-click it.** Coming from V1.2.3: download it once more by hand — from V1.4 on, updates come in one click. Unsigned single EXE — if SmartScreen flags it, choose **More info → Run anyway** (known false positive).
+**Download `BrightRaider.exe` and double-click it** — the other files are for the app itself. Coming from V1.2.3: exit the old one in the tray first (right-click → **Exit**) and download this one by hand — from V1.4 on, updates come in one click. Unsigned single EXE — if SmartScreen flags it, choose **More info → Run anyway** (known false positive).
 
 SHA-256 (check on Windows: `Get-FileHash BrightRaider.exe`)
 ```

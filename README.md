@@ -9,13 +9,13 @@ One EXE under 7 MB, nothing to install, ready the moment you start it. Works wit
 ![Windows](https://img.shields.io/badge/Windows-10%2F11-blue) ![NVIDIA](https://img.shields.io/badge/NVIDIA-supported-green) ![AMD](https://img.shields.io/badge/AMD-supported-red)
 [![Downloads](https://img.shields.io/github/downloads/BrightRaider/BrightRaider/total?label=Downloads&color=brightgreen)](https://github.com/BrightRaider/BrightRaider/releases)
 
-**[⬇ Download](../../releases/latest)** · **[🌐 Website](https://brightraider.github.io/BrightRaider/)** · **[⭐ Get Pro + All Modules — €8.99 once](https://brightraider.lemonsqueezy.com/checkout/buy/bf871daf-c96e-44ae-92b1-59ca7c1556d3)** · 🇩🇪 [Deutsch](#deutsch)
+**[⬇ Download](https://gitlab.com/BrightRaider/BrightRaider/-/releases/permalink/latest)** · **[🌐 Website](https://brightraider.gitlab.io/BrightRaider/)** · **[⭐ Get Pro + All Modules — €8.99 once](https://brightraider.lemonsqueezy.com/checkout/buy/bf871daf-c96e-44ae-92b1-59ca7c1556d3)** · 🇩🇪 [Deutsch](#deutsch)
 
 ## 🆕 What's new
 
-**V1.6 — every game:** Rewind keeps the last minutes of your game for a clip on one key, Playtime shows how long you play, Helldivers 2 comes as a preview, Night colours warm up your desktop in the evening, and every game can have its own resolution, refresh rate and borderless window. New modules now find you, and modules keep themselves up to date. [Release notes](https://github.com/BrightRaider/BrightRaider/releases/tag/v1.6.0) · [Changelog](docs/CHANGELOG_PUBLIC.txt)
+**V1.6 — every game:** Rewind keeps the last minutes of your game for a clip on one key, Playtime shows how long you play, Helldivers 2 comes as a preview, Night colours warm up your desktop in the evening, and every game can have its own resolution, refresh rate and borderless window. New modules now find you, and modules keep themselves up to date. [Release notes](https://gitlab.com/BrightRaider/BrightRaider/-/releases/v1.6.0) · [Changelog](docs/CHANGELOG_PUBLIC.txt)
 
-**V1.5:** finds your installed games, a PC check for the Windows settings that matter in games, no standby and no language switch mid-game, and you see which window took your game away. [Release notes](https://github.com/BrightRaider/BrightRaider/releases/tag/v1.5.0)
+**V1.5:** finds your installed games, a PC check for the Windows settings that matter in games, no standby and no language switch mid-game, and you see which window took your game away. [Release notes](https://gitlab.com/BrightRaider/BrightRaider/-/releases/v1.5.0)
 
 ## Before / After
 
@@ -23,27 +23,18 @@ One EXE under 7 MB, nothing to install, ready the moment you start it. Works wit
 
 ## Screenshots
 
-<table>
-<tr>
-  <td valign="top" width="60%">
-    <strong>Games & FPS — the Free killer feature</strong><br>
-    Colours and FPS limit per game, switched by themselves on Alt-Tab; the G-SYNC / FreeSync setup under <em>Advanced</em>.
-    <br><br>
-    <img src="assets/screenshots/v1.5/settings-games-fps.png" alt="Games & FPS page" width="500">
-  </td>
-  <td valign="top" width="40%">
-    <strong>Map Scanner — in the game</strong><br>
-    Hold M on the map: every evac timer, colour-coded, plus the map condition and an evac alarm.
-    <br><br>
-    <img src="assets/screenshots/v1.0/mapscanner-overlay.png" alt="Map Scanner overlay in the game" width="320">
-  </td>
-</tr>
-</table>
+**Games & FPS — the Free killer feature.** Colours and FPS limit per game, switched by themselves on Alt-Tab; the G-SYNC / FreeSync setup under *Advanced*.
+
+<img src="assets/screenshots/v1.5/settings-games-fps.png" alt="Games & FPS page" width="780">
 
 <details>
-<summary><b>📸 See the settings window</b> (click to expand — 14 more screenshots, V1.5)</summary>
+<summary><b>📸 See the settings window</b> (click to expand — more screenshots, V1.5)</summary>
 
 <br>
+
+**Map Scanner — in the game.** Hold M on the map: every evac timer, colour-coded, plus the map condition and an evac alarm.
+
+<img src="assets/screenshots/v1.0/mapscanner-overlay.png" alt="Map Scanner overlay in the game" width="476">
 
 **App & License with the PC check.** Language, theme, notifications, your licence — and the PC check: the Windows settings that quietly hurt your games, each set (and put back) with one click.
 
@@ -108,11 +99,18 @@ One EXE under 7 MB, nothing to install, ready the moment you start it. Works wit
 **Seen on YouTube** — BrightRaider in the settings guides of [JagsFPS](https://www.youtube.com/@JagsFPS):
 [Arc Raiders — Best PC Settings](https://www.youtube.com/watch?v=XX_tYYqnB7w) · [Arc Raiders — Best *NEW* PC Settings](https://www.youtube.com/watch?v=bUHTWiMde_A) · [COD MW4 & DMZ — Best PC Settings](https://www.youtube.com/watch?v=r0BuBpUfnPU) (with a BrightRaider tutorial and comparison)
 
+<details>
+<summary><b>▶ My own demos</b></summary>
+
+<br>
+
 **My own demos.** Screen recorders can't capture the brightness — BrightRaider changes the display output, nothing inside the game — so these were filmed with a phone pointed at the monitor.
 
 | Free — switching profiles on a key | Pro — Auto-Brightness in action |
 |---|---|
 | [![BrightRaider Free - Profile Switching](https://img.youtube.com/vi/ZjRZKfPi7Ok/0.jpg)](https://youtu.be/ZjRZKfPi7Ok?t=6) | [![BrightRaider Pro - Auto-Brightness](https://img.youtube.com/vi/q4DPRjHs24g/0.jpg)](https://youtu.be/q4DPRjHs24g?t=4) |
+
+</details>
 
 ## Why BrightRaider?
 
@@ -172,6 +170,9 @@ Switch a module on in the setup or under *Modules*: it downloads by itself, upda
 
 ## Keys and profiles (default)
 
+<details>
+<summary><b>Show the default keys and profiles</b></summary>
+
 The setup asks for your keyboard — full-size, no numpad, or French — and sets the keys to match. Every key can be changed on its feature's page or under *All keys*. Works with NumLock on or off. Full-size defaults:
 
 | Key | Action | |
@@ -196,14 +197,16 @@ The setup asks for your keyboard — full-size, no numpad, or French — and set
 
 On Free, profiles 1–3 switch as they are; for your own colours per game, use *Games & FPS*.
 
+</details>
+
 ## Get started
 
-1. **[Download](../../releases/latest)** `BrightRaider.exe` and start it — no installation.
+1. **[Download](https://gitlab.com/BrightRaider/BrightRaider/-/releases/permalink/latest)** `BrightRaider.exe` and start it — no installation. Also on [GitHub](https://github.com/BrightRaider/BrightRaider/releases/latest).
 2. The setup walks you through: keyboard, brightness, your games, FPS, sound, crosshair, notifications, modules.
 3. Press a profile key — the brightness switches at once, even in fullscreen.
 4. **Pro:** buy a key — **[Pro + All Modules (€8.99)](https://brightraider.lemonsqueezy.com/checkout/buy/bf871daf-c96e-44ae-92b1-59ca7c1556d3)** or **[Pro (€5.99)](https://brightraider.lemonsqueezy.com/checkout/buy/dbe250fc-e9da-41fc-9bef-d9a66665931d)** — then *Settings → App & License → Activate Pro license…* and paste it. No subscription; internet once for activation, offline after that.
 
-**Coming from an older version?** Download the new EXE — settings, profiles, keys and your Pro key carry over. Keys from V9.x still work; enter them once. One key is for one PC: moving to a new one, deactivate it on the old one first (*App & License → Deactivate on this PC*). Key not arrived, or activation limit reached? See the [known-issues post](https://github.com/BrightRaider/BrightRaider/issues/74).
+**Coming from an older version?** Exit it in the tray first (right-click → **Exit**), then start the new `BrightRaider.exe` — settings, profiles, keys and your Pro key carry over. Keys from V9.x still work; enter them once. One key is for one PC: moving to a new one, deactivate it on the old one first (*App & License → Deactivate on this PC*). Key not arrived, or activation limit reached? See the [known-issues post](https://github.com/BrightRaider/BrightRaider/issues/74).
 
 **First start:** Windows asks once for admin rights. BrightRaider sets one registry value that lets Windows apply the full brightness range — the same one display calibration tools use, harmless, removable any time:
 
@@ -217,6 +220,9 @@ It takes full effect after one Windows restart; until then BrightRaider applies 
 
 ## How it works
 
+<details>
+<summary><b>How BrightRaider changes your display</b></summary>
+
 BrightRaider changes your display output through standard Windows and driver interfaces:
 
 - **Windows GDI** — gamma and contrast, on every GPU
@@ -229,9 +235,16 @@ Nothing in the game is changed and nothing is loaded into the game. It's the sam
 
 <a name="anti-cheat-safety"></a>
 
+</details>
+
 ## Anti-cheat
 
 BrightRaider does **not** change game files or memory, does not inject anything into the game and reads no game data. Its keys work through Windows' standard keyboard and mouse hooks, like any hotkey tool.
+
+<details>
+<summary><b>What each feature does, and the risk</b></summary>
+
+<br>
 
 | Feature | What it does | Risk (my estimate) |
 |---|---|---|
@@ -241,14 +254,11 @@ BrightRaider does **not** change game files or memory, does not inject anything 
 | Autorun | Holds W / Shift for you; tap mode presses on a fixed rhythm | low · tap mode medium |
 | Module tools that press keys (QuickSelect, QuickSave, Autoscrapper) | Keys, clicks and cursor moves in the game | medium to highest — see the [module](docs/modules/arc-raiders/README.md) |
 
+</details>
+
 Every tool that sends input is optional and off until you switch it on. In games with behavioural anti-cheat, use those at your own risk; no anti-cheat vendor has confirmed or ruled out anything. **In Counter-Strike, leave the crosshair off**, and check the rules of any league you play in. Everything in detail: **[Anti-cheat safety](docs/Safety.md)**.
 
-## System requirements
-
-- Windows 10 / 11, 64-bit — one EXE, nothing to install, no runtime.
-- NVIDIA or AMD for everything (vibrance, hue, FPS limit); Intel and integrated graphics get gamma and contrast.
-
-## Docs
+## Docs and requirements
 
 - 📘 **[Manual](docs/Manual.md)** — every feature, English and Deutsch
 - 🧩 **[Arc Raiders module](docs/modules/arc-raiders/README.md)** — its tools, keys, guides and anti-cheat notes
@@ -256,32 +266,65 @@ Every tool that sends input is optional and off until you switch it on. In games
 - 🔆 [Auto-Brightness Guide](docs/AutoBrightness_Guide.md) · 🔊 [Footstep Booster Guide](docs/FootstepBooster_Guide.md)
 - 🛡️ [Anti-cheat and antivirus](docs/Safety.md) · 📜 [Changelog](docs/CHANGELOG_PUBLIC.txt)
 
+**System requirements:**
+- Windows 10 / 11, 64-bit — one EXE, nothing to install, no runtime.
+- NVIDIA or AMD for everything (vibrance, hue, FPS limit); Intel and integrated graphics get gamma and contrast.
+
 ## FAQ
 
-**Does it work with other games?**
+<details>
+<summary><b>Does it work with other games?</b></summary>
+
 Yes — BrightRaider changes your display, not the game.
 
-**Will I get banned?**
+</details>
+
+<details>
+<summary><b>Will I get banned?</b></summary>
+
 Brightness, colours, FPS limit and the overlays work next to the game, not in it. The module tools that press keys for you are a different kind, and each one says so on its page. Details: [Anti-cheat](#anti-cheat-safety).
 
-**Do I need Pro?**
+</details>
+
+<details>
+<summary><b>Do I need Pro?</b></summary>
+
 No. Free covers what most players need: profiles on a key, colours and FPS limit per game, the G-SYNC / FreeSync setup. Pro adds sound, crosshair, Auto-Brightness and Autorun; *Pro + All Modules* adds every module.
 
-**I used VibranceGUI. Do I still need it?**
+</details>
+
+<details>
+<summary><b>I used VibranceGUI. Do I still need it?</b></summary>
+
 No. Set vibrance per game under *Games & FPS*; BrightRaider switches it by itself.
 
-**The crosshair or the Map Scanner doesn't show.**
+</details>
+
+<details>
+<summary><b>The crosshair or the Map Scanner doesn't show.</b></summary>
+
 Set the game to **borderless** — Windows draws nothing over a game in exclusive fullscreen.
 
-**I play with a controller.**
+</details>
+
+<details>
+<summary><b>I play with a controller.</b></summary>
+
 The display side needs no key at all: profiles, colours, FPS limit and HDR switch by themselves when the game comes to the front. The keys can't sit on a controller button directly — Windows' keyboard hooks don't see the gamepad. Let **Steam Input**, **DS4Windows** or **reWASD** send a keyboard key from the button instead. More in the [Manual](docs/Manual.md).
 
+</details>
+
 ## Uninstall
+
+<details>
+<summary><b>Show the steps</b></summary>
 
 1. *Settings → App & License* → turn off **Start with Windows**, then right-click the tray icon → **Exit**.
 2. Delete `BrightRaider.exe`.
 3. Delete the folders `%APPDATA%\BrightRaider` and `%LOCALAPPDATA%\BrightRaider` (modules live there).
 4. Optional: remove `GdiIcmGammaRange` from `HKLM\SOFTWARE\Microsoft\Windows NT\CurrentVersion\ICM`.
+
+</details>
 
 ## Feedback
 
@@ -304,13 +347,13 @@ BrightRaider ist ein kleines Windows-Tray-Tool, das Helligkeit, Kontrast und Dig
 
 Eine EXE unter 7 MB, nichts zu installieren, sofort nach dem Start bereit. Für jede Tastatur — mit Numpad, ohne Numpad oder ganz selbst belegt.
 
-**[⬇ Download](../../releases/latest)** · **[🌐 Website](https://brightraider.github.io/BrightRaider/)** · **[⭐ Pro + alle Module — 8,99 € einmalig](https://brightraider.lemonsqueezy.com/checkout/buy/bf871daf-c96e-44ae-92b1-59ca7c1556d3)**
+**[⬇ Download](https://gitlab.com/BrightRaider/BrightRaider/-/releases/permalink/latest)** · **[🌐 Website](https://brightraider.gitlab.io/BrightRaider/)** · **[⭐ Pro + alle Module — 8,99 € einmalig](https://brightraider.lemonsqueezy.com/checkout/buy/bf871daf-c96e-44ae-92b1-59ca7c1556d3)**
 
 ### 🆕 Neu
 
-**V1.6 — jedes Spiel:** Rewind hält die letzten Minuten deines Spiels für einen Clip auf einer Taste bereit, Playtime zeigt, wie lange du spielst, Helldivers 2 kommt als Vorschau, Night colours machen den Desktop abends wärmer, und jedes Spiel kann seine eigene Auflösung, Bildwiederholrate und ein randloses Fenster haben. Neue Module finden dich jetzt, und Module halten sich selbst aktuell. [Release Notes](https://github.com/BrightRaider/BrightRaider/releases/tag/v1.6.0) · [Changelog](docs/CHANGELOG_PUBLIC.txt)
+**V1.6 — jedes Spiel:** Rewind hält die letzten Minuten deines Spiels für einen Clip auf einer Taste bereit, Playtime zeigt, wie lange du spielst, Helldivers 2 kommt als Vorschau, Night colours machen den Desktop abends wärmer, und jedes Spiel kann seine eigene Auflösung, Bildwiederholrate und ein randloses Fenster haben. Neue Module finden dich jetzt, und Module halten sich selbst aktuell. [Release Notes](https://gitlab.com/BrightRaider/BrightRaider/-/releases/v1.6.0) · [Changelog](docs/CHANGELOG_PUBLIC.txt)
 
-**V1.5:** findet deine installierten Spiele, ein PC-Check für die Windows-Einstellungen, die im Spiel zählen, kein Standby und kein Sprachwechsel mitten im Spiel, und du siehst, welches Fenster dir das Spiel weggenommen hat. [Release Notes](https://github.com/BrightRaider/BrightRaider/releases/tag/v1.5.0)
+**V1.5:** findet deine installierten Spiele, ein PC-Check für die Windows-Einstellungen, die im Spiel zählen, kein Standby und kein Sprachwechsel mitten im Spiel, und du siehst, welches Fenster dir das Spiel weggenommen hat. [Release Notes](https://gitlab.com/BrightRaider/BrightRaider/-/releases/v1.5.0)
 
 ### Warum BrightRaider?
 
@@ -362,11 +405,11 @@ Die Tasten des Arc-Moduls stehen [beim Modul](docs/modules/arc-raiders/README.md
 
 ### Loslegen
 
-1. **[Herunterladen](../../releases/latest)**, `BrightRaider.exe` starten — keine Installation.
+1. **[Herunterladen](https://gitlab.com/BrightRaider/BrightRaider/-/releases/permalink/latest)**, `BrightRaider.exe` starten — keine Installation. Auch auf [GitHub](https://github.com/BrightRaider/BrightRaider/releases/latest).
 2. Der Assistent führt durch alles: Tastatur, Helligkeit, deine Spiele, FPS, Sound, Fadenkreuz, Meldungen, Module.
 3. **Pro:** Schlüssel kaufen — **[Pro + alle Module (8,99 €)](https://brightraider.lemonsqueezy.com/checkout/buy/bf871daf-c96e-44ae-92b1-59ca7c1556d3)** oder **[Pro (5,99 €)](https://brightraider.lemonsqueezy.com/checkout/buy/dbe250fc-e9da-41fc-9bef-d9a66665931d)** — dann *Settings → App & License → Activate Pro license…*. Kein Abo; Internet einmal zur Aktivierung.
 
-Von einer älteren Version? Neue EXE laden — Einstellungen, Profile, Tasten und Pro-Schlüssel werden übernommen. Ein Schlüssel ist für einen PC: Wechselst du den Rechner, gib ihn auf dem alten zuerst frei (*App & License → Deactivate on this PC*). Beim ersten Start fragt Windows einmal nach Adminrechten, für den vollen Helligkeitsbereich; ganz wirkt er nach einem Windows-Neustart. Virenscanner-Warnung? Ein bekannter Fehlalarm — geprüft von Microsoft und VirusTotal: **[Sicherheit](docs/Safety.md#deutsch)**.
+Von einer älteren Version? Erst die alte im Tray beenden (Rechtsklick → **Exit**), dann die neue `BrightRaider.exe` starten — Einstellungen, Profile, Tasten und Pro-Schlüssel werden übernommen. Ein Schlüssel ist für einen PC: Wechselst du den Rechner, gib ihn auf dem alten zuerst frei (*App & License → Deactivate on this PC*). Beim ersten Start fragt Windows einmal nach Adminrechten, für den vollen Helligkeitsbereich; ganz wirkt er nach einem Windows-Neustart. Virenscanner-Warnung? Ein bekannter Fehlalarm — geprüft von Microsoft und VirusTotal: **[Sicherheit](docs/Safety.md#deutsch)**.
 
 <a name="anti-cheat-de"></a>
 
