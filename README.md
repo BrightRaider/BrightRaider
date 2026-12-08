@@ -13,6 +13,13 @@ One EXE under 6 MB, nothing to install, ready 0.2 s after you start it. Works wi
 
 ## 🆕 What's new
 
+**V1.6 — test version** ([download and release notes](https://gitlab.com/BrightRaider/BrightRaider/-/releases/v1.6.0)):
+- 🎬 **Rewind** — the last minutes of your game as a clip on one key, recorded by your graphics card. 📖 [Guide](docs/modules/rewind/Rewind_Guide.md)
+- ⏱ **Playtime** (free) — how long you play, per game and per day, private on your PC. 📖 [Guide](docs/modules/playtime/Playtime_Guide.md)
+- 🪖 **Helldivers 2** (preview) — stratagems on a key of your own. 📖 [Guide](docs/modules/helldivers-2/Helldivers2_Guide.md)
+- 🌙 **Night colours** (free) — a warmer desktop in the evening, your game keeps its own colours. 📖 [Guide](docs/NightColours_Guide.md)
+- 🖥 **Resolution, refresh rate and borderless window per game** (free). 📖 [Guide](docs/PerGameDisplay_Guide.md)
+
 **V1.5:** finds your installed games, a PC check for the Windows settings that matter in games, no standby and no language switch mid-game, and you see which window took your game away. [Release notes](https://gitlab.com/BrightRaider/BrightRaider/-/releases/v1.5.0) · [Changelog](docs/CHANGELOG_PUBLIC.txt)
 
 ## Before / After
@@ -252,6 +259,7 @@ Every tool that sends input is optional and off until you switch it on. In games
 - 📘 **[Manual](docs/Manual.md)** — every feature, English and Deutsch
 - 🧩 **[Arc Raiders module](docs/modules/arc-raiders/README.md)** — its tools, keys, guides and anti-cheat notes
 - 🔆 [Auto-Brightness Guide](docs/AutoBrightness_Guide.md) · 🔊 [Footstep Booster Guide](docs/FootstepBooster_Guide.md)
+- V1.6 test version: 🎬 [Rewind Guide](docs/modules/rewind/Rewind_Guide.md) · ⏱ [Playtime Guide](docs/modules/playtime/Playtime_Guide.md) · 🪖 [Helldivers 2 Guide](docs/modules/helldivers-2/Helldivers2_Guide.md) · 🌙 [Night Colours Guide](docs/NightColours_Guide.md) · 🖥 [Resolution and borderless window per game](docs/PerGameDisplay_Guide.md)
 - 🛡️ [Anti-cheat and antivirus](docs/Safety.md) · 📜 [Changelog](docs/CHANGELOG_PUBLIC.txt)
 
 **System requirements:**
@@ -338,6 +346,13 @@ Eine EXE unter 6 MB, nichts zu installieren, 0,2 s nach dem Start bereit. Für j
 **[⬇ Download](https://gitlab.com/BrightRaider/BrightRaider/-/releases/permalink/latest)** · **[🌐 Website](https://brightraider.gitlab.io/BrightRaider/)** · **[⭐ Pro + alle Module — 7,99 € einmalig](https://brightraider.lemonsqueezy.com/checkout/buy/bf871daf-c96e-44ae-92b1-59ca7c1556d3)**
 
 ### 🆕 Neu
+
+**V1.6 — Testversion** ([Download und Release Notes](https://gitlab.com/BrightRaider/BrightRaider/-/releases/v1.6.0)):
+- 🎬 **Rewind** — die letzten Minuten deines Spiels als Clip auf einer Taste, von der Grafikkarte aufgenommen. 📖 [Guide](docs/modules/rewind/Rewind_Guide.md)
+- ⏱ **Playtime** (kostenlos) — wie lange du spielst, pro Spiel und Tag, privat auf deinem PC. 📖 [Guide](docs/modules/playtime/Playtime_Guide.md)
+- 🪖 **Helldivers 2** (Vorschau) — Stratageme auf einer eigenen Taste. 📖 [Guide](docs/modules/helldivers-2/Helldivers2_Guide.md)
+- 🌙 **Night colours** (kostenlos) — abends ein wärmerer Desktop, dein Spiel behält seine eigenen Farben. 📖 [Guide](docs/NightColours_Guide.md)
+- 🖥 **Auflösung, Bildwiederholrate und randloses Fenster pro Spiel** (kostenlos). 📖 [Guide](docs/PerGameDisplay_Guide.md)
 
 **V1.5:** findet deine installierten Spiele, ein PC-Check für die Windows-Einstellungen, die im Spiel zählen, kein Standby und kein Sprachwechsel mitten im Spiel, und du siehst, welches Fenster dir das Spiel weggenommen hat. [Release Notes](https://gitlab.com/BrightRaider/BrightRaider/-/releases/v1.5.0) · [Changelog](docs/CHANGELOG_PUBLIC.txt)
 
