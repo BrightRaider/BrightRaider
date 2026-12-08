@@ -73,6 +73,16 @@ Night colours replace the warm-colour program you may be using now:
 
 Not available on HDR screens, because Windows doesn't give them a colour curve.
 
+## Guides
+
+Step by step, every setting, and what to do if something doesn't work:
+
+- [Rewind](https://github.com/BrightRaider/BrightRaider/blob/main/docs/modules/rewind/Rewind_Guide.md)
+- [Playtime](https://github.com/BrightRaider/BrightRaider/blob/main/docs/modules/playtime/Playtime_Guide.md)
+- [Helldivers 2](https://github.com/BrightRaider/BrightRaider/blob/main/docs/modules/helldivers-2/Helldivers2_Guide.md)
+- [Night colours](https://github.com/BrightRaider/BrightRaider/blob/main/docs/NightColours_Guide.md)
+- [Resolution, refresh rate and borderless window per game](https://github.com/BrightRaider/BrightRaider/blob/main/docs/PerGameDisplay_Guide.md)
+
 ## Fixed
 
 - The *Modules* page in the setup now fits four modules and more, one card each. Pointing at a tool shows what it does.
