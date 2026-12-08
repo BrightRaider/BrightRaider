@@ -6,15 +6,15 @@ Three new modules, resolution and refresh rate per game, and night colours that 
 
 | | |
 |---|---|
-| 🎬 **Rewind** saves the last minutes of your game as a clip | Pro + All Modules |
-| ⏱ **Playtime** shows how long you play, per game and per day, and stays on your PC | Free |
-| 🪖 **Helldivers 2** (preview) puts stratagems on your own keys | Pro + All Modules |
-| 🌙 **Night colours** make the desktop warmer in the evening, games keep their own colours | Free |
-| **Resolution and refresh rate per game** | Free |
-| **Borderless window per game** | Free |
-| **PC check** now looks at Above 4G Decoding and Resizable BAR | Free |
-| **New modules** show up in the app by themselves and keep themselves up to date | Free |
-| **Arc Raiders module updated**: Ceasefire and Snowblind from game update 2.9.0 on the map | Pro + All Modules |
+| 🎬 **Rewind** saves the last minutes of your game as a clip | 🔓 Pro + All Modules |
+| ⏱ **Playtime** shows how long you play, per game and per day, and stays on your PC | ⚡ Free |
+| 🪖 **Helldivers 2** (preview) puts stratagems on your own keys | 🔓 Pro + All Modules |
+| 🌙 **Night colours** make the desktop warmer in the evening, games keep their own colours | ⚡ Free |
+| **Resolution and refresh rate per game** | ⚡ Free |
+| **Borderless window per game** | ⚡ Free |
+| **PC check** now looks at Above 4G Decoding and Resizable BAR | ⚡ Free |
+| **New modules** show up in the app by themselves and keep themselves up to date | ⚡ Free |
+| **Arc Raiders module updated**: Ceasefire and Snowblind from game update 2.9.0 on the map | 🔓 Pro + All Modules |
 
 ## Modules
 
