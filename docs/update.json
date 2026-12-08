@@ -13,7 +13,94 @@
     "arc_raiders": {
       "version": "1.6.0",
       "min_app": "1.4.0",
-      "api": 1
+      "api": 1,
+      "name": "Arc Raiders",
+      "enabled_key": "ArcRaidersMode",
+      "desc": "Four tools for Arc Raiders, each with its own page in the settings.",
+      "tools": [
+        [
+          "Map Scanner",
+          "Evac timers at a glance"
+        ],
+        [
+          "Autoscrapper",
+          "Clears your stash by your rules"
+        ],
+        [
+          "QuickSelect",
+          "Items from the wheel, one key"
+        ],
+        [
+          "QuickSave",
+          "Into the safe pocket, one key"
+        ]
+      ],
+      "image": "assets/modules/arc_raiders.png"
+    },
+    "playtime": {
+      "version": "1.6.0",
+      "min_app": "1.6.0",
+      "api": 1,
+      "name": "Playtime",
+      "enabled_key": "PlaytimeMode",
+      "desc": "How long you play, per game and per day - private, it stays on your PC.",
+      "tools": [
+        [
+          "Your week",
+          "Time per game, today and over the week"
+        ],
+        [
+          "Away from the PC",
+          "Stops counting when you step away"
+        ],
+        [
+          "Break reminders",
+          "A gentle note when a session runs long - if you want one"
+        ]
+      ],
+      "free": true,
+      "on": false,
+      "image": "assets/modules/playtime.png"
+    },
+    "rewind": {
+      "version": "1.6.0",
+      "min_app": "1.6.0",
+      "api": 1,
+      "name": "Rewind",
+      "enabled_key": "RewindMode",
+      "desc": "Saves the last minutes of your game with one key.",
+      "tools": [
+        [
+          "Clip on a key",
+          "The last minutes as MP4, recorded by the graphics card while you play"
+        ],
+        [
+          "Game sound only",
+          "No Discord pings or Windows sounds in your clips"
+        ],
+        [
+          "Clip list",
+          "Keep, cut, copy for Discord, and a recap of your marked moments"
+        ]
+      ],
+      "on": false,
+      "image": "assets/modules/rewind.png"
+    },
+    "helldivers_2": {
+      "version": "1.6.0",
+      "min_app": "1.6.0",
+      "api": 1,
+      "name": "Helldivers 2",
+      "enabled_key": "Helldivers2Mode",
+      "desc": "Stratagems on a key of your own: one press calls it.",
+      "tools": [
+        [
+          "Stratagem keys",
+          "Reinforce, resupply, strikes and support weapons on F keys or mouse buttons"
+        ]
+      ],
+      "preview": true,
+      "image": "assets/modules/helldivers_2.png"
     }
   }
 }
