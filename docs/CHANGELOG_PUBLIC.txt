@@ -26,13 +26,17 @@
     reminders and daily limits if you switch them on.
   - Helldivers 2 (preview, Pro + All Modules): stratagems on a key of your
     own. Off until you switch it on.
-  - Arc Raiders module updated.
+  - Arc Raiders module updated: Ceasefire and Snowblind on the map (Arc's
+    update 2.9.0).
 
   In your games
   - Resolution and refresh rate per game (Games & FPS): set when the game
     first comes to the front, back when it ends. Windows doesn't store it.
   - Borderless window per game: a windowed game loses its frame and fills
     the screen. Only the window changes.
+  - PC check: Above 4G Decoding as a row of its own. A graphics card that can
+    use Resizable BAR with it off gets a note once and a red dot at the PC
+    check until it's on; the setup points to the PC check too.
 
   Night colours (Free, Colour profiles)
   - Warmer colours on the desktop in the evening, the game's own colours in
