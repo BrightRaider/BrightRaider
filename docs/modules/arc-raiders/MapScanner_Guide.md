@@ -57,6 +57,8 @@ Scanning takes ~1–2 seconds. The overlay refreshes from each fresh scan — lo
 | ARC Frigate | All evac points stay active. The overlay header adds "No Hatches" *(new in V1.2)* |
 | Redirection (Pendola Pass) | Event name displayed; also names the map when its title cannot be read (any game language) *(new in V1.2)* |
 | Cold Snap | Normal scan, event name displayed *(new in V1.5)* |
+| Ceasefire | Normal scan, event name displayed *(new in module 1.6.0)* |
+| Snowblind (Pendola Pass) | Normal scan, event name displayed *(new in module 1.6.0)* |
 
 The event name appears below the map name in the overlay.
 

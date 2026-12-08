@@ -1,7 +1,7 @@
 # BrightRaider — Arc Raiders module
 
 **Map Scanner, Evac Alarm, Autoscrapper, QuickSelect and QuickSave for ARC Raiders.**
-An optional module of [BrightRaider](../../../README.md), part of Pro.
+An optional module of [BrightRaider](../../../README.md), part of Pro + All Modules.
 
 > 🇬🇧 **English** below · 🇩🇪 **[Deutsch weiter unten](#deutsch)**
 
@@ -122,8 +122,8 @@ the number of open evacuation points: **Night Raid** (2 points, hatches closed),
 **Electromagnetic Storm** (3 points, hatches closed), **Husk Graveyard**,
 **Locked Gate**, **Uncovered Caches**, and **Hidden Bunker** (Spaceport — 3
 points, hatches closed), and the **ARC Frigate** event (all evac points open).
-The condition name appears in the overlay, for the others too (**Cold Snap**,
-Hurricane, Harvester, ...).
+The condition name appears in the overlay, for the others too (**Ceasefire**,
+**Snowblind** on Pendola Pass, **Cold Snap**, Hurricane, Harvester, ...).
 
 **Your own names for the exits** (new in V1.4): *Advanced: your own names for
 the exits* lists every exit of every map. Type what you call it — a landmark, a
@@ -244,6 +244,19 @@ normal use — running `BrightRaider.exe` on its own is the standard way.
 
 Module updates that come without a new BrightRaider are listed here first.
 Everything before: the [app's changelog](../../CHANGELOG_PUBLIC.txt).
+
+**1.6.0** — for BrightRaider 1.4 and newer
+- Ready for Arc's update 2.9.0: the Map Scanner recognises the new events
+  Ceasefire (on every map) and Snowblind (on Pendola Pass) and shows their names.
+
+**1.5.0** — for BrightRaider 1.4 and newer
+- Ready for Arc's update 2.6.0: the Autoscrapper scrolls through your stash
+  again (#104, thanks @mtterry).
+- Map Scanner: knows the map condition Cold Snap; the Blue Gate warehouse timer
+  no longer shows a few seconds off when a hatch icon sits on it.
+- Autoscrapper: knows the five trinkets of that patch and recognises more tiles
+  of a real stash; every tile is read once more right before it is touched, and
+  items you marked with the eye or whose count can't be read stay.
 
 **1.4.0** — with BrightRaider 1.4, the first version as a module
 - Downloads by itself when you switch it on, updates on its own, loads only
@@ -378,7 +391,8 @@ Anzahl offener Evakuierungspunkte an: **Night Raid** (2 Punkte, Hatches zu),
 **Elektromagnetischer Sturm** (3 Punkte, Hatches zu), **Husk Graveyard**,
 **Locked Gate**, **Uncovered Caches** und **Hidden Bunker** (Spaceport — 3 Punkte,
 Hatches zu) und das Event **ARC Frigate** (alle Evakuierungspunkte offen). Der
-Name erscheint im Overlay.
+Name erscheint im Overlay, auch bei den anderen (**Ceasefire**, **Snowblind** auf
+Pendola Pass, **Cold Snap**, Hurricane, Harvester, ...).
 
 **Eigene Namen für die Ausgänge** (neu in V1.4): *Advanced: your own names for
 the exits* listet jeden Ausgang jeder Karte. Schreib hinein, wie du ihn nennst —
@@ -502,6 +516,21 @@ du sie nie — `BrightRaider.exe` allein ist der Standardweg.
 
 Modul-Updates, die ohne neues BrightRaider kommen, stehen zuerst hier. Alles
 davor: der [Changelog der App](../../CHANGELOG_PUBLIC.txt) (englisch).
+
+**1.6.0** — für BrightRaider 1.4 und neuer
+- Bereit für Arcs Update 2.9.0: Der Map Scanner erkennt die neuen Events
+  Ceasefire (auf jeder Karte) und Snowblind (auf Pendola Pass) und zeigt ihre
+  Namen.
+
+**1.5.0** — für BrightRaider 1.4 und neuer
+- Bereit für Arcs Update 2.6.0: Der Autoscrapper scrollt wieder durch dein Lager
+  (#104, thanks @mtterry).
+- Map Scanner: kennt die Kartenbedingung Cold Snap; der Lagerhaus-Timer am Blue
+  Gate liegt nicht mehr ein paar Sekunden daneben, wenn ein Hatch-Symbol darauf
+  sitzt.
+- Autoscrapper: kennt die fünf Trinkets dieses Patches und erkennt mehr Kacheln
+  eines echten Lagers; jede Kachel wird direkt vor dem Anfassen noch einmal
+  gelesen, und Items mit dem Auge oder mit unlesbarer Anzahl bleiben liegen.
 
 **1.4.0** — mit BrightRaider 1.4, die erste Version als Modul
 - Lädt sich selbst, sobald du es einschaltest, aktualisiert sich selbst, wird
