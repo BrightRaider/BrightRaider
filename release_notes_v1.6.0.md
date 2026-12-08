@@ -61,6 +61,16 @@ Under *Colour profiles → Night colours*. In the evening the desktop gets warme
 - A pause key switches to neutral for an hour, for photo editing or a film. It's also in the tray.
 - If Windows Night light or another tool changes your colours as well, BrightRaider tells you. Two programs doing this at once is what made colours "jump back".
 
+Night colours replace the warm-colour program you may be using now:
+
+- Windows Night light
+- f.lux
+- Iris
+- CareUEyes
+- SunsetScreen
+- LightBulb
+- Gammy
+
 Not available on HDR screens, because Windows doesn't give them a colour curve.
 
 ## Fixed
