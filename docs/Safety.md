@@ -65,6 +65,7 @@ Each module's page says what it does. The short version:
 | [Helldivers 2](modules/helldivers-2/README.md) (preview) | Types a stratagem's arrow code when you press its key | yes — posted key messages, like Autorun | medium: one press enters a whole code |
 | [Rewind](modules/rewind/README.md) | Records the screen through Windows, as screen recorders do; your graphics card encodes it | no | none known |
 | [Playtime](modules/playtime/README.md) | Notes which program is in front and for how long; it stays on your PC | no | none known |
+| Encounters | Reads a player's name or Steam address off the screen when you ask, and looks the profile up on Steam's website; notes stay on your PC | no | none known |
 
 **[Arc Raiders module](modules/arc-raiders/README.md#anti-cheat)** — Map Scanner (low), QuickSelect and QuickSave (medium), and the **Autoscrapper, the most exposed feature in BrightRaider**: it clicks, moves the cursor and scrolls in the game for you, with machine-regular timing. Optional and off by default — use it at your own risk.
 
@@ -144,6 +145,7 @@ BrightRaider verändert **KEINE** Spieldateien und keinen Spielspeicher, injizie
 | [Helldivers 2](modules/helldivers-2/README.md#deutsch) (Vorschau) | Tippt den Pfeilcode eines Stratagems, wenn du seine Taste drückst | ja — gepostete Tastennachrichten, wie Autorun | mittel: ein Druck gibt den ganzen Code ein |
 | [Rewind](modules/rewind/README.md#deutsch) | Nimmt den Bildschirm über Windows auf, wie andere Aufnahmeprogramme; deine Grafikkarte kodiert | nein | keins bekannt |
 | [Playtime](modules/playtime/README.md#deutsch) | Merkt sich, welches Programm vorne ist und wie lange; bleibt auf deinem PC | nein | keins bekannt |
+| Encounters | Liest auf Tastendruck einen Spielernamen oder eine Steam-Adresse vom Bildschirm und schlägt das Profil auf der Steam-Website nach; Notizen bleiben auf deinem PC | nein | keins bekannt |
 
 **[Arc-Raiders-Modul](modules/arc-raiders/README.md#anti-cheat-de)** — Map Scanner (niedrig), QuickSelect und QuickSave (mittel) und der **Autoscrapper, die am stärksten exponierte Funktion von BrightRaider**: Er klickt, bewegt den Cursor und scrollt für dich, in maschinell gleichmäßigem Takt. Optional, standardmäßig aus, Nutzung auf eigenes Risiko.
 
