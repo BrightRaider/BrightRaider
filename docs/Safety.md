@@ -62,7 +62,7 @@ Each module's page says what it does. The short version:
 | Module | What it does | Sends input to the game | Risk (my estimate) |
 |---|---|---|---|
 | [Arc Raiders](modules/arc-raiders/README.md#anti-cheat) | Reads the map, sorts the stash, picks and saves items | yes | low to the highest here — see below |
-| [Helldivers 2](modules/helldivers-2/README.md) (preview) | Types a stratagem's arrow code when you press its key | yes — posted key messages, like Autorun | medium: one press enters a whole code |
+| [Helldivers 2](modules/helldivers-2/README.md) (preview) | Types a stratagem's arrow code when you press its key | yes — key presses through Windows' input; the other way, messages to the game's window, can be chosen | medium: one press enters a whole code |
 | [Rewind](modules/rewind/README.md) | Records the screen through Windows, as screen recorders do; your graphics card encodes it | no | none known |
 | [Playtime](modules/playtime/README.md) | Notes which program is in front and for how long; it stays on your PC | no | none known |
 
@@ -141,7 +141,7 @@ BrightRaider verändert **KEINE** Spieldateien und keinen Spielspeicher, injizie
 | Modul | Was es tut | Sendet Eingaben ans Spiel | Risiko (meine Einschätzung) |
 |---|---|---|---|
 | [Arc Raiders](modules/arc-raiders/README.md#anti-cheat-de) | Liest die Karte, räumt das Lager auf, wählt und sichert Items | ja | niedrig bis zum höchsten hier — siehe unten |
-| [Helldivers 2](modules/helldivers-2/README.md#deutsch) (Vorschau) | Tippt den Pfeilcode eines Stratagems, wenn du seine Taste drückst | ja — gepostete Tastennachrichten, wie Autorun | mittel: ein Druck gibt den ganzen Code ein |
+| [Helldivers 2](modules/helldivers-2/README.md#deutsch) (Vorschau) | Tippt den Pfeilcode eines Stratagems, wenn du seine Taste drückst | ja — Tastendrücke über Windows' Eingabe; der andere Weg, Nachrichten ans Spielfenster, lässt sich wählen | mittel: ein Druck gibt den ganzen Code ein |
 | [Rewind](modules/rewind/README.md#deutsch) | Nimmt den Bildschirm über Windows auf, wie andere Aufnahmeprogramme; deine Grafikkarte kodiert | nein | keins bekannt |
 | [Playtime](modules/playtime/README.md#deutsch) | Merkt sich, welches Programm vorne ist und wie lange; bleibt auf deinem PC | nein | keins bekannt |
 
