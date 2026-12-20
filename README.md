@@ -178,7 +178,7 @@ Switch a module on in the setup or under *Modules*: it downloads by itself, upda
 
 **[Helldivers 2](docs/modules/helldivers-2/README.md)** (preview, in Pro + All Modules) — stratagems on a key of your own: one press calls it. 📖 [Guide](docs/modules/helldivers-2/Helldivers2_Guide.md)
 
-**[Arc Raiders](docs/modules/arc-raiders/README.md)** (8 MB, in Pro + All Modules)
+**[Arc Raiders](docs/modules/arc-raiders/README.md)** (9 MB, in Pro + All Modules)
 - **Map Scanner** — hold M on the map: evac timers, map conditions and hatch states as a colour-coded overlay, plus an evac alarm; name the exits yourself. 📖 [Guide](docs/modules/arc-raiders/MapScanner_Guide.md)
 - **Autoscrapper** — press F5 with the stash open: it reads the whole stash and scraps or sells by your rules — by default only after you confirm the list. 📖 [Guide](docs/modules/arc-raiders/Autoscrapper_Guide.md)
 - **QuickSelect** — one key uses an item from your quick-use wheel. 📖 [Guide](docs/modules/arc-raiders/QuickSelect_Guide.md)

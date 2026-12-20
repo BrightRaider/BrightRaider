@@ -200,7 +200,7 @@ layout).
  .
 
 **Modules**: the Arc Raiders tools are a module. Switch it on in
-the setup or on *Modules → Arc Raiders*, and BrightRaider downloads it (8 MB)
+the setup or on *Modules → Arc Raiders*, and BrightRaider downloads it (9 MB)
 into `%LOCALAPPDATA%\BrightRaider\modules` and loads it — only with
 BrightRaider's signature. When a newer Arc Raiders module is out, a notice and
 the tray line **Install Arc Raiders …** offer it: one click downloads only the
@@ -937,7 +937,7 @@ Run the setup…* (dort wählst du auch ein anderes Tastaturlayout).
 
 **Module**: Die Arc-Raiders-Werkzeuge sind ein Modul. Im
 Einrichtungsassistenten oder unter *Modules → Arc Raiders* einschalten, und
-BrightRaider lädt es herunter (8 MB) nach `%LOCALAPPDATA%\BrightRaider\modules`
+BrightRaider lädt es herunter (9 MB) nach `%LOCALAPPDATA%\BrightRaider\modules`
 und lädt es — nur mit BrightRaiders Signatur. Gibt es ein neueres
 Arc-Raiders-Modul, bieten es eine Meldung und die Tray-Zeile **Install Arc
 Raiders …** an: Ein Klick lädt nur das Modul, BrightRaider startet neu, sobald

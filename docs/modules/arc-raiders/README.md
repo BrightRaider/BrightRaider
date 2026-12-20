@@ -24,7 +24,7 @@ on top: you only get them if you play ARC Raiders and switch them on.
 ### Switching it on
 
 Switch it on in the setup, or on its own page: *Settings → Modules → Arc
-Raiders*. It downloads by itself (about 8 MB) and only loads when it carries
+Raiders*. It downloads by itself (about 9 MB) and only loads when it carries
 BrightRaider's signature. Updates come on their own: when the game's patch
 needs a module fix, only the module is downloaded and used from BrightRaider's
 next start — never while a game is in front, and you're told once. With *App &
@@ -297,7 +297,7 @@ sie einschaltest.
 ### Einschalten
 
 Im Einrichtungsassistenten einschalten, oder auf seiner eigenen Seite:
-*Einstellungen → Modules → Arc Raiders*. Es lädt sich selbst herunter (etwa 8 MB)
+*Einstellungen → Modules → Arc Raiders*. Es lädt sich selbst herunter (etwa 9 MB)
 und wird nur mit BrightRaiders Signatur geladen. Updates kommen von selbst:
 Braucht das Modul nach einem Patch des Spiels einen Fix, wird nur das Modul
 geladen und ab dem nächsten Start von BrightRaider genutzt — nie, während ein
