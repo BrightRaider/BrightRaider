@@ -119,7 +119,7 @@ included. **Pro bought before V1.5 keeps everything, every module included.**
 ### System requirements
 
 - Windows 10 or 11 (x64)
-- Nothing to install — one EXE under 6 MB; the Arc Raiders module downloads
+- Nothing to install — one EXE under 7 MB; the Arc Raiders module downloads
   when you switch it on
 - NVIDIA (GeForce, RTX, Quadro) or AMD (Radeon, RX) GPU
 - Also works on Intel / other GPUs (Gamma + Contrast only)
@@ -190,7 +190,7 @@ layout).
   (new in V1.4).
 
 **Modules** (new in V1.4): the Arc Raiders tools are a module. Switch it on in
-the setup or on *Modules → Arc Raiders*, and BrightRaider downloads it (8 MB)
+the setup or on *Modules → Arc Raiders*, and BrightRaider downloads it (9 MB)
 into `%LOCALAPPDATA%\BrightRaider\modules` and loads it — only with
 BrightRaider's signature. When a newer Arc Raiders module is out, a notice and
 the tray line **Install Arc Raiders …** offer it: one click downloads only the
@@ -778,7 +778,7 @@ späteren. **Pro, gekauft vor V1.5, behält alles, jedes Modul inklusive.**
 ### Systemvoraussetzungen
 
 - Windows 10 oder 11 (x64)
-- Nichts zu installieren — eine EXE unter 6 MB; das Arc-Raiders-Modul kommt,
+- Nichts zu installieren — eine EXE unter 7 MB; das Arc-Raiders-Modul kommt,
   wenn du es einschaltest
 - NVIDIA (GeForce, RTX, Quadro) oder AMD (Radeon, RX) GPU
 - Läuft auch auf Intel / anderen GPUs (nur Gamma + Kontrast)
@@ -850,7 +850,7 @@ Run the setup…* (dort wählst du auch ein anderes Tastaturlayout).
 
 **Module** (neu in V1.4): Die Arc-Raiders-Werkzeuge sind ein Modul. Im
 Einrichtungsassistenten oder unter *Modules → Arc Raiders* einschalten, und
-BrightRaider lädt es herunter (8 MB) nach `%LOCALAPPDATA%\BrightRaider\modules`
+BrightRaider lädt es herunter (9 MB) nach `%LOCALAPPDATA%\BrightRaider\modules`
 und lädt es — nur mit BrightRaiders Signatur. Gibt es ein neueres
 Arc-Raiders-Modul, bieten es eine Meldung und die Tray-Zeile **Install Arc
 Raiders …** an: Ein Klick lädt nur das Modul, BrightRaider startet neu, sobald

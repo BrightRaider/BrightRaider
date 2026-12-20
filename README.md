@@ -4,7 +4,7 @@
 
 BrightRaider is a small Windows tray tool that switches brightness, contrast and digital vibrance with a single key — per game, applied the moment your game comes to the front. It works with **any** PC game, and does more than colours: FPS limit, G-SYNC / FreeSync setup, sound, crosshair, autorun. Game-specific tools come as **modules** you switch on only if you play that game — the first one is Arc Raiders (Map Scanner, Autoscrapper, QuickSelect, QuickSave).
 
-One EXE under 6 MB, nothing to install, ready 0.2 s after you start it. Works with any keyboard — numpad, no numpad, or fully custom keys.
+One EXE under 7 MB, nothing to install, ready 0.2 s after you start it. Works with any keyboard — numpad, no numpad, or fully custom keys.
 
 ![Windows](https://img.shields.io/badge/Windows-10%2F11-blue) ![NVIDIA](https://img.shields.io/badge/NVIDIA-supported-green) ![AMD](https://img.shields.io/badge/AMD-supported-red)
 [![Downloads](https://img.shields.io/github/downloads/BrightRaider/BrightRaider/total?label=Downloads&color=brightgreen)](https://github.com/BrightRaider/BrightRaider/releases)
@@ -143,7 +143,7 @@ BrightRaider's display and colour features work like your NVIDIA or AMD control 
 
 ### Pro — €5.99 once, for every game
 
-One key unlocks everything below, in every game. **[Pro + All Modules](https://brightraider.lemonsqueezy.com/checkout/buy/bf871daf-c96e-44ae-92b1-59ca7c1556d3) (€7.99)** adds every module too — Arc Raiders now and every one after it. New modules are already lined up — Helldivers 2 is next. Already Pro? **[Upgrade to all modules](https://brightraider.lemonsqueezy.com/checkout/buy/badff43f-c1cd-49d7-ae15-291c1c36cf2e)** for €2.99. Pro bought before V1.5 keeps every module.
+One key unlocks everything below, in every game. **[Pro + All Modules](https://brightraider.lemonsqueezy.com/checkout/buy/bf871daf-c96e-44ae-92b1-59ca7c1556d3) (€7.99)** adds every module too — Arc Raiders now and every one after it. Rewind and Helldivers 2 (preview) are already in the V1.6 test version. Already Pro? **[Upgrade to all modules](https://brightraider.lemonsqueezy.com/checkout/buy/badff43f-c1cd-49d7-ae15-291c1c36cf2e)** for €2.99. Pro bought before V1.5 keeps every module.
 
 - **Auto-Brightness** — reads how bright the scene is and blends between your profiles; set up in two clicks. 📖 [Guide](docs/AutoBrightness_Guide.md)
 - **Profile editor + profiles 4–9.**
@@ -159,7 +159,7 @@ One key unlocks everything below, in every game. **[Pro + All Modules](https://b
 
 Switch a module on in the setup or under *Modules*: it downloads by itself, updates on its own, and loads only with BrightRaider's signature. If you don't play that game, you never get it.
 
-**[Arc Raiders](docs/modules/arc-raiders/README.md)** (8 MB, in Pro + All Modules)
+**[Arc Raiders](docs/modules/arc-raiders/README.md)** (9 MB, in Pro + All Modules)
 - **Map Scanner** — hold M on the map: evac timers, map conditions and hatch states as a colour-coded overlay, plus an evac alarm; name the exits yourself. 📖 [Guide](docs/modules/arc-raiders/MapScanner_Guide.md)
 - **Autoscrapper** — press F5 with the stash open: it reads the whole stash and scraps or sells by your rules — by default only after you confirm the list. 📖 [Guide](docs/modules/arc-raiders/Autoscrapper_Guide.md)
 - **QuickSelect** — one key uses an item from your quick-use wheel. 📖 [Guide](docs/modules/arc-raiders/QuickSelect_Guide.md)
@@ -341,7 +341,7 @@ Found a bug or have an idea? [Open an issue](https://github.com/BrightRaider/Bri
 
 BrightRaider ist ein kleines Windows-Tray-Tool, das Helligkeit, Kontrast und Digital Vibrance auf eine Taste legt — pro Spiel, angewendet, sobald dein Spiel vorne ist. Es funktioniert mit **jedem** PC-Spiel und kann mehr als Farben: FPS-Limit, G-SYNC / FreeSync, Sound, Fadenkreuz, Autorun. Werkzeuge für ein einzelnes Spiel kommen als **Module**, die du nur einschaltest, wenn du das Spiel spielst — das erste ist Arc Raiders (Map Scanner, Autoscrapper, QuickSelect, QuickSave).
 
-Eine EXE unter 6 MB, nichts zu installieren, 0,2 s nach dem Start bereit. Für jede Tastatur — mit Numpad, ohne Numpad oder ganz selbst belegt.
+Eine EXE unter 7 MB, nichts zu installieren, 0,2 s nach dem Start bereit. Für jede Tastatur — mit Numpad, ohne Numpad oder ganz selbst belegt.
 
 **[⬇ Download](https://gitlab.com/BrightRaider/BrightRaider/-/releases/permalink/latest)** · **[🌐 Website](https://brightraider.gitlab.io/BrightRaider/)** · **[⭐ Pro + alle Module — 7,99 € einmalig](https://brightraider.lemonsqueezy.com/checkout/buy/bf871daf-c96e-44ae-92b1-59ca7c1556d3)**
 
@@ -374,7 +374,7 @@ Die Anzeige- und Farbfunktionen arbeiten wie die Systemsteuerung von NVIDIA oder
 - **Deine Spiele finden** (Steam, Epic, GOG, Battle.net, Ubisoft, Riot) und ein **PC-Check** für die Windows-Einstellungen, die im Spiel zählen.
 - Jede Taste frei belegbar, doppelt belegte Tasten werden gefunden · Assistent, Anleitung neben jeder Seite, Suche mit Strg+F · **Updates mit einem Klick** · deine Farbkalibrierung bleibt sicher.
 
-**Pro — 5,99 € einmalig, für jedes Spiel** · **[Pro + alle Module](https://brightraider.lemonsqueezy.com/checkout/buy/bf871daf-c96e-44ae-92b1-59ca7c1556d3) (7,99 €)** bringt dazu jedes Modul, auch die späteren – neue stehen schon in den Startlöchern, Helldivers 2 ist das nächste · schon Pro? **[Upgrade](https://brightraider.lemonsqueezy.com/checkout/buy/badff43f-c1cd-49d7-ae15-291c1c36cf2e)** für 2,99 € · Pro, gekauft vor V1.5, behält alle Module.
+**Pro — 5,99 € einmalig, für jedes Spiel** · **[Pro + alle Module](https://brightraider.lemonsqueezy.com/checkout/buy/bf871daf-c96e-44ae-92b1-59ca7c1556d3) (7,99 €)** bringt dazu jedes Modul, auch die späteren – Rewind und Helldivers 2 (Vorschau) sind in der Testversion V1.6 schon dabei · schon Pro? **[Upgrade](https://brightraider.lemonsqueezy.com/checkout/buy/badff43f-c1cd-49d7-ae15-291c1c36cf2e)** für 2,99 € · Pro, gekauft vor V1.5, behält alle Module.
 - **Auto-Helligkeit**, **Profil-Editor und Profile 4–9**.
 - **Footstep Booster**, **nur das Spiel stumm** (tippen: stumm, halten: leiser), **Mitspieler stumm**, **Lautsprecher ↔ Headset** auf einer Taste.
 - **Fadenkreuz** pro Spiel, **Autorun**, **Prozess-Optimierer**.

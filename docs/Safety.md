@@ -57,7 +57,16 @@ Anti-cheat systems do not flag display adjustments. **Some other features send i
 
 #### Modules
 
-A module sends input to its own game, and each module's page says what it sends and how exposed it is. **[Arc Raiders module](modules/arc-raiders/README.md#anti-cheat)** — Map Scanner (low), QuickSelect and QuickSave (medium), and the **Autoscrapper, the most exposed feature in BrightRaider**: it clicks, moves the cursor and scrolls in the game for you, with machine-regular timing. Optional and off by default — use it at your own risk.
+Each module's page says what it does. The short version:
+
+| Module | What it does | Sends input to the game | Risk (my estimate) |
+|---|---|---|---|
+| [Arc Raiders](modules/arc-raiders/README.md#anti-cheat) | Reads the map, sorts the stash, picks and saves items | yes | low to the highest here — see below |
+| [Helldivers 2](modules/helldivers-2/README.md) (preview) | Types a stratagem's arrow code when you press its key | yes — posted key messages, like Autorun | medium: one press enters a whole code |
+| [Rewind](modules/rewind/README.md) | Records the screen through Windows, as screen recorders do; your graphics card encodes it | no | none known |
+| [Playtime](modules/playtime/README.md) | Notes which program is in front and for how long; it stays on your PC | no | none known |
+
+**[Arc Raiders module](modules/arc-raiders/README.md#anti-cheat)** — Map Scanner (low), QuickSelect and QuickSave (medium), and the **Autoscrapper, the most exposed feature in BrightRaider**: it clicks, moves the cursor and scrolls in the game for you, with machine-regular timing. Optional and off by default — use it at your own risk.
 
 All input features are **optional**. If you want zero exposure, leave them off and use everything else: display, colour, FPS, Auto-Brightness and the overlay send no input at all.
 
@@ -71,7 +80,7 @@ BrightRaider's crosshair is a transparent, click-through Windows window drawn on
 
 #### Will I get banned?
 
-The display, colour, FPS and overlay features use the same Windows display APIs as your monitor settings — nothing injected into or read from the game — so they're anti-cheat-safe. The optional input features (Autoscrapper, QuickSave, QuickSelect, Autorun, and the Map Scanner's zoom-out) send input to the game, which is a different category; the Autoscrapper is the most exposed. In titles with behavioural anti-cheat (e.g. Arc Raiders' Anybrain) use them at your own risk.
+The display, colour, FPS and overlay features use the same Windows display APIs as your monitor settings — nothing injected into or read from the game — so they're anti-cheat-safe. The optional input features (Autoscrapper, QuickSave, QuickSelect, Autorun, the Map Scanner's zoom-out and the Helldivers 2 stratagem keys) send input to the game, which is a different category; the Autoscrapper is the most exposed. In titles with behavioural anti-cheat (e.g. Arc Raiders' Anybrain) use them at your own risk.
 
 <a name="antivirus"></a>
 
@@ -127,7 +136,16 @@ BrightRaider verändert **KEINE** Spieldateien und keinen Spielspeicher, injizie
 
 **Autorun** hält Vorwärts (und Sprint) per geposteter Tastennachricht. Im **Tap-Modus** drückt und löst es Vorwärts in festem Takt — ein periodisches Makro mit regelmäßigem Timing, kein einzelner gehaltener Tastendruck.
 
-**Module** senden Eingaben an ihr eigenes Spiel; die Seite jedes Moduls sagt, was es sendet und wie exponiert es ist. **[Arc-Raiders-Modul](modules/arc-raiders/README.md#anti-cheat-de)** — Map Scanner (niedrig), QuickSelect und QuickSave (mittel) und der **Autoscrapper, die am stärksten exponierte Funktion von BrightRaider**: Er klickt, bewegt den Cursor und scrollt für dich, in maschinell gleichmäßigem Takt. Optional, standardmäßig aus, Nutzung auf eigenes Risiko.
+**Module** — die Seite jedes Moduls sagt, was es tut. Kurz gefasst:
+
+| Modul | Was es tut | Sendet Eingaben ans Spiel | Risiko (meine Einschätzung) |
+|---|---|---|---|
+| [Arc Raiders](modules/arc-raiders/README.md#anti-cheat-de) | Liest die Karte, räumt das Lager auf, wählt und sichert Items | ja | niedrig bis zum höchsten hier — siehe unten |
+| [Helldivers 2](modules/helldivers-2/README.md#deutsch) (Vorschau) | Tippt den Pfeilcode eines Stratagems, wenn du seine Taste drückst | ja — gepostete Tastennachrichten, wie Autorun | mittel: ein Druck gibt den ganzen Code ein |
+| [Rewind](modules/rewind/README.md#deutsch) | Nimmt den Bildschirm über Windows auf, wie andere Aufnahmeprogramme; deine Grafikkarte kodiert | nein | keins bekannt |
+| [Playtime](modules/playtime/README.md#deutsch) | Merkt sich, welches Programm vorne ist und wie lange; bleibt auf deinem PC | nein | keins bekannt |
+
+**[Arc-Raiders-Modul](modules/arc-raiders/README.md#anti-cheat-de)** — Map Scanner (niedrig), QuickSelect und QuickSave (mittel) und der **Autoscrapper, die am stärksten exponierte Funktion von BrightRaider**: Er klickt, bewegt den Cursor und scrollt für dich, in maschinell gleichmäßigem Takt. Optional, standardmäßig aus, Nutzung auf eigenes Risiko.
 
 Alle Eingabe-Funktionen sind **optional**. Wer kein Risiko will, lässt sie aus: Anzeige, Farbe, FPS, Auto-Helligkeit und Overlay senden keinerlei Eingaben.
 
@@ -135,7 +153,7 @@ Alle Eingabe-Funktionen sind **optional**. Wer kein Risiko will, lässt sie aus:
 
 #### Werde ich gebannt?
 
-Die Anzeige-, Farb-, FPS- und Overlay-Funktionen nutzen die gleichen Windows-Display-APIs wie deine Monitor-Einstellungen — nichts wird ins Spiel injiziert oder aus ihm gelesen — sie sind also anti-cheat-sicher. Die optionalen Eingabe-Funktionen (Autoscrapper, QuickSave, QuickSelect, Autorun und das Rauszoomen des Map Scanners) senden Eingaben ans Spiel, das ist eine andere Kategorie; am stärksten exponiert ist der Autoscrapper. In Titeln mit verhaltensbasiertem Anti-Cheat (z. B. Arc Raiders' Anybrain) auf eigenes Risiko.
+Die Anzeige-, Farb-, FPS- und Overlay-Funktionen nutzen die gleichen Windows-Display-APIs wie deine Monitor-Einstellungen — nichts wird ins Spiel injiziert oder aus ihm gelesen — sie sind also anti-cheat-sicher. Die optionalen Eingabe-Funktionen (Autoscrapper, QuickSave, QuickSelect, Autorun, das Rauszoomen des Map Scanners und die Stratagem-Tasten von Helldivers 2) senden Eingaben ans Spiel, das ist eine andere Kategorie; am stärksten exponiert ist der Autoscrapper. In Titeln mit verhaltensbasiertem Anti-Cheat (z. B. Arc Raiders' Anybrain) auf eigenes Risiko.
 
 ### Virenscanner
 
