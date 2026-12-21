@@ -1150,10 +1150,15 @@ footer {
   .hero { padding: 100px 20px 60px; }
   .section, .faq-section, .hotkeys-section, .cta-section { padding: 60px 20px; }
   .pro-section, .cheat-section, .pricing-section { padding: 60px 20px; }
-  .how-grid, .pro-grid { grid-template-columns: 1fr; }
+  .how-grid, .pro-grid, .testimonials-grid { grid-template-columns: 1fr; }
+  .testimonials-section { padding: 60px 20px; }
   .pricing-grid { grid-template-columns: 1fr; }
   .cheat-inner { grid-template-columns: 1fr; gap: 40px; }
-  .hero-stats { gap: 24px; }
+  .version-banner { flex-direction: column; align-items: flex-start; padding-left: 20px; padding-right: 20px; }
+  .hero-stats { gap: 24px; flex-wrap: wrap; }
+  .sticky-cta { padding: 12px 16px; }
+  .sticky-cta > div:first-child, .sticky-cta .btn-secondary { display: none; }
+  .sticky-cta-buttons { width: 100%; justify-content: space-between; }
   footer { padding: 30px 20px; flex-direction: column; align-items: flex-start; }
   .pro-header { flex-direction: column; align-items: flex-start; }
 }
@@ -1241,7 +1246,7 @@ footer {
     <span class="version-item"><strong data-en="New" data-de="Neu">New</strong> <span data-en="Controller buttons work as keys, for every tool" data-de="Controller-Tasten gehen als Tasten, für jedes Werkzeug">Controller buttons work as keys, for every tool</span></span>
     <span class="version-item"><strong data-en="New" data-de="Neu">New</strong> <span data-en="ChatMix, and the game quieter by itself while someone talks" data-de="ChatMix, und das Spiel von selbst leiser, wenn jemand spricht">ChatMix, and the game quieter by itself while someone talks</span></span>
     <span class="version-item"><strong data-en="New" data-de="Neu">New</strong> <span data-en="Performance display, your monitor’s real brightness per game, and Encounters: who was that player?" data-de="Leistungsanzeige, die echte Monitor-Helligkeit pro Spiel, und Encounters: Wer war dieser Spieler?">Performance display, your monitor’s real brightness per game, and Encounters: who was that player?</span></span>
-    <span class="version-item"><strong data-en="New" data-de="Neu">New</strong> <span data-en="Also from V1.6: Rewind for clips, Playtime, Night colours, resolution and borderless window per game" data-de="Auch aus V1.6: Rewind für Clips, Playtime, Night colours, Auflösung und randloses Fenster pro Spiel">Also from V1.6: Rewind for clips, Playtime, Night colours, resolution and borderless window per game</span></span>
+    <span class="version-item"><strong data-en="Also" data-de="Auch">Also</strong> <span data-en="From V1.6: Rewind for clips, Playtime, Night colours, resolution and borderless window per game" data-de="Aus V1.6: Rewind für Clips, Playtime, Night colours, Auflösung und randloses Fenster pro Spiel">From V1.6: Rewind for clips, Playtime, Night colours, resolution and borderless window per game</span></span>
   </div>
   <a href="https://gitlab.com/BrightRaider/BrightRaider/-/releases/v1.7.0" target="_blank" class="version-link" data-en="Download V1.7.0 →" data-de="V1.7.0 laden →">Download V1.7.0 →</a>
   <a href="https://gitlab.com/BrightRaider/BrightRaider/-/blob/main/docs/CHANGELOG_PUBLIC.txt" target="_blank" class="version-link" data-en="Full Changelog →" data-de="Vollständiger Changelog →">Full Changelog →</a>
@@ -1669,7 +1674,7 @@ footer {
         <span class="faq-q-text" data-en="Will I get banned?" data-de="Werde ich gebannt?">Will I get banned?</span>
         <span class="faq-icon">+</span>
       </button>
-      <div class="faq-a" data-en="No. BrightRaider only adjusts display output via Windows APIs — the same method your monitor settings and NVIDIA Control Panel use. Anti-cheat systems do not flag display adjustments. 5,000+ users, no ban traced to BrightRaider." data-de="Nein. BrightRaider passt nur die Display-Ausgabe über Windows-APIs an — dieselbe Methode wie deine Monitor-Einstellungen und das NVIDIA Control Panel. Anti-Cheat-Systeme erkennen keine Display-Anpassungen. 5.000+ Nutzer, kein Bann nachweislich durch BrightRaider.">No. BrightRaider only adjusts display output via Windows APIs — the same method your monitor settings and NVIDIA Control Panel use. Anti-cheat systems do not flag display adjustments. 5,000+ users, no ban traced to BrightRaider.</div>
+      <div class="faq-a" data-en="5,000+ users, no ban traced to BrightRaider. Colours, FPS limit and overlays use the same Windows and driver functions as your monitor settings and NVIDIA Control Panel; nothing is read from the game or injected into it. A few optional tools, like QuickSave, QuickSelect or the Autoscrapper, press keys or move the mouse for you, so the game does get input from them. If you want none of that, leave them off: everything else works without." data-de="5.000+ Nutzer, kein Bann nachweislich durch BrightRaider. Farben, FPS-Limit und Overlays nutzen dieselben Windows- und Treiberfunktionen wie deine Monitor-Einstellungen und das NVIDIA Control Panel; nichts wird aus dem Spiel gelesen oder hineingeladen. Ein paar optionale Werkzeuge, etwa QuickSave, QuickSelect oder der Autoscrapper, drücken Tasten oder bewegen die Maus für dich, das Spiel bekommt also Eingaben von ihnen. Willst du das nicht, lass sie aus: Alles andere geht auch ohne.">5,000+ users, no ban traced to BrightRaider. Colours, FPS limit and overlays use the same Windows and driver functions as your monitor settings and NVIDIA Control Panel; nothing is read from the game or injected into it. A few optional tools, like QuickSave, QuickSelect or the Autoscrapper, press keys or move the mouse for you, so the game does get input from them. If you want none of that, leave them off: everything else works without.</div>
     </div>
 
     <div class="faq-item">
