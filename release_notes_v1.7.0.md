@@ -14,7 +14,7 @@ Coming from V1.5? You also get everything from [V1.6](https://github.com/BrightR
 | 🗣 **Game quieter while someone talks**, by itself | 🔓 Pro |
 | 📊 **Performance display**: frames per second, graphics card load and temperature | 🔓 Pro |
 | 🖥 **The monitor's own brightness and contrast per game** | 🔓 Pro |
-| 👁 **Encounters**, a new module: who was that player? | <!-- TODO before the RC: ⚡ Free or 🔓 Pro + All Modules --> |
+| 👁 **Encounters**, a new module: who was that player? | 🔓 Pro + All Modules |
 | **Arc Raiders module updated** | 🔓 Pro + All Modules |
 
 <!-- TODO before the RC: say what changed for players in the Arc Raiders module, only what is true for the file that ships. -->
@@ -40,7 +40,7 @@ Frames per second, how busy your graphics card is and its temperature, small in 
 
 Under *Games & FPS → The monitor's own settings*. This moves the real backlight and contrast, as the buttons on your monitor would. It's set when the game starts and back to yours when it ends. If you turn it yourself in between, your value stays. Your monitor has to support DDC/CI, most do.
 
-## Encounters
+## Encounters (Pro + All Modules)
 
 You die and something feels off. Press your key on the player's Steam profile or on their name, and you see whether you've met them before, whether they're banned and what their public profile says. *Looks legit* is an answer too.
 
@@ -58,7 +58,7 @@ You die and something feels off. Press your key on the player's Steam profile or
 - **Sound**: a game or voice app turned down by BrightRaider gets its own level back, also after a crash.
 - **Shutdown, standby, screens plugged in or out**: colours and sound follow.
 - **Rewind** uses only as much memory as its page says, also with a long buffer and high quality, and saving a long clip no longer needs that memory a second time.
-- **Playtime** counts a controller as playing. Clips saved by Rewind get their star in the day's view.
+- **Playtime** starts without its small display in the game; switch it on if you want it. It counts a controller as playing. Clips saved by Rewind get their star in the day's view.
 
 ## Fixed
 
@@ -80,7 +80,7 @@ The shop doesn't change with this test version. *Pro + All Modules* stays at €
 - **Pro + All Modules**, the app and every module, future ones included: €8.99 once
 - **Upgrade: All Modules** for Pro owners: €2.99 once
 
-The package goes up by one euro because Rewind and Helldivers 2 are part of it now. Pro alone stays the same.
+When the package started in V1.5 it held one module, Arc Raiders. Since then Rewind, Helldivers 2 and Encounters have joined it, and that is what the extra euro is for. Pro alone stays the same.
 
 If you already have Pro + All Modules, or Pro from before V1.5, every module is yours. You don't need to do anything.
 

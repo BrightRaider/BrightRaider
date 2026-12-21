@@ -38,7 +38,7 @@ Nothing is sent anywhere. Out of the box Playtime counts only games and stores n
 
 ## In the Game
 
-The **In-Game Mini-HUD** shows a small line in a corner of your game, for example *Today: 1h 20m*. With a gaming limit set it also shows the limit and how much of it you used. The colour tells you where you are:
+Switch on the **In-Game Mini-HUD** (off by default) for a small line in a corner of your game, for example *Today: 1h 20m*. With a gaming limit set it also shows the limit and how much of it you used. The colour tells you where you are:
 
 | Colour | Meaning |
 |---|---|
@@ -46,7 +46,7 @@ The **In-Game Mini-HUD** shows a small line in a corner of your game, for exampl
 | Amber | 80 % or more |
 | Red | limit reached |
 
-Switch it off under **In-Game Mini-HUD**, or move it under *Advanced → In-Game HUD Corner*.
+Move it under *Advanced → In-Game HUD Corner*.
 
 The **Playtime toast key** (none by default) shows your current session and today's time as a short note, whenever you want to know.
 
@@ -63,7 +63,7 @@ The **Playtime toast key** (none by default) shows your current session and toda
 | Total Screen Time | 0 (off) | Hours per day across all programs |
 | Break Reminder | 0 (off) | A note after this many minutes of continuous use |
 | Limit Warning Toasts | on | A note on screen when a limit is reached |
-| In-Game Mini-HUD | on | The small time line in a corner of your game |
+| In-Game Mini-HUD | off | The small time line in a corner of your game |
 
 ### Advanced Configuration & App Limits
 

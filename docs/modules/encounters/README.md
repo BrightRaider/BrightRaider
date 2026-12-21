@@ -1,7 +1,7 @@
 # BrightRaider — Encounters
 
 **After a suspicious death: cheater, or simply better? One key tells you.**
-An optional module of [BrightRaider](../../../README.md), new in V1.7.
+An optional module of [BrightRaider](../../../README.md), new in V1.7, part of *Pro + All Modules*.
 
 > 🇬🇧 **English** below · 🇩🇪 **[Deutsch weiter unten](#deutsch)**
 
@@ -91,6 +91,8 @@ nothing to the game and changes nothing in it. More: [Safety](../../Safety.md).
 <a name="deutsch"></a>
 
 ## Deutsch
+
+Ein optionales Modul, neu in V1.7, Teil von *Pro + All Modules*.
 
 ### Was es ist
 

@@ -21,7 +21,7 @@
     game.
   - The monitor's own brightness and contrast per game (Pro, Games & FPS):
     set when the game starts, back when it ends. Needs DDC/CI.
-  - Encounters, a new module: one key on a Steam profile or a name says
+  - Encounters, a new module (Pro + All Modules): one key on a Steam profile or a name says
     whether you met the player before, whether they are banned and what
     their public profile says. Everything stays on your PC.
 

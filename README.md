@@ -158,7 +158,7 @@ BrightRaider's display and colour features work like your NVIDIA or AMD control 
 
 ### Pro — €5.99 once, for every game
 
-One key unlocks everything below, in every game. **[Pro + All Modules](https://brightraider.lemonsqueezy.com/checkout/buy/bf871daf-c96e-44ae-92b1-59ca7c1556d3) (€8.99)** adds every module too — Arc Raiders, Rewind, Helldivers 2 and every one after it. Already Pro? **[Upgrade to all modules](https://brightraider.lemonsqueezy.com/checkout/buy/badff43f-c1cd-49d7-ae15-291c1c36cf2e)** for €2.99. Pro bought before V1.5 keeps every module.
+One key unlocks everything below, in every game. **[Pro + All Modules](https://brightraider.lemonsqueezy.com/checkout/buy/bf871daf-c96e-44ae-92b1-59ca7c1556d3) (€8.99)** adds every module too — Arc Raiders, Rewind, Encounters, Helldivers 2 and every one after it. Already Pro? **[Upgrade to all modules](https://brightraider.lemonsqueezy.com/checkout/buy/badff43f-c1cd-49d7-ae15-291c1c36cf2e)** for €2.99. Pro bought before V1.5 keeps every module.
 
 - **Auto-Brightness** — reads how bright the scene is and blends between your profiles; set up in two clicks. 📖 [Guide](docs/AutoBrightness_Guide.md)
 - **Profile editor + profiles 4–9.**
@@ -183,7 +183,7 @@ Switch a module on in the setup or under *Modules*: it downloads by itself, upda
 
 **[Helldivers 2](docs/modules/helldivers-2/README.md)** (preview, in Pro + All Modules) — stratagems on a key of your own: one press calls it. 📖 [Guide](docs/modules/helldivers-2/Helldivers2_Guide.md)
 
-**[Encounters](docs/modules/encounters/README.md)** — after a suspicious death: one key says whether you met the player before, whether they are banned and what their public Steam profile says.
+**[Encounters](docs/modules/encounters/README.md)** (in Pro + All Modules) — after a suspicious death: one key says whether you met the player before, whether they are banned and what their public Steam profile says.
 
 **[Arc Raiders](docs/modules/arc-raiders/README.md)** (9 MB, in Pro + All Modules)
 - **Map Scanner** — hold M on the map: evac timers, map conditions and hatch states as a colour-coded overlay, plus an evac alarm; name the exits yourself. 📖 [Guide](docs/modules/arc-raiders/MapScanner_Guide.md)
@@ -402,7 +402,7 @@ Die Anzeige- und Farbfunktionen arbeiten wie die Systemsteuerung von NVIDIA oder
 - **Night colours** — abends wärmere Farben auf dem Desktop, nach der Sonne oder nach Uhrzeit; dein Spiel behält seine eigenen Farben. 📖 [Guide](docs/NightColours_Guide.md)
 - **Auflösung, Bildwiederholrate und randloses Fenster pro Spiel** — gesetzt, wenn das Spiel startet, zurück, wenn es endet. 📖 [Guide](docs/PerGameDisplay_Guide.md)
 
-**Pro — 5,99 € einmalig, für jedes Spiel** · **[Pro + alle Module](https://brightraider.lemonsqueezy.com/checkout/buy/bf871daf-c96e-44ae-92b1-59ca7c1556d3) (8,99 €)** bringt dazu jedes Modul, auch die späteren · schon Pro? **[Upgrade](https://brightraider.lemonsqueezy.com/checkout/buy/badff43f-c1cd-49d7-ae15-291c1c36cf2e)** für 2,99 € · Pro, gekauft vor V1.5, behält alle Module.
+**Pro — 5,99 € einmalig, für jedes Spiel** · **[Pro + alle Module](https://brightraider.lemonsqueezy.com/checkout/buy/bf871daf-c96e-44ae-92b1-59ca7c1556d3) (8,99 €)** bringt dazu jedes Modul — Arc Raiders, Rewind, Encounters, Helldivers 2 und alle späteren · schon Pro? **[Upgrade](https://brightraider.lemonsqueezy.com/checkout/buy/badff43f-c1cd-49d7-ae15-291c1c36cf2e)** für 2,99 € · Pro, gekauft vor V1.5, behält alle Module.
 - **Auto-Helligkeit**, **Profil-Editor und Profile 4–9**.
 - **Footstep Booster**, **nur das Spiel stumm** (tippen: stumm, halten: leiser), **Mitspieler stumm**, **Lautsprecher ↔ Headset** auf einer Taste.
 - **ChatMix** und **leiser, wenn jemand spricht**, **Leistungsanzeige** (Bilder pro Sekunde, Grafikkarte), **echte Monitor-Helligkeit pro Spiel**.
@@ -413,7 +413,7 @@ Die Anzeige- und Farbfunktionen arbeiten wie die Systemsteuerung von NVIDIA oder
 - **[Rewind](docs/modules/rewind/README.md#deutsch)** — die letzten Minuten deines Spiels als Clip auf Alt+F2, nur der Ton des Spiels; Clip-Liste zum Behalten, Schneiden und Kopieren für Discord. 📖 [Guide](docs/modules/rewind/Rewind_Guide.md)
 - **[Playtime](docs/modules/playtime/README.md#deutsch)** (kostenlos) — wie lange du spielst, pro Spiel und Tag, privat auf deinem PC. 📖 [Guide](docs/modules/playtime/Playtime_Guide.md)
 - **[Helldivers 2](docs/modules/helldivers-2/README.md#deutsch)** (Vorschau) — Stratageme auf einer eigenen Taste. 📖 [Guide](docs/modules/helldivers-2/Helldivers2_Guide.md)
-- **[Encounters](docs/modules/encounters/README.md#deutsch)** — nach einem verdächtigen Tod: Eine Taste sagt, ob du den Spieler schon getroffen hast, ob er gebannt ist und was sein öffentliches Steam-Profil sagt.
+- **[Encounters](docs/modules/encounters/README.md#deutsch)** (in Pro + alle Module) — nach einem verdächtigen Tod: Eine Taste sagt, ob du den Spieler schon getroffen hast, ob er gebannt ist und was sein öffentliches Steam-Profil sagt.
 
 ### Tasten und Profile (Standard)
 

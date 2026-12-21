@@ -447,9 +447,9 @@ module's own page: **[Arc Raiders module](modules/arc-raiders/README.md)**.
   your PC: **[Playtime](modules/playtime/README.md)**.
 - **Helldivers 2** (preview, Pro + All Modules) — stratagems on a key of your
   own: **[Helldivers 2](modules/helldivers-2/README.md)**.
-- **Encounters** (new in V1.7) — after a suspicious death, one key says whether
-  you met the player before, whether they are banned and what their Steam profile
-  says: **[Encounters](modules/encounters/README.md)**.
+- **Encounters** (new in V1.7, Pro + All Modules) — after a suspicious death, one
+  key says whether you met the player before, whether they are banned and what
+  their Steam profile says: **[Encounters](modules/encounters/README.md)**.
 
 **New modules find you.** When a new module comes out, BrightRaider shows it
 once — what it is, what each tool does, whether it's free — the next time no
@@ -1242,9 +1242,9 @@ auf seiner eigenen Seite: **[Arc-Raiders-Modul](modules/arc-raiders/README.md#de
   privat auf deinem PC: **[Playtime](modules/playtime/README.md#deutsch)**.
 - **Helldivers 2** (Vorschau, Pro + All Modules) — Stratageme auf einer
   eigenen Taste: **[Helldivers 2](modules/helldivers-2/README.md#deutsch)**.
-- **Encounters** (neu in V1.7) — nach einem verdächtigen Tod sagt eine Taste, ob
-  du den Spieler schon getroffen hast, ob er gebannt ist und was sein Steam-Profil
-  sagt: **[Encounters](modules/encounters/README.md#deutsch)**.
+- **Encounters** (neu in V1.7, Pro + All Modules) — nach einem verdächtigen Tod
+  sagt eine Taste, ob du den Spieler schon getroffen hast, ob er gebannt ist und
+  was sein Steam-Profil sagt: **[Encounters](modules/encounters/README.md#deutsch)**.
 
 **Neue Module finden dich.** Kommt ein neues Modul heraus, zeigt BrightRaider
 es dir einmal — was es ist, was jedes Werkzeug tut, ob es kostenlos ist —,
