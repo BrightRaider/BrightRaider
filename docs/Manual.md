@@ -49,6 +49,7 @@ launch.
   right FPS limit in the driver, with an exact Undo
 - **Setup assistant** and a **Guide** beside every settings page
 - **Updates in one click** from the tray, signed and checked
+- **Controller buttons as keys** — in every key field, the modules' too (new in V1.7)
 - **Windows key blocked in games** and **the mouse kept on the game's screen**,
   both optional
 - **Microphone key** — mutes your microphone in every app
@@ -95,6 +96,11 @@ games once Pro is active.
   with mute icons on screen.
 - **Crosshair Overlay** — click-through crosshair, 6 styles, custom colour, size
   (1–50 px), optional outline; remembered per game.
+- **ChatMix** and **Game quieter while someone talks** — the game against your
+  voice chat, on two keys or by itself (new in V1.7).
+- **Performance display** — frames per second, graphics card load and
+  temperature in a corner of the game (new in V1.7).
+- **The monitor's own brightness and contrast per game** (new in V1.7).
 - **Audio Output Switcher** — cycle the default output device with a hotkey;
   optional auto-switch when a game starts/closes.
 - **Up to 9 profiles** (Numpad 1–9) with a full custom editor (Gamma, Contrast,
@@ -202,11 +208,9 @@ layout).
 **Modules**: the Arc Raiders tools are a module. Switch it on in
 the setup or on *Modules → Arc Raiders*, and BrightRaider downloads it (9 MB)
 into `%LOCALAPPDATA%\BrightRaider\modules` and loads it — only with
-BrightRaider's signature. When a newer Arc Raiders module is out, a notice and
-the tray line **Install Arc Raiders …** offer it: one click downloads only the
-module, and BrightRaider restarts as soon as no game is in front. Nothing
-installs without your click. Your Pro key keeps everything it unlocks,
-Arc Raiders included.
+BrightRaider's signature. From then on the module keeps itself up to date (see
+[More modules](#more-modules--new-in-v16)); BrightRaider itself updates only when
+you click. Your Pro key keeps everything it unlocks, Arc Raiders included.
 
 ### Modifier bindings (Ctrl / Alt / Shift)
 
@@ -228,25 +232,25 @@ Every rebindable field accepts modifier + key combinations:
 
 ### Playing with a controller?
 
-**Controller buttons cannot be bound directly.** BrightRaider listens to the
-keyboard and mouse through a low-level Windows hook, which lets it *swallow* a
-key — tapping CapsLock for Autorun never reaches the game as a CapsLock. A
-gamepad talks to Windows through a separate channel with no equivalent hook, so
-a button could only be observed, never intercepted: it would trigger BrightRaider
-**and** its in-game action at the same time. On a keyboard you can spare one of
-100+ keys for that; on a controller you can't.
+**Every key field takes a controller button too** (new in V1.7): click the
+field, press the button. A, B, X, Y, the D-pad, both triggers and both sticks
+pressed in work, alone or with **Select, LB, RB or Start** held — those four are
+to a controller what Shift, Ctrl and Alt are to a keyboard. It works for every
+tool, the modules' included.
 
-Two things work regardless:
+**Your game sees the button as well.** BrightRaider only reads the controller; it
+cannot keep a button from the game as it does with a keyboard key. So pick one
+your game does not use, or a combination such as Select + D-pad up. It reads
+Xbox controllers and every other one Windows shows as one (for a PlayStation
+controller, Steam Input or DS4Windows does that).
 
 - **The display features need no hotkeys at all.** Per-game profiles with
   Alt-Tab Auto-Switch apply themselves when the game comes to the foreground —
   vibrance, gamma, contrast, hue and the FPS limit. This is the largest part of
   BrightRaider and it is completely controller-agnostic.
-- **For the hotkey features, use a remapper.** Steam Input, DS4Windows or
-  reWASD consume the controller button on their side and send a keyboard key.
-  BrightRaider then sees a normal key press, swallowing included, and behaves
-  exactly as designed. This isn't a workaround — the remapper can intercept
-  where BrightRaider can't.
+- **No button to spare? Use a remapper.** Steam Input, DS4Windows or reWASD keep
+  the button from the game on their side and send a keyboard key instead, which
+  BrightRaider takes like any other.
 
 ### Default hotkeys (Numpad preset)
 
@@ -259,7 +263,7 @@ Two things work regardless:
 | Numpad +         | Toggle crosshair overlay (Pro)            |
 | CapsLock         | Toggle Autorun (Pro)                       |
 | Numpad Del       | Global ON/OFF (see below)                 |
-| Numpad Enter     | Cycle audio output device (Pro)           |
+| Pause            | Cycle audio output device (Pro)           |
 | (unbound)        | Mute / unmute teammates — voice chat (Pro)|
 | (unbound)        | Mute / unmute your microphone (Free)      |
 | (unbound)        | Dim other displays off / on (Free)        |
@@ -288,6 +292,12 @@ setup…* → Keyboard.
    no support ticket needed. Reinstalled Windows? Just enter your key again.
 6. **Upgrade: All Modules** — activate your Pro key first, then the upgrade key
    the same way. Both stay on this PC; deactivating Pro frees the upgrade too.
+
+**What goes over the internet for this:** activating sends your key and the name
+of your PC to Lemon Squeezy, the shop that sells the licenses, so the key can be
+tied to one PC. When you are online BrightRaider asks there again whether the key
+is still valid — at its start, and every few days while it runs. Offline
+everything keeps working.
 
 ### Autorun (Pro)
 
@@ -408,6 +418,20 @@ Voice chat (Discord …) stays on its device unless you switch on *Audio →
 Advanced → Voice chat follows the device switch* — leave that off with
 TeamSpeak.
 
+### ChatMix and quieter while someone talks (Pro) — new in V1.7
+
+*Audio → ChatMix.* Two keys set the game against your voice chat, ten steps each
+way: *more chat* turns the game down, *more game* turns the voices down. Nothing
+gets louder than you set it yourself. The mouse wheel works as a key too, for
+example with Alt held. It ends with the game.
+
+*Audio → Game quieter while someone talks* does it by itself: when a teammate
+speaks in your voice chat app, the game fades to the level you choose and comes
+back after the sentence. Your own voice does not count. Which apps are your voice
+chat is in the list under *Audio → Advanced* — the same as for *Mute teammates*.
+
+Both belong to the game and end with it; after a crash the levels are put back.
+
 ### Arc Raiders module (Pro + All Modules)
 
 Map Scanner, Evac Alarm, QuickSelect, QuickSave and the Autoscrapper are the
@@ -423,6 +447,9 @@ module's own page: **[Arc Raiders module](modules/arc-raiders/README.md)**.
   your PC: **[Playtime](modules/playtime/README.md)**.
 - **Helldivers 2** (preview, Pro + All Modules) — stratagems on a key of your
   own: **[Helldivers 2](modules/helldivers-2/README.md)**.
+- **Encounters** (new in V1.7) — after a suspicious death, one key says whether
+  you met the player before, whether they are banned and what their Steam profile
+  says: **[Encounters](modules/encounters/README.md)**.
 
 **New modules find you.** When a new module comes out, BrightRaider shows it
 once — what it is, what each tool does, whether it's free — the next time no
@@ -437,8 +464,10 @@ themselves*, the tray offers each module update instead.
 
 ### Crosshair Overlay (Pro)
 
-A transparent, click-through crosshair drawn on screen (works in fullscreen; same
-overlay mechanism as Discord / GeForce Experience). Toggle with Numpad + (or
+A transparent, click-through crosshair drawn on screen (the same overlay
+mechanism as Discord / GeForce Experience). Set the game to *borderless*
+(windowed fullscreen): over a game in exclusive fullscreen Windows draws nothing.
+Toggle with Numpad + (or
 Insert). 6 styles, custom colour and size (1–50 px), optional outline, and *Aim
 pixel* for games that aim one pixel up and left. *Settings → Crosshair*.
 
@@ -643,6 +672,23 @@ with a real, known effect.
   new cable can reset it. Nothing is changed — set it in *Windows Settings →
   Display → Advanced display*.
 
+### Performance display (Pro) — new in V1.7
+
+*Performance → Performance display.* Frames per second, how busy your graphics
+card is and its temperature, small in a corner you choose. A key switches it in
+the game you are in, and each game remembers. *Show it in new games* starts it by
+itself where you have not used the key yet. The number comes from Windows, which
+counts the frames a program hands over; nothing is loaded into the game. Like
+every overlay it can cost G-SYNC while it shows.
+
+### The monitor's own brightness per game (Pro) — new in V1.7
+
+*Games & FPS*, pick the game → *The monitor's own settings*. The real backlight
+and contrast, as the buttons of your monitor would set them — not a colour curve.
+Set when the game starts, back to yours when it has ended (not at every Alt-Tab);
+turn it yourself in between and your value stays. The monitor has to support it
+(DDC/CI, in most monitors' menu and usually on); laptop screens do not have it.
+
 ### Night colours (Free) — new in V1.6
 
 *Colour profiles → Night colours.* In the evening the desktop gets warmer —
@@ -721,8 +767,10 @@ a day (*App & License → Check for updates*, on by default). When one is out, a
 green notice says so, the version line on *App & License* turns orange, and the
 tray menu shows **Install update**. One click downloads it, checks BrightRaider's
 signature — a download without it is never installed — and restarts into the new
-version. Your settings and your license stay, and nothing installs without your
-click. If it cannot be installed in place, the download page opens instead.
+version. Your settings and your license stay, and BrightRaider never updates itself
+without your click. If it cannot be installed in place, the download page opens instead.
+Should the new version crash right after the update, the version you had comes back
+by itself (new in V1.7).
 
 - **Test versions:** *App & License → Advanced → Also offer test versions*.
   Pre-releases come before the stable version: newest features, less tested.
@@ -733,8 +781,10 @@ click. If it cannot be installed in place, the download page opens instead.
 
 ### Uninstall
 
-1. Turn off *App & License → Start with Windows*, then exit BrightRaider
-   (tray → Exit)
+1. Did you use the G-SYNC / FreeSync setup? Click its *Undo* first (*Games & FPS →
+   Advanced*) — it is the one thing that is meant to stay in your graphics driver.
+   Then turn off *App & License → Start with Windows* and exit BrightRaider
+   (tray → Exit), which puts everything else back.
 2. Delete `BrightRaider.exe`
 3. Delete the folders `%LOCALAPPDATA%\BrightRaider` (downloaded modules) and
    `%APPDATA%\BrightRaider` (settings, license, log)
@@ -786,6 +836,7 @@ durch alles.
   und das passende FPS-Limit im Treiber, mit exaktem Rückgängig
 - **Einrichtungsassistent** und ein **Guide** neben jeder Einstellungsseite
 - **Updates mit einem Klick** aus dem Tray, signiert und geprüft
+- **Controller-Tasten als Tasten** — in jedem Tastenfeld, auch in denen der Module (neu in V1.7)
 - **Windows-Taste im Spiel gesperrt** und **die Maus bleibt auf dem
   Spielbildschirm**, beides optional
 - **Mikrofon-Taste** — schaltet dein Mikrofon in jeder App stumm
@@ -832,6 +883,11 @@ das Werkzeug, sobald Pro aktiv ist.
   (Discord, TeamSpeak …) stumm, mit Stumm-Symbolen auf dem Bildschirm.
 - **Crosshair-Overlay** — Click-through-Fadenkreuz, 6 Stile, freie Farbe, Größe
   (1–50 px), optionaler Umriss; pro Spiel gemerkt.
+- **ChatMix** und **Leiser, wenn jemand spricht** — das Spiel gegen deinen
+  Voice-Chat, auf zwei Tasten oder von selbst (neu in V1.7).
+- **Leistungsanzeige** — Bilder pro Sekunde, Last und Temperatur der Grafikkarte
+  in einer Ecke des Spiels (neu in V1.7).
+- **Helligkeit und Kontrast des Monitors selbst pro Spiel** (neu in V1.7).
 - **Audio-Ausgabe-Umschalter** — Standard-Ausgabegerät per Hotkey durchwechseln;
   optional automatisch beim Spielstart/-ende.
 - **Bis zu 9 Profile** (Numpad 1–9) mit vollem Editor (Gamma, Kontrast, Vibrance,
@@ -938,11 +994,10 @@ Run the setup…* (dort wählst du auch ein anderes Tastaturlayout).
 **Module**: Die Arc-Raiders-Werkzeuge sind ein Modul. Im
 Einrichtungsassistenten oder unter *Modules → Arc Raiders* einschalten, und
 BrightRaider lädt es herunter (9 MB) nach `%LOCALAPPDATA%\BrightRaider\modules`
-und lädt es — nur mit BrightRaiders Signatur. Gibt es ein neueres
-Arc-Raiders-Modul, bieten es eine Meldung und die Tray-Zeile **Install Arc
-Raiders …** an: Ein Klick lädt nur das Modul, BrightRaider startet neu, sobald
-kein Spiel vorne ist. Ohne deinen Klick wird nichts installiert. Dein
-Pro-Schlüssel behält alles, was er freischaltet, Arc Raiders eingeschlossen.
+und lädt es — nur mit BrightRaiders Signatur. Ab dann hält sich das Modul selbst
+aktuell (siehe [Weitere Module](#weitere-module--neu-in-v16)); BrightRaider selbst
+aktualisiert sich nur auf deinen Klick. Dein Pro-Schlüssel behält alles, was er
+freischaltet, Arc Raiders eingeschlossen.
 
 ### Modifier-Belegungen (Strg / Alt / Shift)
 
@@ -963,26 +1018,25 @@ Jedes belegbare Feld akzeptiert Modifier + Taste:
 
 ### Du spielst mit Controller?
 
-**Controller-Tasten lassen sich nicht direkt belegen.** BrightRaider lauscht
-per Low-Level-Hook auf Tastatur und Maus und kann eine Taste dadurch
-*schlucken* — ein CapsLock-Tipp für Autorun kommt im Spiel nie als CapsLock an.
-Ein Gamepad spricht über einen getrennten Kanal mit Windows, für den es keinen
-solchen Hook gibt: Eine Taste ließe sich nur beobachten, nie abfangen. Sie würde
-also BrightRaider **und** ihre Spielfunktion gleichzeitig auslösen. Auf einer
-Tastatur opfert man dafür eine von über hundert Tasten, auf einem Controller
-gibt es keine freie.
+**Jedes Tastenfeld nimmt auch eine Controller-Taste** (neu in V1.7): Feld
+anklicken, Taste drücken. A, B, X, Y, das Steuerkreuz, beide Trigger und beide
+gedrückten Sticks gehen, allein oder mit gehaltenem **Select, LB, RB oder
+Start** — diese vier sind am Controller, was Shift, Strg und Alt auf der Tastatur
+sind. Das gilt für jedes Werkzeug, auch für die der Module.
 
-Zwei Dinge funktionieren trotzdem:
+**Dein Spiel sieht die Taste ebenfalls.** BrightRaider liest den Controller nur
+und kann eine Taste nicht vom Spiel fernhalten wie eine Tastaturtaste. Nimm also
+eine, die dein Spiel nicht nutzt, oder eine Kombination wie Select + Steuerkreuz
+hoch. Gelesen werden Xbox-Controller und alle, die Windows als solche zeigt (bei
+einem PlayStation-Controller sorgen Steam Input oder DS4Windows dafür).
 
 - **Die Anzeigefunktionen brauchen überhaupt keine Hotkeys.** Spielprofile mit
   Alt-Tab-Auto-Switch greifen von selbst, sobald das Spiel in den Vordergrund
   kommt — Vibrance, Gamma, Kontrast, Hue und FPS-Limit. Das ist der größte Teil
   von BrightRaider und völlig unabhängig vom Eingabegerät.
-- **Für die Hotkey-Funktionen einen Remapper nutzen.** Steam Input, DS4Windows
-  oder reWASD fangen die Controller-Taste auf ihrer Ebene ab und senden eine
-  Tastatureingabe. BrightRaider sieht dann einen normalen Tastendruck,
-  Schlucken inklusive, und verhält sich exakt wie vorgesehen. Das ist keine
-  Notlösung — der Remapper kann abfangen, wo BrightRaider es nicht kann.
+- **Keine Taste übrig? Nimm einen Remapper.** Steam Input, DS4Windows oder
+  reWASD halten die Taste selbst vom Spiel fern und senden stattdessen eine
+  Tastaturtaste, die BrightRaider wie jede andere annimmt.
 
 ### Standard-Hotkeys (Numpad-Preset)
 
@@ -995,7 +1049,7 @@ Zwei Dinge funktionieren trotzdem:
 | Numpad +         | Fadenkreuz-Overlay an/aus (Pro)            |
 | CapsLock         | Autorun an/aus (Pro)                       |
 | Numpad Entf      | Globaler EIN/AUS (siehe unten)             |
-| Numpad Enter     | Audio-Ausgabegerät wechseln (Pro)          |
+| Pause            | Audio-Ausgabegerät wechseln (Pro)          |
 | (nicht belegt)   | Mitspieler stumm/laut — Voice-Chat (Pro)   |
 | (nicht belegt)   | Dein Mikrofon stumm/laut (Kostenlos)       |
 | (nicht belegt)   | Andere Bildschirme abdunkeln aus/an (Kostenlos) |
@@ -1027,6 +1081,12 @@ setup…* → Keyboard.
 6. **Upgrade: All Modules** — erst den Pro-Schlüssel aktivieren, dann den
    Upgrade-Schlüssel genauso. Beide bleiben auf diesem PC; wer Pro deaktiviert,
    gibt das Upgrade mit frei.
+
+**Was dafür über das Internet geht:** Die Aktivierung schickt deinen Schlüssel und
+den Namen deines PCs an Lemon Squeezy, den Shop, der die Lizenzen verkauft, damit
+der Schlüssel zu einem PC gehört. Bist du online, fragt BrightRaider dort wieder
+nach, ob er noch gilt — beim Start und alle paar Tage, während es läuft. Offline
+läuft alles weiter.
 
 ### Autorun (Pro)
 
@@ -1150,6 +1210,22 @@ Spiel-Ende das vorherige Gerät wieder her. Der Voice-Chat (Discord …) bleibt 
 seinem Gerät, außer du schaltest *Audio → Advanced → Voice chat follows the
 device switch* ein — mit TeamSpeak aus lassen.
 
+### ChatMix und leiser, wenn jemand spricht (Pro) — neu in V1.7
+
+*Audio → ChatMix.* Zwei Tasten stellen das Spiel gegen deinen Voice-Chat, zehn
+Stufen in jede Richtung: *more chat* macht das Spiel leiser, *more game* die
+Stimmen. Nichts wird lauter, als du es selbst eingestellt hast. Auch das Mausrad
+geht als Taste, zum Beispiel mit gehaltenem Alt. Es endet mit dem Spiel.
+
+*Audio → Game quieter while someone talks* macht das von selbst: Spricht ein
+Mitspieler in deiner Voice-App, geht das Spiel weich auf den Wert, den du wählst,
+und kommt nach dem Satz zurück. Deine eigene Stimme zählt nicht. Welche Apps dein
+Voice-Chat sind, steht in der Liste unter *Audio → Advanced* — dieselbe wie bei
+*Mute teammates*.
+
+Beides gehört zum Spiel und endet mit ihm; nach einem Absturz werden die
+Lautstärken zurückgestellt.
+
 ### Arc-Raiders-Modul (Pro + All Modules)
 
 Map Scanner, Evac-Alarm, QuickSelect, QuickSave und der Autoscrapper sind das
@@ -1166,6 +1242,9 @@ auf seiner eigenen Seite: **[Arc-Raiders-Modul](modules/arc-raiders/README.md#de
   privat auf deinem PC: **[Playtime](modules/playtime/README.md#deutsch)**.
 - **Helldivers 2** (Vorschau, Pro + All Modules) — Stratageme auf einer
   eigenen Taste: **[Helldivers 2](modules/helldivers-2/README.md#deutsch)**.
+- **Encounters** (neu in V1.7) — nach einem verdächtigen Tod sagt eine Taste, ob
+  du den Spieler schon getroffen hast, ob er gebannt ist und was sein Steam-Profil
+  sagt: **[Encounters](modules/encounters/README.md#deutsch)**.
 
 **Neue Module finden dich.** Kommt ein neues Modul heraus, zeigt BrightRaider
 es dir einmal — was es ist, was jedes Werkzeug tut, ob es kostenlos ist —,
@@ -1180,8 +1259,10 @@ Advanced → Modules update by themselves* bietet das Tray jedes Modul-Update an
 
 ### Crosshair-Overlay (Pro)
 
-Ein transparentes, click-through Fadenkreuz auf dem Bildschirm (Vollbild-tauglich;
-gleicher Mechanismus wie Discord / GeForce Experience). Umschalten mit Numpad +
+Ein transparentes, click-through Fadenkreuz auf dem Bildschirm (gleicher
+Mechanismus wie Discord / GeForce Experience). Stell das Spiel auf *randlos*
+(Vollbild im Fenster): Über exklusivem Vollbild zeichnet Windows nichts.
+Umschalten mit Numpad +
 (oder Einfg). 6 Stile, freie Farbe und Größe (1–50 px), optionaler Umriss und
 *Aim pixel* für Spiele, die einen Pixel links oben zielen. *Einstellungen →
 Crosshair*.
@@ -1397,6 +1478,24 @@ bekannter Wirkung.
   wird nichts geändert — einstellen unter *Windows-Einstellungen → Anzeige →
   Erweiterte Anzeige*.
 
+### Leistungsanzeige (Pro) — neu in V1.7
+
+*Performance → Performance display.* Bilder pro Sekunde, Last und Temperatur
+deiner Grafikkarte, klein in einer Ecke deiner Wahl. Eine Taste schaltet sie in
+dem Spiel um, in dem du bist, und jedes Spiel merkt es sich. *Show it in new
+games* zeigt sie von selbst, wo du die Taste noch nicht benutzt hast. Die Zahl
+kommt von Windows, das die Bilder zählt, die ein Programm abgibt; ins Spiel wird
+nichts geladen. Wie jedes Overlay kann sie G-SYNC kosten, solange sie zu sehen ist.
+
+### Helligkeit des Monitors selbst pro Spiel (Pro) — neu in V1.7
+
+*Games & FPS*, Spiel wählen → *The monitor's own settings*. Das echte
+Hintergrundlicht und der Kontrast, wie die Knöpfe am Monitor sie einstellen
+würden — keine Farbkurve. Gesetzt, wenn das Spiel startet, zurück auf deine
+Werte, wenn es beendet ist (nicht bei jedem Alt-Tab); stellst du zwischendurch
+selbst um, bleibt dein Wert. Der Monitor muss es können (DDC/CI, bei den meisten
+im Menü und ab Werk an); Laptop-Bildschirme haben es nicht.
+
 ### Night colours (Kostenlos) — neu in V1.6
 
 *Colour profiles → Night colours.* Abends wird der Desktop wärmer — angenehmer
@@ -1484,8 +1583,9 @@ eine da, sagt es eine grüne Meldung, die Versionszeile auf *App & License* wird
 orange, und das Tray-Menü zeigt **Install update**. Ein Klick lädt sie, prüft
 BrightRaiders Signatur — ohne sie wird nie etwas installiert — und startet in die
 neue Version. Deine Einstellungen und deine Lizenz bleiben, und ohne deinen Klick
-installiert sich nichts. Geht das an Ort und Stelle nicht, öffnet sich stattdessen
-die Download-Seite.
+installiert sich BrightRaider nicht. Geht das an Ort und Stelle nicht, öffnet sich
+stattdessen die Download-Seite. Stürzt die neue Version direkt nach dem Update ab,
+kommt die vorherige von selbst zurück (neu in V1.7).
 
 - **Testversionen:** *App & License → Advanced → Also offer test versions*.
   Vorabversionen kommen vor der stabilen: neueste Funktionen, weniger getestet.
@@ -1496,8 +1596,10 @@ die Download-Seite.
 
 ### Deinstallation
 
-1. *App & License → Start with Windows* ausschalten, dann BrightRaider beenden
-   (Tray → Exit)
+1. Hast du die G-SYNC-/FreeSync-Einrichtung benutzt? Dann zuerst dort auf *Undo*
+   (*Games & FPS → Advanced*) — sie ist das Einzige, was im Grafiktreiber bleiben
+   soll. Danach *App & License → Start with Windows* ausschalten und BrightRaider
+   beenden (Tray → Exit); dabei geht alles andere zurück.
 2. `BrightRaider.exe` löschen
 3. Die Ordner `%LOCALAPPDATA%\BrightRaider` (geladene Module) und
    `%APPDATA%\BrightRaider` (Einstellungen, Lizenz, Log) löschen
@@ -1517,8 +1619,9 @@ die Download-Seite.
 | `%LOCALAPPDATA%\BrightRaider\modules\` | Downloaded modules (Arc Raiders) / Geladene Module |
 | `%APPDATA%\BrightRaider\BrightRaider.lic` | License / Lizenzdatei |
 | `%APPDATA%\BrightRaider\debug.log` | Diagnostic log / Diagnose-Log |
+| `%APPDATA%\BrightRaider\encounters\` | Encounters: your watchlist and evidence / deine Watchlist und Belege |
 | `%APPDATA%\BrightRaider\playtime_data.json` | Playtime: your time per day, last 60 days / deine Zeit pro Tag, letzte 60 Tage |
 | `Videos\Rewind\` | Rewind clips (changeable) / Rewind-Clips (änderbar) |
 
 **Guides (`docs/`):** [Auto-Brightness](AutoBrightness_Guide.md) · [Footstep Booster](FootstepBooster_Guide.md) · [Night colours](NightColours_Guide.md) · [Resolution, refresh rate and borderless window](PerGameDisplay_Guide.md).
-**Modules (`docs/modules/`):** [Arc Raiders](modules/arc-raiders/README.md) · [Rewind](modules/rewind/README.md) ([Guide](modules/rewind/Rewind_Guide.md)) · [Playtime](modules/playtime/README.md) ([Guide](modules/playtime/Playtime_Guide.md)) · [Helldivers 2](modules/helldivers-2/README.md) ([Guide](modules/helldivers-2/Helldivers2_Guide.md)).
+**Modules (`docs/modules/`):** [Arc Raiders](modules/arc-raiders/README.md) · [Rewind](modules/rewind/README.md) ([Guide](modules/rewind/Rewind_Guide.md)) · [Playtime](modules/playtime/README.md) ([Guide](modules/playtime/Playtime_Guide.md)) · [Helldivers 2](modules/helldivers-2/README.md) ([Guide](modules/helldivers-2/Helldivers2_Guide.md)) · [Encounters](modules/encounters/README.md).

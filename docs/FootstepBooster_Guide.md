@@ -40,7 +40,7 @@ It's a feedback-based limiter, not a true lookahead compressor. This approach re
 1. Right-click tray → **Settings… → Audio**
 2. Switch on **Footstep Booster**
 3. Set **Cap loud sounds at** (the threshold) right below it; **Attack** and **Release** are under *Audio → Advanced → Footstep Booster attack / release* — recommended starting values below
-5. Launch the game — BrightRaider auto-attaches when the game is detected as foreground
+4. Launch the game — BrightRaider auto-attaches when the game is detected as foreground
 
 ---
 
@@ -105,7 +105,7 @@ A: Check that:
 - Footstep Booster is switched on (*Audio* page)
 - The game is on your list under *Games & FPS* (auto-attach only fires for configured games)
 - The game has been the foreground window for at least one second (initial attach delay)
-- Check `%APPDATA%\BrightRaider\debug.log` for `AudioCompressor` lines
+- Check `%APPDATA%\BrightRaider\debug.log` for `AudioComp` lines
 
 **Q: Does this work for any game, or just Arc Raiders?**
 A: Any game. The compressor is process-name based — add the game under **Settings → Games & FPS** and Footstep Booster auto-attaches when that game is foreground.

@@ -12,7 +12,7 @@ Playtime is a module of BrightRaider. The module's overview is on [its page](REA
 
 1. Every second Playtime looks at the window in front.
 2. If it is a game BrightRaider knows, that time counts for the game. Launchers and stores (Steam, Epic, …) don't count as playing.
-3. After 3 minutes without mouse or keyboard, the time counts as away, not as playing.
+3. After 3 minutes without mouse, keyboard or controller, the time counts as away, not as playing.
 4. Each day is saved to `%APPDATA%\BrightRaider\playtime_data.json`. The last 60 days are kept.
 5. If you set limits, Playtime compares today's time with them and gives you a note when one is near or reached.
 
@@ -77,7 +77,7 @@ The **Playtime toast key** (none by default) shows your current session and toda
 | Social & Chat Limit | 0 (off) | Hours per day in chat programs (needs *Track all applications*) |
 | Track all applications | off | Counts other programs too, sorted into web, chat, media and more |
 | Save window titles | off | Keeps window titles (tabs, documents, chats) for the *Window Titles* view and the exports |
-| AFK detection timeout | 180 s | Seconds without mouse or keyboard before the time counts as away |
+| AFK detection timeout | 180 s | Seconds without mouse, keyboard or controller before the time counts as away |
 | Alert Sound | on | A soft tone when a limit is reached |
 | Pause tracking | off | Stops counting until you switch it off again, without switching the module off |
 | Reset Today's Records | | Clears today's numbers |

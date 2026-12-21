@@ -21,7 +21,7 @@ BrightRaider runs — no second program, nothing sent anywhere.
 
 - **Your time at a glance** — today, 7 or 30 days: time per game and a
   24-hour view of when you played.
-- **Away from the PC** — after 3 minutes without mouse or keyboard (you can
+- **Away from the PC** — after 3 minutes without mouse, keyboard or controller (you can
   change that) the time counts as away, not as playing.
 - **Launchers aren't playing** — browsing a store or waiting in a lobby is
   told apart from playing.
@@ -73,7 +73,7 @@ während BrightRaider läuft — kein zweites Programm, nichts wird verschickt.
 
 - **Deine Zeit auf einen Blick** — heute, 7 oder 30 Tage: Zeit pro Spiel und ein
   24-Stunden-Verlauf, wann du gespielt hast.
-- **Weg vom PC** — nach 3 Minuten ohne Maus oder Tastatur (einstellbar) zählt
+- **Weg vom PC** — nach 3 Minuten ohne Maus, Tastatur oder Controller (einstellbar) zählt
   die Zeit als abwesend, nicht als Spielen.
 - **Launcher sind kein Spielen** — im Store stöbern oder in der Lobby warten
   wird vom Spielen unterschieden.

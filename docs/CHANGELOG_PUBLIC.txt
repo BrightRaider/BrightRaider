@@ -3,6 +3,55 @@
 ================================================================
 
 
+[ V1.7.0 ] - Your controller, your voice chat, your numbers
+
+  Settings, profiles, keys and your license carry over. V1.6 was a test
+  version: coming from V1.5 you get everything below it too.
+
+  New
+  - Controller buttons as keys (Free): every key field takes one, alone or
+    with Select, LB, RB or Start held; the modules' keys too. The game sees
+    the button as well, so pick one it doesn't use.
+  - ChatMix (Pro, Audio): the game against your voice chat on two keys, ten
+    steps each way. Nothing gets louder than you set it.
+  - Game quieter while someone talks (Pro, Audio): fades to the level you
+    choose and is back right after the sentence.
+  - Performance display (Pro, Performance): frames per second, graphics card
+    load and temperature in a corner. Off until you want it, remembered per
+    game.
+  - The monitor's own brightness and contrast per game (Pro, Games & FPS):
+    set when the game starts, back when it ends. Needs DDC/CI.
+  - Encounters, a new module: one key on a Steam profile or a name says
+    whether you met the player before, whether they are banned and what
+    their public profile says. Everything stays on your PC.
+
+  Safer and steadier
+  - Updates can go back: if the new version crashes right after the update,
+    the version you had comes back by itself.
+  - After a crash BrightRaider puts screen and sound back and starts again.
+  - Vibrance and hue go back per screen, also with several screens.
+  - A game or voice app turned down by BrightRaider gets its own level back,
+    also after a crash.
+  - Colours and sound follow a shutdown, standby and screens that come or go.
+
+  Modules
+  - Rewind: no more memory than its page says, also with a long buffer;
+    saving a long clip no longer needs that memory a second time. A clip is
+    completely on the disk before it gets its name.
+  - Playtime: a controller counts as playing; daily limits count right with
+    several programs; whole names; Rewind's clips show in the day.
+  - Autoscrapper: a stack whose count can't be read isn't touched; the mouse
+    button is let go whatever happens.
+  - Helldivers 2: stops typing the moment the game is no longer in front.
+
+  Fixed
+  - Autorun lets go of every key it holds, whatever you change meanwhile.
+  - Crosshair: the outlines no longer cut into the colour.
+  - Output devices with a semicolon in their name are found again.
+  - Auto-Brightness: inside a range you set, that range decides.
+  - Setup: a game taken off the list goes. The Resizable BAR hint can be
+    switched off.
+
 [ V1.6.0 ] - Every game
 
   Settings, profiles, keys and your license carry over.

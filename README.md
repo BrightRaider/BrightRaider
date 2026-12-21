@@ -2,7 +2,7 @@
 
 **See enemies in the dark. No alt-tab, no game files modified.**
 
-BrightRaider is a small Windows tray tool that switches brightness, contrast and digital vibrance with a single key — per game, applied the moment your game comes to the front. It works with **any** PC game, and does more than colours: FPS limit, G-SYNC / FreeSync setup, sound, crosshair, autorun. More tools come as **modules** you switch on only if you want them — Arc Raiders (Map Scanner, Autoscrapper, QuickSelect, QuickSave), Helldivers 2 (preview), Rewind for clips and Playtime.
+BrightRaider is a small Windows tray tool that switches brightness, contrast and digital vibrance with a single key — per game, applied the moment your game comes to the front. It works with **any** PC game, and does more than colours: FPS limit, G-SYNC / FreeSync setup, sound, crosshair, autorun. More tools come as **modules** you switch on only if you want them — Arc Raiders (Map Scanner, Autoscrapper, QuickSelect, QuickSave), Helldivers 2 (preview), Rewind for clips, Playtime and Encounters.
 
 One EXE under 7 MB, nothing to install, ready the moment you start it. Works with any keyboard — numpad, no numpad, or fully custom keys.
 
@@ -13,7 +13,9 @@ One EXE under 7 MB, nothing to install, ready the moment you start it. Works wit
 
 ## 🆕 What's new
 
-**V1.6 — every game:** Rewind keeps the last minutes of your game for a clip on one key, Playtime shows how long you play, Helldivers 2 comes as a preview, Night colours warm up your desktop in the evening, and every game can have its own resolution, refresh rate and borderless window. New modules now find you, and modules keep themselves up to date. [Release notes](https://gitlab.com/BrightRaider/BrightRaider/-/releases/v1.6.0) · [Changelog](docs/CHANGELOG_PUBLIC.txt)
+**V1.7 — your sound, your controller, your numbers:** controller buttons work as keys, ChatMix sets the game against your voice chat, the game gets quieter while someone talks, a small display shows frames per second and your graphics card, and your monitor's real brightness can follow the game. Encounters, a new module, answers the question after a suspicious death. [Release notes](https://gitlab.com/BrightRaider/BrightRaider/-/releases/v1.7.0) · [Changelog](docs/CHANGELOG_PUBLIC.txt)
+
+**V1.6 — every game:** Rewind keeps the last minutes of your game for a clip on one key, Playtime shows how long you play, Helldivers 2 comes as a preview, Night colours warm up your desktop in the evening, and every game can have its own resolution, refresh rate and borderless window. New modules now find you, and modules keep themselves up to date. [Release notes](https://gitlab.com/BrightRaider/BrightRaider/-/releases/v1.6.0)
 
 **V1.5:** finds your installed games, a PC check for the Windows settings that matter in games, no standby and no language switch mid-game, and you see which window took your game away. [Release notes](https://gitlab.com/BrightRaider/BrightRaider/-/releases/v1.5.0)
 
@@ -145,7 +147,7 @@ BrightRaider's display and colour features work like your NVIDIA or AMD control 
 - **G-SYNC / FreeSync setup** — V-SYNC, low latency and the right FPS limit in the driver, the [Blur Busters](https://blurbusters.com/gsync/gsync101-input-lag-tests-and-settings/14/) way, with an exact undo. FPS limit on NVIDIA and AMD.
 - **HDR per game** and on a key · **dim your other screens** while the game is in front.
 - **No Windows key in games** (no Start menu, no Sticky Keys pop-up) · **the mouse stays on the game's screen** · **your microphone on one key**.
-- **Keys your way** — every key rebindable, with Ctrl / Alt / Shift, mouse buttons and the wheel; a key bound twice is found and shown.
+- **Keys your way** — every key rebindable, with Ctrl / Alt / Shift, mouse buttons, the wheel and controller buttons; a key bound twice is found and shown.
 - **A setup that walks you through**, a **guide beside every settings page**, Ctrl+F finds any setting.
 - **Find my games** in Steam, Epic, GOG, Battle.net, Ubisoft and Riot, and a **PC check** for the Windows settings that matter in games — each set and put back with one click.
 - **Updates in one click** from the tray, signed and checked.
@@ -163,7 +165,10 @@ One key unlocks everything below, in every game. **[Pro + All Modules](https://b
 - **Footstep Booster** — turn the game up for footsteps without gunshots blowing your ears. 📖 [Guide](docs/FootstepBooster_Guide.md)
 - **Mute only the game** — tap to mute, hold to turn it down; optionally muted on Alt-Tab. Discord and music keep playing.
 - **Mute teammates** — one key silences your voice chat apps (Discord, TeamSpeak, …) while you play.
+- **ChatMix** — the game against your voice chat on two keys, or the game quieter by itself while someone talks.
 - **Speakers ↔ headset** on one key, optionally when the game starts.
+- **Performance display** — frames per second, graphics card load and temperature in a corner, on or off per game.
+- **Your monitor's real brightness and contrast per game** — set when it starts, back when it ends.
 - **Crosshair** — click-through overlay, 6 styles, colour, outline and size, on or off per game.
 - **Autorun** — CapsLock runs for you; sprint, hold or toggle and tap mode per game.
 - **Process Optimizer** — high priority and physical cores only for the game in front.
@@ -177,6 +182,8 @@ Switch a module on in the setup or under *Modules*: it downloads by itself, upda
 **[Playtime](docs/modules/playtime/README.md)** (free) — how long you play, per game and per day; private on your PC, break reminders and limits if you want them. 📖 [Guide](docs/modules/playtime/Playtime_Guide.md)
 
 **[Helldivers 2](docs/modules/helldivers-2/README.md)** (preview, in Pro + All Modules) — stratagems on a key of your own: one press calls it. 📖 [Guide](docs/modules/helldivers-2/Helldivers2_Guide.md)
+
+**[Encounters](docs/modules/encounters/README.md)** — after a suspicious death: one key says whether you met the player before, whether they are banned and what their public Steam profile says.
 
 **[Arc Raiders](docs/modules/arc-raiders/README.md)** (9 MB, in Pro + All Modules)
 - **Map Scanner** — hold M on the map: evac timers, map conditions and hatch states as a colour-coded overlay, plus an evac alarm; name the exits yourself. 📖 [Guide](docs/modules/arc-raiders/MapScanner_Guide.md)
@@ -232,6 +239,8 @@ HKLM\SOFTWARE\Microsoft\Windows NT\CurrentVersion\ICM → GdiIcmGammaRange = 256
 
 It takes full effect after one Windows restart; until then BrightRaider applies the strongest part Windows accepts.
 
+**"Windows protected your PC"?** SmartScreen shows that for programs without a paid code-signing certificate. Click **More info → Run anyway**. Updates from inside BrightRaider carry its own signature and are checked before they are installed.
+
 > ⚠️ **Antivirus warning?** A known false positive — BrightRaider is an unsigned single EXE with a keyboard hook for its keys (the same as Logitech G Hub, Razer Synapse or Discord push-to-talk). Every release is checked by Microsoft and on VirusTotal — the results: **[Safety](docs/Safety.md#antivirus)**.
 
 ## How it works
@@ -268,17 +277,17 @@ BrightRaider does **not** change game files or memory, does not inject anything 
 | Auto-Brightness | Reads a picture of your screen | none known |
 | Crosshair | A click-through window on top | low — check league rules |
 | Autorun | Holds W / Shift for you; tap mode presses on a fixed rhythm | low · tap mode medium |
-| Module tools that press keys (QuickSelect, QuickSave, Autoscrapper) | Keys, clicks and cursor moves in the game | medium to highest — see the [module](docs/modules/arc-raiders/README.md) |
+| Module tools that press keys (QuickSelect, QuickSave, Autoscrapper, the Map Scanner's zoom-out, Helldivers 2 stratagems) | Keys, clicks and cursor moves in the game | low to highest — see [Safety](docs/Safety.md#modules) |
 
 </details>
 
-Every tool that sends input is optional and off until you switch it on. In games with behavioural anti-cheat, use those at your own risk; no anti-cheat vendor has confirmed or ruled out anything. **In Counter-Strike, leave the crosshair off**, and check the rules of any league you play in. Everything in detail: **[Anti-cheat safety](docs/Safety.md)**.
+Every tool that sends input is optional and has its own switch. In games with behavioural anti-cheat, use those at your own risk; no anti-cheat vendor has confirmed or ruled out anything. **In Counter-Strike, leave the crosshair off**, and check the rules of any league you play in. Everything in detail: **[Anti-cheat safety](docs/Safety.md)**.
 
 ## Docs and requirements
 
 - 📘 **[Manual](docs/Manual.md)** — every feature, English and Deutsch
 - 🧩 **[Arc Raiders module](docs/modules/arc-raiders/README.md)** — its tools, keys, guides and anti-cheat notes
-- 🎬 **[Rewind](docs/modules/rewind/README.md)** ([Guide](docs/modules/rewind/Rewind_Guide.md)) · ⏱ **[Playtime](docs/modules/playtime/README.md)** ([Guide](docs/modules/playtime/Playtime_Guide.md)) · 🪖 **[Helldivers 2](docs/modules/helldivers-2/README.md)** ([Guide](docs/modules/helldivers-2/Helldivers2_Guide.md))
+- 🎬 **[Rewind](docs/modules/rewind/README.md)** ([Guide](docs/modules/rewind/Rewind_Guide.md)) · ⏱ **[Playtime](docs/modules/playtime/README.md)** ([Guide](docs/modules/playtime/Playtime_Guide.md)) · 🪖 **[Helldivers 2](docs/modules/helldivers-2/README.md)** ([Guide](docs/modules/helldivers-2/Helldivers2_Guide.md)) · 👁 **[Encounters](docs/modules/encounters/README.md)**
 - 🔆 [Auto-Brightness Guide](docs/AutoBrightness_Guide.md) · 🔊 [Footstep Booster Guide](docs/FootstepBooster_Guide.md) · 🌙 [Night Colours Guide](docs/NightColours_Guide.md) · 🖥 [Resolution and borderless window per game](docs/PerGameDisplay_Guide.md)
 - 🛡️ [Anti-cheat and antivirus](docs/Safety.md) · 📜 [Changelog](docs/CHANGELOG_PUBLIC.txt)
 
@@ -326,7 +335,7 @@ Set the game to **borderless** — Windows draws nothing over a game in exclusiv
 <details>
 <summary><b>I play with a controller.</b></summary>
 
-The display side needs no key at all: profiles, colours, FPS limit and HDR switch by themselves when the game comes to the front. The keys can't sit on a controller button directly — Windows' keyboard hooks don't see the gamepad. Let **Steam Input**, **DS4Windows** or **reWASD** send a keyboard key from the button instead. More in the [Manual](docs/Manual.md).
+The display side needs no key at all: profiles, colours, FPS limit and HDR switch by themselves when the game comes to the front. Every key field takes a controller button too: click it and press the button, alone or with Select, LB, RB or Start held. Your game sees the button as well, so pick one it doesn't use. No button to spare? **Steam Input**, **DS4Windows** or **reWASD** can send a keyboard key instead. More in the [Manual](docs/Manual.md#playing-with-a-controller).
 
 </details>
 
@@ -335,7 +344,7 @@ The display side needs no key at all: profiles, colours, FPS limit and HDR switc
 <details>
 <summary><b>Show the steps</b></summary>
 
-1. *Settings → App & License* → turn off **Start with Windows**, then right-click the tray icon → **Exit**.
+1. Used the G-SYNC / FreeSync setup? *Undo* it first (*Games & FPS → Advanced*). Then *Settings → App & License* → turn off **Start with Windows** and right-click the tray icon → **Exit**.
 2. Delete `BrightRaider.exe`.
 3. Delete the folders `%APPDATA%\BrightRaider` and `%LOCALAPPDATA%\BrightRaider` (modules live there).
 4. Optional: remove `GdiIcmGammaRange` from `HKLM\SOFTWARE\Microsoft\Windows NT\CurrentVersion\ICM`.
@@ -359,7 +368,7 @@ Found a bug or have an idea? [Open an issue](https://github.com/BrightRaider/Bri
 
 **Feinde im Dunkeln sehen. Kein Alt-Tab, keine Spieldateien verändert.**
 
-BrightRaider ist ein kleines Windows-Tray-Tool, das Helligkeit, Kontrast und Digital Vibrance auf eine Taste legt — pro Spiel, angewendet, sobald dein Spiel vorne ist. Es funktioniert mit **jedem** PC-Spiel und kann mehr als Farben: FPS-Limit, G-SYNC / FreeSync, Sound, Fadenkreuz, Autorun. Weitere Werkzeuge kommen als **Module**, die du nur einschaltest, wenn du sie willst — Arc Raiders (Map Scanner, Autoscrapper, QuickSelect, QuickSave), Helldivers 2 (Vorschau), Rewind für Clips und Playtime.
+BrightRaider ist ein kleines Windows-Tray-Tool, das Helligkeit, Kontrast und Digital Vibrance auf eine Taste legt — pro Spiel, angewendet, sobald dein Spiel vorne ist. Es funktioniert mit **jedem** PC-Spiel und kann mehr als Farben: FPS-Limit, G-SYNC / FreeSync, Sound, Fadenkreuz, Autorun. Weitere Werkzeuge kommen als **Module**, die du nur einschaltest, wenn du sie willst — Arc Raiders (Map Scanner, Autoscrapper, QuickSelect, QuickSave), Helldivers 2 (Vorschau), Rewind für Clips, Playtime und Encounters.
 
 Eine EXE unter 7 MB, nichts zu installieren, sofort nach dem Start bereit. Für jede Tastatur — mit Numpad, ohne Numpad oder ganz selbst belegt.
 
@@ -367,7 +376,9 @@ Eine EXE unter 7 MB, nichts zu installieren, sofort nach dem Start bereit. Für 
 
 ### 🆕 Neu
 
-**V1.6 — jedes Spiel:** Rewind hält die letzten Minuten deines Spiels für einen Clip auf einer Taste bereit, Playtime zeigt, wie lange du spielst, Helldivers 2 kommt als Vorschau, Night colours machen den Desktop abends wärmer, und jedes Spiel kann seine eigene Auflösung, Bildwiederholrate und ein randloses Fenster haben. Neue Module finden dich jetzt, und Module halten sich selbst aktuell. [Release Notes](https://gitlab.com/BrightRaider/BrightRaider/-/releases/v1.6.0) · [Changelog](docs/CHANGELOG_PUBLIC.txt)
+**V1.7 — dein Ton, dein Controller, deine Zahlen:** Controller-Tasten gehen als Tasten, ChatMix stellt das Spiel gegen deinen Voice-Chat, das Spiel wird leiser, wenn jemand spricht, eine kleine Anzeige zeigt Bilder pro Sekunde und deine Grafikkarte, und die echte Helligkeit deines Monitors kann dem Spiel folgen. Encounters, ein neues Modul, beantwortet die Frage nach einem verdächtigen Tod. [Release Notes](https://gitlab.com/BrightRaider/BrightRaider/-/releases/v1.7.0) · [Changelog](docs/CHANGELOG_PUBLIC.txt)
+
+**V1.6 — jedes Spiel:** Rewind hält die letzten Minuten deines Spiels für einen Clip auf einer Taste bereit, Playtime zeigt, wie lange du spielst, Helldivers 2 kommt als Vorschau, Night colours machen den Desktop abends wärmer, und jedes Spiel kann seine eigene Auflösung, Bildwiederholrate und ein randloses Fenster haben. Neue Module finden dich jetzt, und Module halten sich selbst aktuell. [Release Notes](https://gitlab.com/BrightRaider/BrightRaider/-/releases/v1.6.0)
 
 **V1.5:** findet deine installierten Spiele, ein PC-Check für die Windows-Einstellungen, die im Spiel zählen, kein Standby und kein Sprachwechsel mitten im Spiel, und du siehst, welches Fenster dir das Spiel weggenommen hat. [Release Notes](https://gitlab.com/BrightRaider/BrightRaider/-/releases/v1.5.0)
 
@@ -387,13 +398,14 @@ Die Anzeige- und Farbfunktionen arbeiten wie die Systemsteuerung von NVIDIA oder
 - **G-SYNC / FreeSync** nach Blur Busters, mit genauem Rückgängig · **HDR pro Spiel** · **andere Bildschirme abdunkeln**.
 - **Windows-Taste im Spiel gesperrt** · **Maus bleibt auf dem Spielbildschirm** · **Mikrofon auf einer Taste**.
 - **Deine Spiele finden** (Steam, Epic, GOG, Battle.net, Ubisoft, Riot) und ein **PC-Check** für die Windows-Einstellungen, die im Spiel zählen.
-- Jede Taste frei belegbar, doppelt belegte Tasten werden gefunden · Assistent, Anleitung neben jeder Seite, Suche mit Strg+F · **Updates mit einem Klick** · deine Farbkalibrierung bleibt sicher.
+- Jede Taste frei belegbar, auch mit dem Controller, doppelt belegte Tasten werden gefunden · Assistent, Anleitung neben jeder Seite, Suche mit Strg+F · **Updates mit einem Klick** · deine Farbkalibrierung bleibt sicher.
 - **Night colours** — abends wärmere Farben auf dem Desktop, nach der Sonne oder nach Uhrzeit; dein Spiel behält seine eigenen Farben. 📖 [Guide](docs/NightColours_Guide.md)
 - **Auflösung, Bildwiederholrate und randloses Fenster pro Spiel** — gesetzt, wenn das Spiel startet, zurück, wenn es endet. 📖 [Guide](docs/PerGameDisplay_Guide.md)
 
 **Pro — 5,99 € einmalig, für jedes Spiel** · **[Pro + alle Module](https://brightraider.lemonsqueezy.com/checkout/buy/bf871daf-c96e-44ae-92b1-59ca7c1556d3) (8,99 €)** bringt dazu jedes Modul, auch die späteren · schon Pro? **[Upgrade](https://brightraider.lemonsqueezy.com/checkout/buy/badff43f-c1cd-49d7-ae15-291c1c36cf2e)** für 2,99 € · Pro, gekauft vor V1.5, behält alle Module.
 - **Auto-Helligkeit**, **Profil-Editor und Profile 4–9**.
 - **Footstep Booster**, **nur das Spiel stumm** (tippen: stumm, halten: leiser), **Mitspieler stumm**, **Lautsprecher ↔ Headset** auf einer Taste.
+- **ChatMix** und **leiser, wenn jemand spricht**, **Leistungsanzeige** (Bilder pro Sekunde, Grafikkarte), **echte Monitor-Helligkeit pro Spiel**.
 - **Fadenkreuz** pro Spiel, **Autorun**, **Prozess-Optimierer**.
 
 **Module** — einschalten im Assistenten oder unter *Modules*; sie laden sich selbst und aktualisieren sich selbst.
@@ -401,6 +413,7 @@ Die Anzeige- und Farbfunktionen arbeiten wie die Systemsteuerung von NVIDIA oder
 - **[Rewind](docs/modules/rewind/README.md#deutsch)** — die letzten Minuten deines Spiels als Clip auf Alt+F2, nur der Ton des Spiels; Clip-Liste zum Behalten, Schneiden und Kopieren für Discord. 📖 [Guide](docs/modules/rewind/Rewind_Guide.md)
 - **[Playtime](docs/modules/playtime/README.md#deutsch)** (kostenlos) — wie lange du spielst, pro Spiel und Tag, privat auf deinem PC. 📖 [Guide](docs/modules/playtime/Playtime_Guide.md)
 - **[Helldivers 2](docs/modules/helldivers-2/README.md#deutsch)** (Vorschau) — Stratageme auf einer eigenen Taste. 📖 [Guide](docs/modules/helldivers-2/Helldivers2_Guide.md)
+- **[Encounters](docs/modules/encounters/README.md#deutsch)** — nach einem verdächtigen Tod: Eine Taste sagt, ob du den Spieler schon getroffen hast, ob er gebannt ist und was sein öffentliches Steam-Profil sagt.
 
 ### Tasten und Profile (Standard)
 
@@ -425,13 +438,13 @@ Die Tasten des Arc-Moduls stehen [beim Modul](docs/modules/arc-raiders/README.md
 2. Der Assistent führt durch alles: Tastatur, Helligkeit, deine Spiele, FPS, Sound, Fadenkreuz, Meldungen, Module.
 3. **Pro:** Schlüssel kaufen — **[Pro + alle Module (8,99 €)](https://brightraider.lemonsqueezy.com/checkout/buy/bf871daf-c96e-44ae-92b1-59ca7c1556d3)** oder **[Pro (5,99 €)](https://brightraider.lemonsqueezy.com/checkout/buy/dbe250fc-e9da-41fc-9bef-d9a66665931d)** — dann *Settings → App & License → Activate Pro license…*. Kein Abo; Internet einmal zur Aktivierung.
 
-Von einer älteren Version? Erst die alte im Tray beenden (Rechtsklick → **Exit**), dann die neue `BrightRaider.exe` starten — Einstellungen, Profile, Tasten und Pro-Schlüssel werden übernommen. Ein Schlüssel ist für einen PC: Wechselst du den Rechner, gib ihn auf dem alten zuerst frei (*App & License → Deactivate on this PC*). Beim ersten Start fragt Windows einmal nach Adminrechten, für den vollen Helligkeitsbereich; ganz wirkt er nach einem Windows-Neustart. Virenscanner-Warnung? Ein bekannter Fehlalarm — geprüft von Microsoft und VirusTotal: **[Sicherheit](docs/Safety.md#deutsch)**.
+Von einer älteren Version? Erst die alte im Tray beenden (Rechtsklick → **Exit**), dann die neue `BrightRaider.exe` starten — Einstellungen, Profile, Tasten und Pro-Schlüssel werden übernommen. Ein Schlüssel ist für einen PC: Wechselst du den Rechner, gib ihn auf dem alten zuerst frei (*App & License → Deactivate on this PC*). Beim ersten Start fragt Windows einmal nach Adminrechten, für den vollen Helligkeitsbereich; ganz wirkt er nach einem Windows-Neustart. „Der Computer wurde durch Windows geschützt“? Das zeigt SmartScreen bei Programmen ohne gekauftes Zertifikat: **Weitere Informationen → Trotzdem ausführen**. Virenscanner-Warnung? Ein bekannter Fehlalarm — geprüft von Microsoft und VirusTotal: **[Sicherheit](docs/Safety.md#deutsch)**.
 
 <a name="anti-cheat-de"></a>
 
 ### Anti-Cheat
 
-BrightRaider verändert **keine** Spieldateien und keinen Spielspeicher, injiziert nichts ins Spiel und liest keine Spieldaten. Helligkeit, Farben, FPS-Limit und HDR laufen über Windows und den Grafiktreiber — kein bekanntes Risiko. Das Fadenkreuz ist ein durchklickbares Fenster obendrauf (niedrig; in Counter-Strike aus lassen, Liga-Regeln prüfen). Werkzeuge, die Tasten drücken (Autorun, QuickSelect, QuickSave, Autoscrapper), sind optional und aus, bis du sie einschaltest — bei Verhaltens-Anti-Cheat auf eigenes Risiko. Alles im Detail: **[Anti-Cheat-Sicherheit](docs/Safety.md#deutsch)**.
+BrightRaider verändert **keine** Spieldateien und keinen Spielspeicher, injiziert nichts ins Spiel und liest keine Spieldaten. Helligkeit, Farben, FPS-Limit und HDR laufen über Windows und den Grafiktreiber — kein bekanntes Risiko. Das Fadenkreuz ist ein durchklickbares Fenster obendrauf (niedrig; in Counter-Strike aus lassen, Liga-Regeln prüfen). Werkzeuge, die Tasten drücken (Autorun, QuickSelect, QuickSave, Autoscrapper, das Rauszoomen des Map Scanners, die Stratagem-Tasten), sind optional und haben jedes seinen Schalter — bei Verhaltens-Anti-Cheat auf eigenes Risiko. Alles im Detail: **[Anti-Cheat-Sicherheit](docs/Safety.md#deutsch)**.
 
 ### FAQ
 
@@ -441,7 +454,7 @@ BrightRaider verändert **keine** Spieldateien und keinen Spielspeicher, injizie
 
 **Fadenkreuz oder Map Scanner sind nicht zu sehen.** Stell das Spiel auf **randloses Fenster** — über exklusivem Vollbild zeichnet Windows nichts.
 
-**Ich spiele mit Controller.** Die Anzeige braucht keine Taste: Profile, Farben, FPS-Limit und HDR schalten von selbst um. Für die Tasten lass **Steam Input**, **DS4Windows** oder **reWASD** eine Tastaturtaste senden.
+**Ich spiele mit Controller.** Die Anzeige braucht keine Taste: Profile, Farben, FPS-Limit und HDR schalten von selbst um. Jedes Tastenfeld nimmt auch eine Controller-Taste, allein oder mit gehaltenem Select, LB, RB oder Start; dein Spiel sieht sie ebenfalls, nimm also eine freie. Keine übrig? **Steam Input**, **DS4Windows** oder **reWASD** können stattdessen eine Tastaturtaste senden.
 
 📘 [Handbuch](docs/Manual.md#deutsch) · 🛡️ [Sicherheit](docs/Safety.md#deutsch) · 🐞 [Fehler melden](https://github.com/BrightRaider/BrightRaider/issues/new/choose) · [Bekannte Probleme](https://github.com/BrightRaider/BrightRaider/issues/74)
 
