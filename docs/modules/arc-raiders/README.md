@@ -247,6 +247,14 @@ normal use — running `BrightRaider.exe` on its own is the standard way.
 Module updates that come without a new BrightRaider are listed here first.
 Everything before: the [app's changelog](../../CHANGELOG_PUBLIC.txt).
 
+**1.7.0** — for BrightRaider 1.4 and newer
+- Autoscrapper: a stack whose count can't be read isn't touched, and the mouse
+  button is let go whatever happens. Scrolling back up it no longer passes an
+  item it still has to take. Names you give to unrecognised items are saved
+  before their pictures go. Scrap and Sell keys keep Ctrl, Alt and Shift.
+- Map Scanner: an event's symbol alone no longer decides which map you're on,
+  and a second press during a scan is ignored.
+
 **1.6.0** — for BrightRaider 1.4 and newer
 - Ready for Arc's update 2.9.0: the Map Scanner recognises the new events
   Ceasefire (on every map) and Snowblind (on Pendola Pass) and shows their names.
@@ -520,6 +528,15 @@ du sie nie — `BrightRaider.exe` allein ist der Standardweg.
 
 Modul-Updates, die ohne neues BrightRaider kommen, stehen zuerst hier. Alles
 davor: der [Changelog der App](../../CHANGELOG_PUBLIC.txt) (englisch).
+
+**1.7.0** — für BrightRaider 1.4 und neuer
+- Autoscrapper: Ein Stapel mit unlesbarer Anzahl bleibt liegen, und die Maustaste
+  wird immer losgelassen. Beim Zurückscrollen läuft er nicht mehr an einem Item
+  vorbei, das er noch nehmen muss. Namen, die du nicht erkannten Items gibst, sind
+  gespeichert, bevor ihre Bilder gelöscht werden. Die Tasten für Verschrotten und
+  Verkaufen behalten Strg, Alt und Umschalt.
+- Map Scanner: Das Symbol eines Events allein entscheidet nicht mehr, auf welcher
+  Karte du bist. Ein zweiter Druck während eines Scans wird ignoriert.
 
 **1.6.0** — für BrightRaider 1.4 und neuer
 - Bereit für Arcs Update 2.9.0: Der Map Scanner erkennt die neuen Events

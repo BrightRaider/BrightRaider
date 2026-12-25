@@ -54,9 +54,9 @@ One EXE under 7 MB, nothing to install, ready the moment you start it. Works wit
 
 <img src="assets/screenshots/v1.6/settings-auto-brightness.png" alt="Auto-Brightness page" width="780">
 
-**Audio (Pro).** Mute only the game, mute teammates, Footstep Booster, an output switcher further down — every key on the page.
+**Audio (Pro).** Mute only the game, mute teammates, ChatMix, the game quieter while someone talks, Footstep Booster, an output switcher further down — every key on the page.
 
-<img src="assets/screenshots/v1.6/settings-audio.png" alt="Audio page" width="780">
+<img src="assets/screenshots/v1.7/settings-audio.png" alt="Audio page" width="780">
 
 **Crosshair (Pro).** Click-through overlay, 6 styles, colour, outline, live preview — remembered per game.
 
@@ -66,9 +66,9 @@ One EXE under 7 MB, nothing to install, ready the moment you start it. Works wit
 
 <img src="assets/screenshots/v1.6/settings-movement.png" alt="Movement page" width="780">
 
-**Performance (Pro).** High priority for your game while it runs.
+**Performance (Pro).** Frames per second, graphics card load and temperature in a corner of the game, and high priority for your game while it runs.
 
-<img src="assets/screenshots/v1.6/settings-performance.png" alt="Performance page" width="780">
+<img src="assets/screenshots/v1.7/settings-performance.png" alt="Performance page" width="780">
 
 **Modules in the setup.** Every module with what it does; switch on what you want and it downloads by itself.
 
@@ -77,6 +77,10 @@ One EXE under 7 MB, nothing to install, ready the moment you start it. Works wit
 **Rewind (Pro + All Modules).** The last minutes of your game as a clip on Alt+F2, recorded by your graphics card, only your game's sound. 📖 [Guide](docs/modules/rewind/Rewind_Guide.md)
 
 <img src="assets/screenshots/v1.6/settings-rewind.png" alt="Rewind page" width="780">
+
+**Encounters (Pro + All Modules).** One key on a Steam profile or a name: whether you met the player before, whether they are banned and what their public profile says. 📖 [How it works](docs/modules/encounters/README.md)
+
+<img src="assets/screenshots/v1.7/settings-encounters.png" alt="Encounters page" width="780">
 
 **Playtime (free).** How long you play, per game and per day, with limits and a break reminder if you want them. Private on your PC. 📖 [Guide](docs/modules/playtime/Playtime_Guide.md)
 

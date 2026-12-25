@@ -17,8 +17,6 @@ Coming from V1.5? You also get everything from [V1.6](https://github.com/BrightR
 | 👁 **Encounters**, a new module: who was that player? | 🔓 Pro + All Modules |
 | **Arc Raiders module updated** | 🔓 Pro + All Modules |
 
-<!-- TODO before the RC: say what changed for players in the Arc Raiders module, only what is true for the file that ships. -->
-
 ## Controller buttons as keys (free)
 
 Click any key field and press a button on your controller. A, B, X, Y, the D-pad, the triggers and the pressed sticks work alone or with Select, LB, RB or Start held. This goes for the modules too.
@@ -49,6 +47,11 @@ You die and something feels off. Press your key on the player's Steam profile or
 - Everything stays on your PC. Nothing is posted unless you click it.
 
 [How it works](https://github.com/BrightRaider/BrightRaider/blob/main/docs/modules/encounters/README.md)
+
+## Arc Raiders module (Pro + All Modules)
+
+- **Autoscrapper**: scrolling back up it no longer passes an item it still has to take. Names you give to unrecognised items are saved before their pictures go. Scrap and Sell keys keep Ctrl, Alt and Shift.
+- **Map Scanner**: an event's symbol alone no longer decides which map you're on, and a second press during a scan is ignored.
 
 ## Safer and steadier
 

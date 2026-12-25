@@ -41,7 +41,11 @@
   - Playtime: a controller counts as playing; daily limits count right with
     several programs; whole names; Rewind's clips show in the day.
   - Autoscrapper: a stack whose count can't be read isn't touched; the mouse
-    button is let go whatever happens.
+    button is let go whatever happens; scrolling back up it no longer passes
+    an item it still has to take; names you give are saved before their
+    pictures go; Scrap and Sell keys keep Ctrl, Alt and Shift.
+  - Map Scanner: an event's symbol alone no longer decides which map you're
+    on; a second press during a scan is ignored.
   - Helldivers 2: stops typing the moment the game is no longer in front.
 
   Fixed

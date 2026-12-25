@@ -5,6 +5,8 @@ An optional module of [BrightRaider](../../../README.md), new in V1.7, part of *
 
 > 🇬🇧 **English** below · 🇩🇪 **[Deutsch weiter unten](#deutsch)**
 
+<img src="../../../assets/screenshots/v1.7/settings-encounters.png" alt="Encounters' page in the settings" width="780">
+
 ---
 
 ## English
