@@ -99,7 +99,7 @@ All releases are also on GitLab: [brightraider.gitlab.io/BrightRaider](https://b
 
 **🛡️ Checked by Microsoft.** I submitted `BrightRaider.exe` and every module file of this build to Microsoft for analysis, and all of them came back clean. Their verdict on `BrightRaider.exe`: *"the submitted files do not meet our criteria for malware or potentially unwanted applications."* If Defender still flags it, update it once: **Windows Security → Virus & threat protection → Protection updates → Check for updates**.
 
-**VirusTotal** (26 December 2026): Microsoft doesn't flag any of the files. A few heuristic scanners flag some:
+**VirusTotal** (25 and 26 December 2026): Microsoft doesn't flag any of the files. A few heuristic scanners flag some:
 
 - `BrightRaider.exe`: [3 of 70 engines](https://www.virustotal.com/gui/file/dcbe8d880b072b63164576eeaea79bb25a2914d9430e58b144e362bf38072318) (Webroot, APEX and Trellix ENS)
 - `arc_raiders.dll`: [3 of 69 engines](https://www.virustotal.com/gui/file/0d6bd7de38c354c4c789b42b8961b11ebb0bfb64a9e56cce5166d03728258772) (Bkav, CrowdStrike and Cynet)
