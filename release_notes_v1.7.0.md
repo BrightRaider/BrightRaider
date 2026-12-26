@@ -97,4 +97,22 @@ Download `BrightRaider.exe` and start it, or update from the tray menu. It isn't
 
 All releases are also on GitLab: [brightraider.gitlab.io/BrightRaider](https://brightraider.gitlab.io/BrightRaider/)
 
-<!-- TODO at the release: SHA-256 of BrightRaider.exe and of every module file, VirusTotal and Microsoft results. -->
+**🛡️ Checked by Microsoft.** I submitted `BrightRaider.exe` and every module file of this build to Microsoft for analysis, and all of them came back clean. Their verdict on `BrightRaider.exe`: *"the submitted files do not meet our criteria for malware or potentially unwanted applications."* If Defender still flags it, update it once: **Windows Security → Virus & threat protection → Protection updates → Check for updates**.
+
+**VirusTotal** (26 December 2026): Microsoft doesn't flag any of the files. A few heuristic scanners flag some:
+
+- `BrightRaider.exe`: [3 of 70 engines](https://www.virustotal.com/gui/file/dcbe8d880b072b63164576eeaea79bb25a2914d9430e58b144e362bf38072318) (Webroot, APEX and Trellix ENS)
+- `arc_raiders.dll`: [3 of 69 engines](https://www.virustotal.com/gui/file/0d6bd7de38c354c4c789b42b8961b11ebb0bfb64a9e56cce5166d03728258772) (Bkav, CrowdStrike and Cynet)
+- `encounters.dll`: [1 of 69 engines](https://www.virustotal.com/gui/file/3e8969ddfc59238e2467c5c51088b327126410586a3c6a44ad7faf2c15cbf8d9) (Bkav)
+- `rewind.dll`: [0 of 70 engines](https://www.virustotal.com/gui/file/867b5ed6f79df692dac6730ba59cad3601e86cbad5152aab6f929178cbf703b2)
+- `br-replay-worker.exe`: [1 of 69 engines](https://www.virustotal.com/gui/file/6797b42bd3e72c98f0d9e39b87c325800f2fd93990f2b1ed5b1d22da51eaff5d) (CrowdStrike), Rewind's recorder
+- `playtime.dll`: [1 of 70 engines](https://www.virustotal.com/gui/file/3576091df662c45a7c668f0d3da720c0c27e685d26d9d70566664fd0f4d742f3) (Bkav)
+- `helldivers_2.dll`: [1 of 65 engines](https://www.virustotal.com/gui/file/429b27e9b9e835b1ea2646ee874ff7d096ef07ab8208726c61c3d7a8aac1f4d4) (Cynet)
+
+SHA-256 `BrightRaider.exe`: `DCBE8D880B072B63164576EEAEA79BB25A2914D9430E58B144E362BF38072318`
+SHA-256 `arc_raiders.dll`: `0D6BD7DE38C354C4C789B42B8961B11EBB0BFB64A9E56CCE5166D03728258772`
+SHA-256 `encounters.dll`: `3E8969DDFC59238E2467C5C51088B327126410586A3C6A44AD7FAF2C15CBF8D9`
+SHA-256 `rewind.dll`: `867B5ED6F79DF692DAC6730BA59CAD3601E86CBAD5152AAB6F929178CBF703B2`
+SHA-256 `br-replay-worker.exe`: `6797B42BD3E72C98F0D9E39B87C325800F2FD93990F2B1ED5B1D22DA51EAFF5D`
+SHA-256 `playtime.dll`: `3576091DF662C45A7C668F0D3DA720C0C27E685D26D9D70566664FD0F4D742F3`
+SHA-256 `helldivers_2.dll`: `429B27E9B9E835B1EA2646EE874FF7D096EF07AB8208726C61C3D7A8AAC1F4D4`
