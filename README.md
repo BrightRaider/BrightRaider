@@ -185,7 +185,7 @@ The setup asks for your keyboard — full-size, no numpad, or French — and set
 | Numpad 4–9 | Profiles 4–9 | Pro |
 | Numpad . | All BrightRaider keys on / off | Free |
 | Numpad 0 | Mute the game (hold: turn it down) | Pro |
-| Pause | Next audio output | Pro |
+| Numpad Enter | Next audio output | Pro |
 | Numpad + | Crosshair on / off | Pro |
 | CapsLock | Autorun | Pro |
 | Numpad \* · M on the map | Map Scanner overlay · scan the map | Arc Raiders |
@@ -406,7 +406,7 @@ Der Assistent fragt nach deiner Tastatur — mit Numpad, ohne Numpad oder franz�
 | Numpad 4–9 | Profile 4–9 | Pro |
 | Numpad . | Alle BrightRaider-Tasten an / aus | Free |
 | Numpad 0 | Spiel stumm (halten: leiser) | Pro |
-| Pause | Nächstes Audiogerät | Pro |
+| Numpad Enter | Nächstes Audiogerät | Pro |
 | Numpad + | Fadenkreuz an / aus | Pro |
 | Feststelltaste | Autorun | Pro |
 
