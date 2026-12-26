@@ -263,7 +263,7 @@ controller, Steam Input or DS4Windows does that).
 | Numpad +         | Toggle crosshair overlay (Pro)            |
 | CapsLock         | Toggle Autorun (Pro)                       |
 | Numpad Del       | Global ON/OFF (see below)                 |
-| Pause            | Cycle audio output device (Pro)           |
+| Numpad Enter     | Cycle audio output device (Pro)           |
 | (unbound)        | Mute / unmute teammates — voice chat (Pro)|
 | (unbound)        | Mute / unmute your microphone (Free)      |
 | (unbound)        | Dim other displays off / on (Free)        |
@@ -1049,7 +1049,7 @@ einem PlayStation-Controller sorgen Steam Input oder DS4Windows dafür).
 | Numpad +         | Fadenkreuz-Overlay an/aus (Pro)            |
 | CapsLock         | Autorun an/aus (Pro)                       |
 | Numpad Entf      | Globaler EIN/AUS (siehe unten)             |
-| Pause            | Audio-Ausgabegerät wechseln (Pro)          |
+| Numpad Enter     | Audio-Ausgabegerät wechseln (Pro)          |
 | (nicht belegt)   | Mitspieler stumm/laut — Voice-Chat (Pro)   |
 | (nicht belegt)   | Dein Mikrofon stumm/laut (Kostenlos)       |
 | (nicht belegt)   | Andere Bildschirme abdunkeln aus/an (Kostenlos) |
