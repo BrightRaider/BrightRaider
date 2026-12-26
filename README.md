@@ -339,7 +339,7 @@ Set the game to **borderless** — Windows draws nothing over a game in exclusiv
 <details>
 <summary><b>I play with a controller.</b></summary>
 
-The display side needs no key at all: profiles, colours, FPS limit and HDR switch by themselves when the game comes to the front. Every key field takes a controller button too: click it and press the button, alone or with Select, LB, RB or Start held. Your game sees the button as well, so pick one it doesn't use. No button to spare? **Steam Input**, **DS4Windows** or **reWASD** can send a keyboard key instead. More in the [Manual](docs/Manual.md#playing-with-a-controller).
+The display side needs no key at all: profiles, colours, FPS limit and HDR switch by themselves when the game comes to the front. Every key field takes a controller button too: click it and press the button, alone or with Select, LB, RB or Start held. It reads Xbox controllers and every other one Windows shows as one; for a PlayStation controller, Steam Input or DS4Windows does that. Your game sees the button as well, so pick one it doesn't use. No button to spare? **Steam Input**, **DS4Windows** or **reWASD** can send a keyboard key instead. More in the [Manual](docs/Manual.md#playing-with-a-controller).
 
 </details>
 
@@ -458,7 +458,7 @@ BrightRaider verändert **keine** Spieldateien und keinen Spielspeicher, injizie
 
 **Fadenkreuz oder Map Scanner sind nicht zu sehen.** Stell das Spiel auf **randloses Fenster** — über exklusivem Vollbild zeichnet Windows nichts.
 
-**Ich spiele mit Controller.** Die Anzeige braucht keine Taste: Profile, Farben, FPS-Limit und HDR schalten von selbst um. Jedes Tastenfeld nimmt auch eine Controller-Taste, allein oder mit gehaltenem Select, LB, RB oder Start; dein Spiel sieht sie ebenfalls, nimm also eine freie. Keine übrig? **Steam Input**, **DS4Windows** oder **reWASD** können stattdessen eine Tastaturtaste senden.
+**Ich spiele mit Controller.** Die Anzeige braucht keine Taste: Profile, Farben, FPS-Limit und HDR schalten von selbst um. Jedes Tastenfeld nimmt auch eine Controller-Taste, allein oder mit gehaltenem Select, LB, RB oder Start; dein Spiel sieht sie ebenfalls, nimm also eine freie. Gelesen werden Xbox-Controller und alle, die Windows als solche zeigt; bei einem PlayStation-Controller sorgen Steam Input oder DS4Windows dafür. Keine übrig? **Steam Input**, **DS4Windows** oder **reWASD** können stattdessen eine Tastaturtaste senden.
 
 📘 [Handbuch](docs/Manual.md#deutsch) · 🛡️ [Sicherheit](docs/Safety.md#deutsch) · 🐞 [Fehler melden](https://github.com/BrightRaider/BrightRaider/issues/new/choose) · [Bekannte Probleme](https://github.com/BrightRaider/BrightRaider/issues/74)
 

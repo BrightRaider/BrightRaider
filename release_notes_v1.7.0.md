@@ -23,6 +23,8 @@ Click any key field and press a button on your controller. A, B, X, Y, the D-pad
 
 Your game sees the button as well, so pick one it doesn't use, or a combination like Select + D-pad up.
 
+It works with Xbox controllers and every other one that Windows shows as an Xbox controller. For a PlayStation controller, Steam Input or DS4Windows does that.
+
 ## Sound (Pro)
 
 - **ChatMix**: two keys, ten steps each way. More chat turns the game down, more game turns the voices down. Nothing gets louder than you set it. The mouse wheel works as a key too.

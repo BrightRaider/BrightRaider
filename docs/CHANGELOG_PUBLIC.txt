@@ -11,7 +11,9 @@
   New
   - Controller buttons as keys (Free): every key field takes one, alone or
     with Select, LB, RB or Start held; the modules' keys too. The game sees
-    the button as well, so pick one it doesn't use.
+    the button as well, so pick one it doesn't use. Xbox controllers and all
+    that Windows shows as one; for a PlayStation controller, Steam Input or
+    DS4Windows does that.
   - ChatMix (Pro, Audio): the game against your voice chat on two keys, ten
     steps each way. Nothing gets louder than you set it.
   - Game quieter while someone talks (Pro, Audio): fades to the level you
