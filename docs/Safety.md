@@ -45,6 +45,9 @@ Anti-cheat systems do not flag display adjustments. **Some other features send i
 | Gamma, contrast, shadows | Windows gamma ramp | on | none known |
 | Vibrance, hue, FPS limit | NVIDIA / AMD driver APIs | vibrance on | none known |
 | Auto-Brightness | Screenshots of your desktop | off (Pro) | none known |
+| Performance display | Asks Windows how many frames the game hands over, and the graphics driver for load and temperature | off (Pro) | none known |
+| The monitor's own brightness | A command to the monitor, as its buttons would give it | off (Pro) | none known |
+| Controller buttons as keys | Reads the controller through Windows; sends nothing to it or the game | only when bound | none known |
 | Crosshair | Click-through window on top | off (Pro) | low — check league rules |
 | Autorun (walk/sprint) | Posted key messages: holds W / Shift | Pro, toggled with CapsLock | low |
 | Autorun **tap mode** | Presses and releases W on a fixed interval (e.g. 160 ms every 1.3 s) — a periodic macro | Pro, long-press CapsLock | medium |
@@ -65,6 +68,7 @@ Each module's page says what it does. The short version:
 | [Helldivers 2](modules/helldivers-2/README.md) (preview) | Types a stratagem's arrow code when you press its key | yes — key presses through Windows' input; the other way, messages to the game's window, can be chosen | medium: one press enters a whole code |
 | [Rewind](modules/rewind/README.md) | Records the screen through Windows, as screen recorders do; your graphics card encodes it | no | none known |
 | [Playtime](modules/playtime/README.md) | Notes which program is in front and for how long; it stays on your PC | no | none known |
+| [Encounters](modules/encounters/README.md) | Reads a player's name or Steam address off the screen when you ask, and looks the profile up on Steam's website; notes stay on your PC | no | none known |
 
 **[Arc Raiders module](modules/arc-raiders/README.md#anti-cheat)** — Map Scanner (low), QuickSelect and QuickSave (medium), and the **Autoscrapper, the most exposed feature in BrightRaider**: it clicks, moves the cursor and scrolls in the game for you, with machine-regular timing. Optional and off by default — use it at your own risk.
 
@@ -128,6 +132,9 @@ BrightRaider verändert **KEINE** Spieldateien und keinen Spielspeicher, injizie
 | Gamma, Kontrast, Schatten | Windows-Gamma-Rampe | an | keins bekannt |
 | Vibrance, Farbton, FPS-Limit | NVIDIA-/AMD-Treiber-APIs | Vibrance an | keins bekannt |
 | Auto-Helligkeit | Screenshots vom Desktop | aus (Pro) | keins bekannt |
+| Leistungsanzeige | Fragt Windows, wie viele Bilder das Spiel abgibt, und den Grafiktreiber nach Last und Temperatur | aus (Pro) | keins bekannt |
+| Helligkeit des Monitors selbst | Ein Befehl an den Monitor, wie ihn seine Knöpfe geben würden | aus (Pro) | keins bekannt |
+| Controller-Tasten als Tasten | Liest den Controller über Windows; sendet nichts an ihn oder ans Spiel | nur wenn belegt | keins bekannt |
 | Fadenkreuz | Durchklickbares Fenster obendrauf | aus (Pro) | niedrig — Liga-Regeln prüfen |
 | Autorun (Gehen/Sprinten) | Gepostete Tastennachrichten: hält W / Shift | Pro, CapsLock | niedrig |
 | Autorun **Tap-Modus** | Drückt und löst W in festem Takt (z. B. 160 ms alle 1,3 s) — ein periodisches Makro | Pro, CapsLock lang drücken | mittel |
@@ -144,6 +151,7 @@ BrightRaider verändert **KEINE** Spieldateien und keinen Spielspeicher, injizie
 | [Helldivers 2](modules/helldivers-2/README.md#deutsch) (Vorschau) | Tippt den Pfeilcode eines Stratagems, wenn du seine Taste drückst | ja — Tastendrücke über Windows' Eingabe; der andere Weg, Nachrichten ans Spielfenster, lässt sich wählen | mittel: ein Druck gibt den ganzen Code ein |
 | [Rewind](modules/rewind/README.md#deutsch) | Nimmt den Bildschirm über Windows auf, wie andere Aufnahmeprogramme; deine Grafikkarte kodiert | nein | keins bekannt |
 | [Playtime](modules/playtime/README.md#deutsch) | Merkt sich, welches Programm vorne ist und wie lange; bleibt auf deinem PC | nein | keins bekannt |
+| [Encounters](modules/encounters/README.md#deutsch) | Liest auf Tastendruck einen Spielernamen oder eine Steam-Adresse vom Bildschirm und schlägt das Profil auf der Steam-Website nach; Notizen bleiben auf deinem PC | nein | keins bekannt |
 
 **[Arc-Raiders-Modul](modules/arc-raiders/README.md#anti-cheat-de)** — Map Scanner (niedrig), QuickSelect und QuickSave (mittel) und der **Autoscrapper, die am stärksten exponierte Funktion von BrightRaider**: Er klickt, bewegt den Cursor und scrollt für dich, in maschinell gleichmäßigem Takt. Optional, standardmäßig aus, Nutzung auf eigenes Risiko.
 

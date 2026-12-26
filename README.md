@@ -13,7 +13,14 @@ One EXE under 7 MB, nothing to install, ready 0.2 s after you start it. Works wi
 
 ## 🆕 What's new
 
-**V1.6 — test version** ([download and release notes](https://gitlab.com/BrightRaider/BrightRaider/-/releases/v1.6.0)):
+**V1.7 — test version** ([download and release notes](https://gitlab.com/BrightRaider/BrightRaider/-/releases/v1.7.0)):
+- 🎮 **Controller buttons as keys** (free) — every key field takes a button of your controller.
+- 🎧 **ChatMix** and **game quieter while someone talks** (Pro) — the game against your voice chat, on two keys or by itself.
+- 📊 **Performance display** (Pro) — frames per second, graphics card load and temperature in a corner of the game.
+- 🔆 **The monitor's own brightness and contrast per game** (Pro).
+- 👁 **Encounters**, a new module — did you meet that player before, and are they banned? 📖 [Guide](docs/modules/encounters/README.md)
+
+Everything from the V1.6 test version is in it too:
 - 🎬 **Rewind** — the last minutes of your game as a clip on one key, recorded by your graphics card. 📖 [Guide](docs/modules/rewind/Rewind_Guide.md)
 - ⏱ **Playtime** (free) — how long you play, per game and per day, private on your PC. 📖 [Guide](docs/modules/playtime/Playtime_Guide.md)
 - 🪖 **Helldivers 2** (preview) — stratagems on a key of your own. 📖 [Guide](docs/modules/helldivers-2/Helldivers2_Guide.md)
@@ -259,7 +266,7 @@ Every tool that sends input is optional and off until you switch it on. In games
 - 📘 **[Manual](docs/Manual.md)** — every feature, English and Deutsch
 - 🧩 **[Arc Raiders module](docs/modules/arc-raiders/README.md)** — its tools, keys, guides and anti-cheat notes
 - 🔆 [Auto-Brightness Guide](docs/AutoBrightness_Guide.md) · 🔊 [Footstep Booster Guide](docs/FootstepBooster_Guide.md)
-- V1.6 test version: 🎬 [Rewind Guide](docs/modules/rewind/Rewind_Guide.md) · ⏱ [Playtime Guide](docs/modules/playtime/Playtime_Guide.md) · 🪖 [Helldivers 2 Guide](docs/modules/helldivers-2/Helldivers2_Guide.md) · 🌙 [Night Colours Guide](docs/NightColours_Guide.md) · 🖥 [Resolution and borderless window per game](docs/PerGameDisplay_Guide.md)
+- V1.7 test version: 👁 [Encounters](docs/modules/encounters/README.md) · 🎬 [Rewind Guide](docs/modules/rewind/Rewind_Guide.md) · ⏱ [Playtime Guide](docs/modules/playtime/Playtime_Guide.md) · 🪖 [Helldivers 2 Guide](docs/modules/helldivers-2/Helldivers2_Guide.md) · 🌙 [Night Colours Guide](docs/NightColours_Guide.md) · 🖥 [Resolution and borderless window per game](docs/PerGameDisplay_Guide.md)
 - 🛡️ [Anti-cheat and antivirus](docs/Safety.md) · 📜 [Changelog](docs/CHANGELOG_PUBLIC.txt)
 
 **System requirements:**
@@ -347,7 +354,14 @@ Eine EXE unter 7 MB, nichts zu installieren, 0,2 s nach dem Start bereit. Für j
 
 ### 🆕 Neu
 
-**V1.6 — Testversion** ([Download und Release Notes](https://gitlab.com/BrightRaider/BrightRaider/-/releases/v1.6.0)):
+**V1.7 — Testversion** ([Download und Release Notes](https://gitlab.com/BrightRaider/BrightRaider/-/releases/v1.7.0)):
+- 🎮 **Controller-Tasten als Tasten** (kostenlos) — jedes Tastenfeld nimmt auch eine Taste deines Controllers.
+- 🎧 **ChatMix** und **Spiel leiser, wenn jemand spricht** (Pro) — das Spiel gegen deinen Voice-Chat, auf zwei Tasten oder von selbst.
+- 📊 **Leistungsanzeige** (Pro) — Bilder pro Sekunde, Last und Temperatur der Grafikkarte in einer Ecke des Spiels.
+- 🔆 **Helligkeit und Kontrast des Monitors selbst pro Spiel** (Pro).
+- 👁 **Encounters**, ein neues Modul — hast du diesen Spieler schon getroffen, und ist er gebannt? 📖 [Guide](docs/modules/encounters/README.md#deutsch)
+
+Alles aus der Testversion V1.6 ist auch dabei:
 - 🎬 **Rewind** — die letzten Minuten deines Spiels als Clip auf einer Taste, von der Grafikkarte aufgenommen. 📖 [Guide](docs/modules/rewind/Rewind_Guide.md)
 - ⏱ **Playtime** (kostenlos) — wie lange du spielst, pro Spiel und Tag, privat auf deinem PC. 📖 [Guide](docs/modules/playtime/Playtime_Guide.md)
 - 🪖 **Helldivers 2** (Vorschau) — Stratageme auf einer eigenen Taste. 📖 [Guide](docs/modules/helldivers-2/Helldivers2_Guide.md)
