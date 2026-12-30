@@ -30,7 +30,7 @@ One EXE under 7 MB, nothing to install, ready the moment you start it. Works wit
 <img src="assets/screenshots/v1.6/settings-games-fps.png" alt="Games & FPS page" width="780">
 
 <details>
-<summary><b>📸 See the settings window</b> (click to expand — more screenshots, V1.6)</summary>
+<summary><b>📸 See the settings window</b> (click to expand — more screenshots)</summary>
 
 <br>
 
@@ -318,7 +318,7 @@ Brightness, colours, FPS limit and the overlays work next to the game, not in it
 <details>
 <summary><b>Do I need Pro?</b></summary>
 
-No. Free covers what most players need: profiles on a key, colours and FPS limit per game, the G-SYNC / FreeSync setup. Pro adds sound, crosshair, Auto-Brightness and Autorun; *Pro + All Modules* adds every module.
+No. Free covers what most players need: profiles on a key, colours and FPS limit per game, the G-SYNC / FreeSync setup. Pro adds sound, crosshair, Auto-Brightness, the performance display and Autorun; *Pro + All Modules* adds every module.
 
 </details>
 
@@ -454,7 +454,7 @@ BrightRaider verändert **keine** Spieldateien und keinen Spielspeicher, injizie
 
 **Funktioniert es mit anderen Spielen?** Ja — BrightRaider ändert die Anzeige, nicht das Spiel.
 
-**Brauche ich Pro?** Nein. Free deckt ab, was die meisten brauchen: Profile auf Taste, Farben und FPS-Limit pro Spiel, G-SYNC / FreeSync. Pro bringt Sound, Fadenkreuz, Auto-Helligkeit und Autorun; *Pro + alle Module* dazu jedes Modul.
+**Brauche ich Pro?** Nein. Free deckt ab, was die meisten brauchen: Profile auf Taste, Farben und FPS-Limit pro Spiel, G-SYNC / FreeSync. Pro bringt Sound, Fadenkreuz, Auto-Helligkeit, Leistungsanzeige und Autorun; *Pro + alle Module* dazu jedes Modul.
 
 **Fadenkreuz oder Map Scanner sind nicht zu sehen.** Stell das Spiel auf **randloses Fenster** — über exklusivem Vollbild zeichnet Windows nichts.
 
