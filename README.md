@@ -13,11 +13,7 @@ One EXE under 7 MB, nothing to install, ready the moment you start it. Works wit
 
 ## 🆕 What's new
 
-**V1.7 — your sound, your controller, your numbers:** controller buttons work as keys, ChatMix sets the game against your voice chat, the game gets quieter while someone talks, a small display shows frames per second and your graphics card, and your monitor's real brightness can follow the game. Encounters, a new module, answers the question after a suspicious death. [Release notes](https://gitlab.com/BrightRaider/BrightRaider/-/releases/v1.7.0) · [Changelog](docs/CHANGELOG_PUBLIC.txt)
-
-**V1.6 — every game:** Rewind keeps the last minutes of your game for a clip on one key, Playtime shows how long you play, Helldivers 2 comes as a preview, Night colours warm up your desktop in the evening, and every game can have its own resolution, refresh rate and borderless window. New modules now find you, and modules keep themselves up to date. [Release notes](https://gitlab.com/BrightRaider/BrightRaider/-/releases/v1.6.0)
-
-**V1.5:** finds your installed games, a PC check for the Windows settings that matter in games, no standby and no language switch mid-game, and you see which window took your game away. [Release notes](https://gitlab.com/BrightRaider/BrightRaider/-/releases/v1.5.0)
+**V1.7 — your sound, your controller, your numbers:** controller buttons work as keys, ChatMix sets the game against your voice chat, the game gets quieter while someone talks, a small display shows frames per second and your graphics card, and your monitor's real brightness can follow the game. Encounters, a new module, answers the question after a suspicious death. [Release notes](https://gitlab.com/BrightRaider/BrightRaider/-/releases/v1.7.0) · [Everything before it](docs/CHANGELOG_PUBLIC.txt)
 
 ## Before / After
 
@@ -380,11 +376,7 @@ Eine EXE unter 7 MB, nichts zu installieren, sofort nach dem Start bereit. Für 
 
 ### 🆕 Neu
 
-**V1.7 — dein Ton, dein Controller, deine Zahlen:** Controller-Tasten gehen als Tasten, ChatMix stellt das Spiel gegen deinen Voice-Chat, das Spiel wird leiser, wenn jemand spricht, eine kleine Anzeige zeigt Bilder pro Sekunde und deine Grafikkarte, und die echte Helligkeit deines Monitors kann dem Spiel folgen. Encounters, ein neues Modul, beantwortet die Frage nach einem verdächtigen Tod. [Release Notes](https://gitlab.com/BrightRaider/BrightRaider/-/releases/v1.7.0) · [Changelog](docs/CHANGELOG_PUBLIC.txt)
-
-**V1.6 — jedes Spiel:** Rewind hält die letzten Minuten deines Spiels für einen Clip auf einer Taste bereit, Playtime zeigt, wie lange du spielst, Helldivers 2 kommt als Vorschau, Night colours machen den Desktop abends wärmer, und jedes Spiel kann seine eigene Auflösung, Bildwiederholrate und ein randloses Fenster haben. Neue Module finden dich jetzt, und Module halten sich selbst aktuell. [Release Notes](https://gitlab.com/BrightRaider/BrightRaider/-/releases/v1.6.0)
-
-**V1.5:** findet deine installierten Spiele, ein PC-Check für die Windows-Einstellungen, die im Spiel zählen, kein Standby und kein Sprachwechsel mitten im Spiel, und du siehst, welches Fenster dir das Spiel weggenommen hat. [Release Notes](https://gitlab.com/BrightRaider/BrightRaider/-/releases/v1.5.0)
+**V1.7 — dein Ton, dein Controller, deine Zahlen:** Controller-Tasten gehen als Tasten, ChatMix stellt das Spiel gegen deinen Voice-Chat, das Spiel wird leiser, wenn jemand spricht, eine kleine Anzeige zeigt Bilder pro Sekunde und deine Grafikkarte, und die echte Helligkeit deines Monitors kann dem Spiel folgen. Encounters, ein neues Modul, beantwortet die Frage nach einem verdächtigen Tod. [Release Notes](https://gitlab.com/BrightRaider/BrightRaider/-/releases/v1.7.0) · [Alles davor](docs/CHANGELOG_PUBLIC.txt)
 
 ### Warum BrightRaider?
 
