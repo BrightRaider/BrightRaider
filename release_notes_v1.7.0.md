@@ -1,8 +1,5 @@
-# BrightRaider V1.7
-
 Your controller, your voice chat and your numbers. Settings, profiles, keys and your license carry over, no re-activation needed.
 
-<!-- STABLE: 1.6 was never a stable release, so most players come from 1.5 and see both at once. -->
 Coming from V1.5? You also get everything from [V1.6](https://github.com/BrightRaider/BrightRaider/releases/tag/v1.6.0): Rewind for clips, Playtime, Helldivers 2 as a preview, night colours, and resolution, refresh rate and a borderless window per game.
 
 ## What's new
@@ -32,9 +29,13 @@ It works with Xbox controllers and every other one that Windows shows as an Xbox
 
 Both are on the *Audio* page and end with the game.
 
+<img src="https://raw.githubusercontent.com/BrightRaider/BrightRaider/main/assets/screenshots/v1.7/settings-audio.png" alt="Audio page with ChatMix and Game quieter while someone talks" width="760">
+
 ## Performance display (Pro)
 
 Frames per second, how busy your graphics card is and its temperature, small in a corner of the game. One key shows or hides it, and every game remembers. It's off until you want it. Like any overlay it can cost G-SYNC while it shows.
+
+<img src="https://raw.githubusercontent.com/BrightRaider/BrightRaider/main/assets/screenshots/v1.7/settings-performance.png" alt="Performance page with the performance display" width="760">
 
 ## The monitor's own brightness per game (Pro)
 
@@ -47,6 +48,8 @@ You die and something feels off. Press your key on the player's Steam profile or
 - A watchlist of everyone you met, with your note, a screenshot and the Rewind clip if Rewind was recording.
 - You're told when someone from your list gets banned.
 - Everything stays on your PC. Nothing is posted unless you click it.
+
+<img src="https://raw.githubusercontent.com/BrightRaider/BrightRaider/main/assets/screenshots/v1.7/settings-encounters.png" alt="Encounters page" width="760">
 
 [How it works](https://github.com/BrightRaider/BrightRaider/blob/main/docs/modules/encounters/README.md)
 
@@ -78,8 +81,7 @@ You die and something feels off. Press your key on the player's Steam profile or
 
 ## Pro and modules
 
-<!-- RC ONLY. At the stable release, replace the next line with: From V1.7: -->
-The shop doesn't change with this test version. *Pro + All Modules* stays at €7.99 until V1.7 is released. After that:
+From V1.7:
 
 - **Pro**, every Pro tool of the app: €5.99 once (unchanged)
 - **Pro + All Modules**, the app and every module, future ones included: €8.99 once
@@ -91,7 +93,7 @@ If you already have Pro + All Modules, or Pro from before V1.5, every module is 
 
 Prices only go up in big steps and never down. The next step comes with V2.0.
 
-<!-- STABLE ONLY (ADR 0030, 0060): the one line about the hidden secret goes here. -->
+🥚 **One more thing:** V1.7 hides a secret in the settings. The first three to find it get Pro + All Modules.
 
 ---
 

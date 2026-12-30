@@ -202,8 +202,7 @@ layout).
   (*App & License*, also Ctrl + / −) makes everything 70–150 % as large; on a
   wide window the cards sit side by side.
 - **Report a problem…** (*App & License*) puts your version, system and the end
-  of the log together and opens a new issue for you to check and send
- .
+  of the log together and opens a new issue for you to check and send.
 
 **Modules**: the Arc Raiders tools are a module. Switch it on in
 the setup or on *Modules → Arc Raiders*, and BrightRaider downloads it (9 MB)
@@ -988,8 +987,7 @@ Run the setup…* (dort wählst du auch ein anderes Tastaturlayout).
   **Größe** (*App & License*, auch Strg + / −) macht alles 70–150 % groß; im
   breiten Fenster stehen die Karten nebeneinander.
 - **Report a problem…** (*App & License*) stellt Version, System und das Ende
-  des Logs zusammen und öffnet ein neues Issue, das du prüfst und abschickst
- .
+  des Logs zusammen und öffnet ein neues Issue, das du prüfst und abschickst.
 
 **Module**: Die Arc-Raiders-Werkzeuge sind ein Modul. Im
 Einrichtungsassistenten oder unter *Modules → Arc Raiders* einschalten, und

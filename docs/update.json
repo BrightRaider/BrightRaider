@@ -86,6 +86,34 @@
       "on": false,
       "image": "assets/modules/rewind.png"
     },
+    "encounters": {
+      "version": "1.7.0",
+      "min_app": "1.7.0",
+      "api": 1,
+      "name": "Encounters",
+      "enabled_key": "EncountersMode",
+      "desc": "After a suspicious death: know in seconds whether you met the player before, whether they are banned, and what their Steam profile says.",
+      "tools": [
+        [
+          "One key",
+          "Reads the Steam profile in the overlay or the player's name on screen, in any game"
+        ],
+        [
+          "Clear answer",
+          "A coloured toast: high risk or looks legit, with the reasons"
+        ],
+        [
+          "Watchlist",
+          "Everyone you met, with notes, screenshots and Rewind clips"
+        ],
+        [
+          "Ban watch",
+          "Tells you when someone you logged gets banned"
+        ]
+      ],
+      "on": false,
+      "image": "assets/modules/encounters.png"
+    },
     "helldivers_2": {
       "version": "1.6.0",
       "min_app": "1.6.0",
