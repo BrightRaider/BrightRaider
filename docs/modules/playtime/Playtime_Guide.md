@@ -12,7 +12,7 @@ Playtime is a module of BrightRaider. The module's overview is on [its page](REA
 
 1. Every second Playtime looks at the window in front.
 2. If it is a game BrightRaider knows, that time counts for the game. Launchers and stores (Steam, Epic, …) don't count as playing.
-3. After 3 minutes without mouse or keyboard, the time counts as away, not as playing.
+3. After 3 minutes without mouse, keyboard or controller, the time counts as away, not as playing.
 4. Each day is saved to `%APPDATA%\BrightRaider\playtime_data.json`. The last 60 days are kept.
 5. If you set limits, Playtime compares today's time with them and gives you a note when one is near or reached.
 
@@ -38,7 +38,7 @@ Nothing is sent anywhere. Out of the box Playtime counts only games and stores n
 
 ## In the Game
 
-The **In-Game Mini-HUD** shows a small line in a corner of your game, for example *Today: 1h 20m*. With a gaming limit set it also shows the limit and how much of it you used. The colour tells you where you are:
+Switch on the **In-Game Mini-HUD** (off by default) for a small line in a corner of your game, for example *Today: 1h 20m*. With a gaming limit set it also shows the limit and how much of it you used. The colour tells you where you are:
 
 | Colour | Meaning |
 |---|---|
@@ -46,7 +46,7 @@ The **In-Game Mini-HUD** shows a small line in a corner of your game, for exampl
 | Amber | 80 % or more |
 | Red | limit reached |
 
-Switch it off under **In-Game Mini-HUD**, or move it under *Advanced → In-Game HUD Corner*.
+Move it under *Advanced → In-Game HUD Corner*.
 
 The **Playtime toast key** (none by default) shows your current session and today's time as a short note, whenever you want to know.
 
@@ -63,7 +63,7 @@ The **Playtime toast key** (none by default) shows your current session and toda
 | Total Screen Time | 0 (off) | Hours per day across all programs |
 | Break Reminder | 0 (off) | A note after this many minutes of continuous use |
 | Limit Warning Toasts | on | A note on screen when a limit is reached |
-| In-Game Mini-HUD | on | The small time line in a corner of your game |
+| In-Game Mini-HUD | off | The small time line in a corner of your game |
 
 ### Advanced Configuration & App Limits
 
@@ -77,7 +77,7 @@ The **Playtime toast key** (none by default) shows your current session and toda
 | Social & Chat Limit | 0 (off) | Hours per day in chat programs (needs *Track all applications*) |
 | Track all applications | off | Counts other programs too, sorted into web, chat, media and more |
 | Save window titles | off | Keeps window titles (tabs, documents, chats) for the *Window Titles* view and the exports |
-| AFK detection timeout | 180 s | Seconds without mouse or keyboard before the time counts as away |
+| AFK detection timeout | 180 s | Seconds without mouse, keyboard or controller before the time counts as away |
 | Alert Sound | on | A soft tone when a limit is reached |
 | Pause tracking | off | Stops counting until you switch it off again, without switching the module off |
 | Reset Today's Records | | Clears today's numbers |

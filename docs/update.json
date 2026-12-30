@@ -3,15 +3,15 @@
   "schema": 1,
   "channels": {
     "1": {
-      "version": "1.5.0",
-      "tag": "v1.5.0",
-      "url": "https://github.com/BrightRaider/BrightRaider/releases/tag/v1.5.0",
+      "version": "1.7.0",
+      "tag": "v1.7.0",
+      "url": "https://github.com/BrightRaider/BrightRaider/releases/tag/v1.7.0",
       "notice": ""
     }
   },
   "modules": {
     "arc_raiders": {
-      "version": "1.6.0",
+      "version": "1.7.0",
       "min_app": "1.4.0",
       "api": 1,
       "name": "Arc Raiders",
@@ -38,7 +38,7 @@
       "image": "assets/modules/arc_raiders.png"
     },
     "playtime": {
-      "version": "1.6.0",
+      "version": "1.7.0",
       "min_app": "1.6.0",
       "api": 1,
       "name": "Playtime",
@@ -63,7 +63,7 @@
       "image": "assets/modules/playtime.png"
     },
     "rewind": {
-      "version": "1.6.0",
+      "version": "1.7.0",
       "min_app": "1.6.0",
       "api": 1,
       "name": "Rewind",
@@ -115,7 +115,7 @@
       "image": "assets/modules/encounters.png"
     },
     "helldivers_2": {
-      "version": "1.6.0",
+      "version": "1.7.0",
       "min_app": "1.6.0",
       "api": 1,
       "name": "Helldivers 2",

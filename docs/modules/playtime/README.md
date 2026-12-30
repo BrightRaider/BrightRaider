@@ -21,13 +21,12 @@ BrightRaider runs — no second program, nothing sent anywhere.
 
 - **Your time at a glance** — today, 7 or 30 days: time per game and a
   24-hour view of when you played.
-- **Away from the PC** — after 3 minutes without mouse or keyboard (you can
+- **Away from the PC** — after 3 minutes without mouse, keyboard or controller (you can
   change that) the time counts as away, not as playing.
 - **Launchers aren't playing** — browsing a store or waiting in a lobby is
   told apart from playing.
-- **In the game** — a small timer in a corner shows today's time (green, amber
-  from 80 % of a limit, red when it's reached). Switch it off if you don't want
-  it. A key of your own (none by default) shows today's time as a short note.
+- **In the game** — if you switch it on, a small timer in a corner shows today's
+  time (green, amber from 80 % of a limit, red when it's reached). A key of your own (none by default) shows today's time as a short note.
 
 ### Private from the start
 
@@ -73,13 +72,12 @@ während BrightRaider läuft — kein zweites Programm, nichts wird verschickt.
 
 - **Deine Zeit auf einen Blick** — heute, 7 oder 30 Tage: Zeit pro Spiel und ein
   24-Stunden-Verlauf, wann du gespielt hast.
-- **Weg vom PC** — nach 3 Minuten ohne Maus oder Tastatur (einstellbar) zählt
+- **Weg vom PC** — nach 3 Minuten ohne Maus, Tastatur oder Controller (einstellbar) zählt
   die Zeit als abwesend, nicht als Spielen.
 - **Launcher sind kein Spielen** — im Store stöbern oder in der Lobby warten
   wird vom Spielen unterschieden.
-- **Im Spiel** — ein kleiner Zähler in einer Ecke zeigt die heutige Zeit (grün,
-  ab 80 % eines Limits gelb, rot, wenn es erreicht ist). Schalte ihn aus, wenn du
-  ihn nicht willst. Eine eigene Taste (vorab keine) zeigt die heutige Zeit als
+- **Im Spiel** — wenn du ihn einschaltest, zeigt ein kleiner Zähler in einer Ecke
+  die heutige Zeit (grün, ab 80 % eines Limits gelb, rot, wenn es erreicht ist). Eine eigene Taste (vorab keine) zeigt die heutige Zeit als
   kurzen Hinweis.
 
 ### Privat ab Werk

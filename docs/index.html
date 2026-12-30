@@ -1150,10 +1150,15 @@ footer {
   .hero { padding: 100px 20px 60px; }
   .section, .faq-section, .hotkeys-section, .cta-section { padding: 60px 20px; }
   .pro-section, .cheat-section, .pricing-section { padding: 60px 20px; }
-  .how-grid, .pro-grid { grid-template-columns: 1fr; }
+  .how-grid, .pro-grid, .testimonials-grid { grid-template-columns: 1fr; }
+  .testimonials-section { padding: 60px 20px; }
   .pricing-grid { grid-template-columns: 1fr; }
   .cheat-inner { grid-template-columns: 1fr; gap: 40px; }
-  .hero-stats { gap: 24px; }
+  .version-banner { flex-direction: column; align-items: flex-start; padding-left: 20px; padding-right: 20px; }
+  .hero-stats { gap: 24px; flex-wrap: wrap; }
+  .sticky-cta { padding: 12px 16px; }
+  .sticky-cta > div:first-child, .sticky-cta .btn-secondary { display: none; }
+  .sticky-cta-buttons { width: 100%; justify-content: space-between; }
   footer { padding: 30px 20px; flex-direction: column; align-items: flex-start; }
   .pro-header { flex-direction: column; align-items: flex-start; }
 }
@@ -1184,7 +1189,7 @@ footer {
       <li><a href="#pro" data-en="Pro Features" data-de="Pro Features">Pro Features</a></li>
       <li><a href="#pricing" data-en="Pricing" data-de="Preise">Pricing</a></li>
       <li><a href="https://github.com/BrightRaider/BrightRaider" target="_blank">GitHub</a></li>
-      <li><a href="https://brightraider.lemonsqueezy.com/checkout/buy/bf871daf-c96e-44ae-92b1-59ca7c1556d3" class="nav-cta" data-en="Get Pro + All Modules — €7.99" data-de="Pro + alle Module — €7.99">Get Pro + All Modules — €7.99</a></li>
+      <li><a href="https://brightraider.lemonsqueezy.com/checkout/buy/bf871daf-c96e-44ae-92b1-59ca7c1556d3" class="nav-cta" data-en="Get Pro + All Modules — €8.99" data-de="Pro + alle Module — €8.99">Get Pro + All Modules — €8.99</a></li>
     </ul>
     <div class="lang-toggle">
       <button class="lang-btn active" id="lang-en" onclick="setLang('en')">EN</button>
@@ -1204,7 +1209,7 @@ footer {
   </p>
   <div class="hero-buttons fade-up fade-up-3">
     <a href="https://brightraider.lemonsqueezy.com/checkout/buy/bf871daf-c96e-44ae-92b1-59ca7c1556d3" class="btn-primary">
-      <span data-en="Get Pro + All Modules — €7.99" data-de="Pro + alle Module — €7.99">Get Pro + All Modules — €7.99</span>
+      <span data-en="Get Pro + All Modules — €8.99" data-de="Pro + alle Module — €8.99">Get Pro + All Modules — €8.99</span>
     </a>
     <a href="https://gitlab.com/BrightRaider/BrightRaider/-/releases/permalink/latest" class="btn-secondary">
       <span data-en="↓ Download Free" data-de="↓ Kostenlos laden">↓ Download Free</span>
@@ -1224,8 +1229,8 @@ footer {
       <span class="stat-label" data-en="Bans Traced to BR" data-de="Bans nachweislich durch BR">Bans Traced to BR</span>
     </div>
     <div class="stat">
-      <span class="stat-num">EAC <span class="green">✓</span></span>
-      <span class="stat-label" data-en="Anti-Cheat Safe" data-de="Anti-Cheat Sicher">Anti-Cheat Safe</span>
+      <span class="stat-num">QoL <span class="green">✓</span></span>
+      <span class="stat-label" data-en="Quality of Life Only" data-de="Nur Quality of Life">Quality of Life Only</span>
     </div>
     <div class="stat">
       <span class="stat-num">€5<span class="accent">.99</span></span>
@@ -1236,13 +1241,14 @@ footer {
 
 <!-- VERSION BANNER -->
 <div class="version-banner">
-  <span class="version-tag">V1.5.0 — Out now</span>
+  <span class="version-tag">V1.7.0 — Out now</span>
   <div class="version-items">
-    <span class="version-item"><strong data-en="New" data-de="Neu">New</strong> <span data-en="Find my games — Steam, Epic, GOG, Battle.net, Ubisoft and Riot in every game list" data-de="Spiele finden — Steam, Epic, GOG, Battle.net, Ubisoft und Riot in jeder Spielauswahl">Find my games — Steam, Epic, GOG, Battle.net, Ubisoft and Riot in every game list</span></span>
-    <span class="version-item"><strong data-en="New" data-de="Neu">New</strong> <span data-en="PC check — the Windows settings that matter in games, one click to set, one to put back" data-de="PC-Check — die Windows-Einstellungen, die im Spiel zählen, ein Klick zum Setzen, einer zurück">PC check — the Windows settings that matter in games, one click to set, one to put back</span></span>
-    <span class="version-item"><strong data-en="New" data-de="Neu">New</strong> <span data-en="No standby and no language switch mid-game, and you see which window took your game away" data-de="Kein Standby und kein Sprachwechsel mitten im Spiel, und du siehst, welches Fenster dir das Spiel weggenommen hat">No standby and no language switch mid-game, and you see which window took your game away</span></span>
+    <span class="version-item"><strong data-en="New" data-de="Neu">New</strong> <span data-en="Controller buttons work as keys, for every tool" data-de="Controller-Tasten gehen als Tasten, für jedes Werkzeug">Controller buttons work as keys, for every tool</span></span>
+    <span class="version-item"><strong data-en="New" data-de="Neu">New</strong> <span data-en="ChatMix, and the game quieter by itself while someone talks" data-de="ChatMix, und das Spiel von selbst leiser, wenn jemand spricht">ChatMix, and the game quieter by itself while someone talks</span></span>
+    <span class="version-item"><strong data-en="New" data-de="Neu">New</strong> <span data-en="Performance display, your monitor’s real brightness per game, and Encounters: who was that player?" data-de="Leistungsanzeige, die echte Monitor-Helligkeit pro Spiel, und Encounters: Wer war dieser Spieler?">Performance display, your monitor’s real brightness per game, and Encounters: who was that player?</span></span>
+    <span class="version-item"><strong data-en="Also" data-de="Auch">Also</strong> <span data-en="From V1.6: Rewind for clips, Playtime, Night colours, resolution and borderless window per game" data-de="Aus V1.6: Rewind für Clips, Playtime, Night colours, Auflösung und randloses Fenster pro Spiel">From V1.6: Rewind for clips, Playtime, Night colours, resolution and borderless window per game</span></span>
   </div>
-  <a href="https://gitlab.com/BrightRaider/BrightRaider/-/releases/v1.5.0" target="_blank" class="version-link" data-en="Download V1.5.0 →" data-de="V1.5.0 laden →">Download V1.5.0 →</a>
+  <a href="https://gitlab.com/BrightRaider/BrightRaider/-/releases/v1.7.0" target="_blank" class="version-link" data-en="Download V1.7.0 →" data-de="V1.7.0 laden →">Download V1.7.0 →</a>
   <a href="https://gitlab.com/BrightRaider/BrightRaider/-/blob/main/docs/CHANGELOG_PUBLIC.txt" target="_blank" class="version-link" data-en="Full Changelog →" data-de="Vollständiger Changelog →">Full Changelog →</a>
 </div>
 
@@ -1314,8 +1320,8 @@ footer {
   <div class="how-grid">
     <div class="how-item">
       <div class="how-num">01</div>
-      <div class="how-title" data-en="Unpack and run" data-de="Entpacken und starten">Unpack and run</div>
-      <p class="how-text" data-en="Unpack the ZIP anywhere and double-click BrightRaider.exe. A tray icon appears. Nothing installed, nothing in startup unless you want it. The Arc Raiders module is in the ZIP too (folder plugins next to the EXE)." data-de="ZIP irgendwo entpacken, BrightRaider.exe doppelklicken. Ein Tray-Icon erscheint. Nichts installiert, nichts beim Start — wenn du es nicht willst. Das Arc-Raiders-Modul ist mit in der ZIP (Ordner plugins neben der EXE).">Unpack the ZIP anywhere and double-click BrightRaider.exe. A tray icon appears. Nothing installed, nothing in startup unless you want it. The Arc Raiders module is in the ZIP too (folder plugins next to the EXE).</p>
+      <div class="how-title" data-en="Run the EXE" data-de="EXE starten">Run the EXE</div>
+      <p class="how-text" data-en="Double-click. A tray icon appears. Nothing installed, nothing in startup unless you want it. One EXE under 7 MB — nothing else needed." data-de="Doppelklick. Ein Tray-Icon erscheint. Nichts installiert, nichts beim Start — wenn du es nicht willst. Eine EXE unter 7 MB — sonst nichts nötig.">Double-click. A tray icon appears. Nothing installed, nothing in startup unless you want it. One EXE under 7 MB — nothing else needed.</p>
     </div>
     <div class="how-item">
       <div class="how-num">02</div>
@@ -1340,7 +1346,7 @@ footer {
       <h2 class="section-title" data-en="The PC features<br>Arc Raiders forgot." data-de="Die PC-Features, die<br>Arc Raiders vergessen hat.">The PC features<br>Arc Raiders forgot.</h2>
     </div>
     <a href="https://brightraider.lemonsqueezy.com/checkout/buy/bf871daf-c96e-44ae-92b1-59ca7c1556d3" class="btn-primary" style="white-space:nowrap; flex-shrink:0;">
-      <span data-en="Get Pro + All Modules — €7.99" data-de="Pro + alle Module — €7.99">Get Pro + All Modules — €7.99</span>
+      <span data-en="Get Pro + All Modules — €8.99" data-de="Pro + alle Module — €8.99">Get Pro + All Modules — €8.99</span>
     </a>
   </div>
 
@@ -1373,7 +1379,17 @@ footer {
     <div class="pro-card">
       <div class="pro-card-icon" data-en="Module" data-de="Modul">Module</div>
       <div class="pro-card-title" data-en="The Arc Raiders module" data-de="Das Arc-Raiders-Modul">The Arc Raiders module</div>
-      <p class="pro-card-text" data-en="Map Scanner, QuickSelect, QuickSave and the Autoscrapper come as one module. It comes in the download's ZIP — switch it on in the setup; it keeps itself up to date and is not even loaded when it is off. The Autoscrapper knows the items of the 2.0 update. <a href='https://gitlab.com/BrightRaider/BrightRaider/-/blob/main/docs/modules/arc-raiders/README.md' target='_blank'>Everything about the module →</a>" data-de="Karten-Scanner, QuickSelect, QuickSave und der Autoscrapper kommen als ein Modul. Es liegt mit in der ZIP — in der Einrichtung einschalten; es hält sich aktuell und wird ausgeschaltet gar nicht erst geladen. Der Autoscrapper kennt die Items aus dem Update 2.0. <a href='https://gitlab.com/BrightRaider/BrightRaider/-/blob/main/docs/modules/arc-raiders/README.md' target='_blank'>Alles zum Modul →</a>">Map Scanner, QuickSelect, QuickSave and the Autoscrapper come as one module. It comes in the download's ZIP — switch it on in the setup; it keeps itself up to date and is not even loaded when it is off. The Autoscrapper knows the items of the 2.0 update. <a href="https://gitlab.com/BrightRaider/BrightRaider/-/blob/main/docs/modules/arc-raiders/README.md" target="_blank">Everything about the module →</a></p>
+      <p class="pro-card-text" data-en="Map Scanner, QuickSelect, QuickSave and the Autoscrapper come as one module. Switch it on in the setup: it downloads itself, keeps itself up to date and is not even loaded when it is off. <a href='https://gitlab.com/BrightRaider/BrightRaider/-/blob/main/docs/modules/arc-raiders/README.md' target='_blank'>Everything about the module →</a>" data-de="Karten-Scanner, QuickSelect, QuickSave und der Autoscrapper kommen als ein Modul. In der Einrichtung einschalten: Es lädt sich selbst, hält sich aktuell und wird ausgeschaltet gar nicht erst geladen. <a href='https://gitlab.com/BrightRaider/BrightRaider/-/blob/main/docs/modules/arc-raiders/README.md' target='_blank'>Alles zum Modul →</a>">Map Scanner, QuickSelect, QuickSave and the Autoscrapper come as one module. Switch it on in the setup: it downloads itself, keeps itself up to date and is not even loaded when it is off. <a href="https://gitlab.com/BrightRaider/BrightRaider/-/blob/main/docs/modules/arc-raiders/README.md" target="_blank">Everything about the module →</a></p>
+    </div>
+    <div class="pro-card">
+      <div class="pro-card-icon" data-en="Clips" data-de="Clips">Clips</div>
+      <div class="pro-card-title" data-en="Rewind" data-de="Rewind">Rewind</div>
+      <p class="pro-card-text" data-en="Alt+F2 and the last minutes of your game are a clip — recorded by your graphics card, only in games, only your game&#39;s sound. Mark moments, cut without losing quality, copy a small version for Discord." data-de="Alt+F2, und die letzten Minuten deines Spiels sind ein Clip — von der Grafikkarte aufgenommen, nur im Spiel, nur mit dem Ton deines Spiels. Momente markieren, ohne Qualitätsverlust schneiden, eine kleine Version für Discord kopieren.">Alt+F2 and the last minutes of your game are a clip — recorded by your graphics card, only in games, only your game&#39;s sound. Mark moments, cut without losing quality, copy a small version for Discord.</p>
+    </div>
+    <div class="pro-card">
+      <div class="pro-card-icon" data-en="Preview" data-de="Vorschau">Preview</div>
+      <div class="pro-card-title" data-en="Helldivers 2" data-de="Helldivers 2">Helldivers 2</div>
+      <p class="pro-card-text" data-en="Stratagems on a key of your own: one press opens the list, enters the code and closes it. A preview — off until you switch it on." data-de="Stratageme auf einer eigenen Taste: Ein Druck öffnet die Liste, gibt den Code ein und schließt sie. Eine Vorschau — aus, bis du sie einschaltest.">Stratagems on a key of your own: one press opens the list, enters the code and closes it. A preview — off until you switch it on.</p>
     </div>
     <div class="pro-card">
       <div class="pro-card-icon" data-en="Move" data-de="Bewegung">Move</div>
@@ -1383,7 +1399,7 @@ footer {
     <div class="pro-card">
       <div class="pro-card-icon" data-en="Visual" data-de="Visuell">Visual</div>
       <div class="pro-card-title" data-en="Crosshair Overlay" data-de="Crosshair-Overlay">Crosshair Overlay</div>
-      <p class="pro-card-text" data-en="A persistent crosshair, always centered, click-through so it never gets in the way. 6 styles: Cross, Dot+Ring, T-Shape, Dot, Ring, Cross-with-gap. Optional outline for visibility on bright backgrounds. Rendered above the game — EAC-safe, same mechanism as Discord and GeForce overlays." data-de="Ein dauerhaftes Fadenkreuz, immer zentriert, click-through damit es nie stört. 6 Stile: Cross, Dot+Ring, T-Shape, Dot, Ring, Cross-with-gap. Optionaler Outline für Sichtbarkeit auf hellen Hintergründen. EAC-sicher — gleicher Mechanismus wie Discord und GeForce Overlays.">A persistent crosshair, always centered, click-through so it never gets in the way. 6 styles: Cross, Dot+Ring, T-Shape, Dot, Ring, Cross-with-gap. Optional outline for bright backgrounds. EAC-safe — same mechanism as Discord and GeForce overlays.</p>
+      <p class="pro-card-text" data-en="A persistent crosshair, always centered, click-through so it never gets in the way. 6 styles: Cross, Dot+Ring, T-Shape, Dot, Ring, Cross-with-gap. Optional outline for visibility on bright backgrounds. Drawn above the game, the same mechanism as Discord and GeForce overlays; set the game to borderless." data-de="Ein dauerhaftes Fadenkreuz, immer zentriert, click-through damit es nie stört. 6 Stile: Cross, Dot+Ring, T-Shape, Dot, Ring, Cross-with-gap. Optionaler Outline für Sichtbarkeit auf hellen Hintergründen. Über dem Spiel gezeichnet, wie die Overlays von Discord und GeForce; stell das Spiel auf randlos.">A persistent crosshair, always centered, click-through so it never gets in the way. 6 styles: Cross, Dot+Ring, T-Shape, Dot, Ring, Cross-with-gap. Optional outline for bright backgrounds. Drawn above the game, the same mechanism as Discord and GeForce overlays; set the game to borderless.</p>
     </div>
     <div class="pro-card">
       <div class="pro-card-icon" data-en="Audio" data-de="Audio">Audio</div>
@@ -1469,7 +1485,7 @@ footer {
     <div>
       <div class="section-label" data-en="Safety" data-de="Sicherheit">Safety</div>
       <h2 class="cheat-title" data-en="Is this cheating?<br><span class='green'>No.</span>" data-de="Ist das Cheaten?<br><span class='green'>Nein.</span>">Is this cheating?<br><span class="green">No.</span></h2>
-      <p class="cheat-text" data-en="BrightRaider adjusts your display output — the same as changing your monitor brightness or using NVIDIA Control Panel. Nothing is read from the game, nothing is written to game memory, nothing is injected." data-de="BrightRaider passt deine Display-Ausgabe an — dasselbe wie das Ändern der Monitor-Helligkeit oder die Verwendung des NVIDIA Control Panels. Nichts wird aus dem Spiel gelesen, nichts in den Spielspeicher geschrieben, nichts injiziert.">BrightRaider adjusts your display output — the same as changing your monitor brightness or using NVIDIA Control Panel. Nothing is read from the game, nothing is written to game memory, nothing is injected.</p>
+      <p class="cheat-text" data-en="BrightRaider works next to your game, never inside it: colours, brightness and sound go through Windows and your graphics driver, like your monitor settings or NVIDIA Control Panel. All of it is quality of life. It takes work off your hands and harms nobody you play against. The few tools that press keys for you are optional, each with its own switch." data-de="BrightRaider arbeitet neben deinem Spiel, nie darin: Farben, Helligkeit und Ton laufen über Windows und deinen Grafiktreiber, wie deine Monitor-Einstellungen oder das NVIDIA Control Panel. Alles davon ist Quality of Life. Es nimmt dir Arbeit ab und schadet niemandem, gegen den du spielst. Die wenigen Werkzeuge, die Tasten für dich drücken, sind optional, jedes mit eigenem Schalter.">BrightRaider works next to your game, never inside it: colours, brightness and sound go through Windows and your graphics driver, like your monitor settings or NVIDIA Control Panel. All of it is quality of life. It takes work off your hands and harms nobody you play against. The few tools that press keys for you are optional, each with its own switch.</p>
       <ul class="check-list">
         <li><span class="cr">✕</span> <span data-en="No game file modification" data-de="Keine Spieldatei-Änderung">No game file modification</span></li>
         <li><span class="cr">✕</span> <span data-en="No DLL injection" data-de="Keine DLL-Injektion">No DLL injection</span></li>
@@ -1484,23 +1500,26 @@ footer {
     <div>
       <div class="cheat-badges">
         <div class="cheat-badge-row">
-          <span class="cheat-badge-name">Easy Anti-Cheat</span>
-          <span class="badge-safe" data-en="✓ Safe" data-de="✓ Sicher">✓ Safe</span>
+          <span class="cheat-badge-name" data-en="Colours and FPS limit" data-de="Farben und FPS-Limit">Colours and FPS limit</span>
+          <span class="badge-safe" data-en="✓ Next to the game" data-de="✓ Neben dem Spiel">✓ Next to the game</span>
         </div>
         <div class="cheat-badge-row">
-          <span class="cheat-badge-name">BattlEye</span>
-          <span class="badge-safe" data-en="✓ Safe" data-de="✓ Sicher">✓ Safe</span>
+          <span class="cheat-badge-name" data-en="Crosshair and displays" data-de="Fadenkreuz und Anzeigen">Crosshair and displays</span>
+          <span class="badge-safe" data-en="✓ Drawn above it" data-de="✓ Nur darübergelegt">✓ Drawn above it</span>
         </div>
         <div class="cheat-badge-row">
-          <span class="cheat-badge-name">Vanguard</span>
-          <span class="badge-safe" data-en="✓ Safe" data-de="✓ Sicher">✓ Safe</span>
+          <span class="cheat-badge-name" data-en="Sound" data-de="Ton">Sound</span>
+          <span class="badge-safe" data-en="✓ Windows’ own mixer" data-de="✓ Windows’ eigener Mixer">✓ Windows’ own mixer</span>
+        </div>
+        <div class="cheat-badge-row">
+          <span class="cheat-badge-name" data-en="Tools that press keys" data-de="Werkzeuge, die Tasten drücken">Tools that press keys</span>
+          <span class="badge-safe" data-en="✓ Off or on, your choice" data-de="✓ An oder aus, deine Wahl">✓ Off or on, your choice</span>
         </div>
         <div class="cheat-badge-row" style="margin-top: 2px; border-radius: 0 0 4px 4px;">
           <span class="cheat-badge-name" style="color: var(--muted); font-size: 13px;" data-en="5,000+ users, 0 bans traced to BR" data-de="5.000+ Nutzer, 0 Bans nachweislich durch BR">5,000+ users, 0 bans traced to BR</span>
-          <span class="badge-safe" data-en="✓ Verified" data-de="✓ Bestätigt">✓ Verified</span>
         </div>
       </div>
-      <p style="margin-top:16px; font-size:13px; color:var(--muted); line-height:1.6;" data-en='Still unsure? <a href="https://www.virustotal.com/gui/file/5b4332a38b3ca225a7d142df9f8eee8f8d807236737a05c8ba7067180d78e3f8" target="_blank" style="color:var(--accent); text-decoration:none;">Scan the build on VirusTotal</a> — only a couple of the ~68 engines flag it heuristically. Microsoft analysed this exact build on 11 Aug 2026 and reported no positive detection.' data-de='Noch unsicher? <a href="https://www.virustotal.com/gui/file/5b4332a38b3ca225a7d142df9f8eee8f8d807236737a05c8ba7067180d78e3f8" target="_blank" style="color:var(--accent); text-decoration:none;">Build auf VirusTotal prüfen</a> — nur ein paar der ~68 Engines schlagen heuristisch an. Microsoft hat genau diesen Build am 11.8.2026 geprüft und nichts gefunden.'>Still unsure? <a href="https://www.virustotal.com/gui/file/5b4332a38b3ca225a7d142df9f8eee8f8d807236737a05c8ba7067180d78e3f8" target="_blank" style="color:var(--accent); text-decoration:none;">Scan the build on VirusTotal</a> — only a couple of the ~68 engines flag it heuristically. Microsoft analysed this exact build on 11 Aug 2026 and reported no positive detection.</p>
+      <p style="margin-top:16px; font-size:13px; color:var(--muted); line-height:1.6;" data-en='Still unsure? <a href="https://www.virustotal.com/gui/file/dcbe8d880b072b63164576eeaea79bb25a2914d9430e58b144e362bf38072318" target="_blank" style="color:var(--accent); text-decoration:none;">Scan the build on VirusTotal</a> — only a few of the ~70 engines flag it heuristically. Microsoft analysed this exact build in December 2026: not malware.' data-de='Noch unsicher? <a href="https://www.virustotal.com/gui/file/dcbe8d880b072b63164576eeaea79bb25a2914d9430e58b144e362bf38072318" target="_blank" style="color:var(--accent); text-decoration:none;">Build auf VirusTotal prüfen</a> — nur ein paar der ~70 Engines schlagen heuristisch an. Microsoft hat genau diesen Build im Dezember 2026 geprüft: keine Schadsoftware.'>Still unsure? <a href="https://www.virustotal.com/gui/file/dcbe8d880b072b63164576eeaea79bb25a2914d9430e58b144e362bf38072318" target="_blank" style="color:var(--accent); text-decoration:none;">Scan the build on VirusTotal</a> — only a few of the ~70 engines flag it heuristically. Microsoft analysed this exact build in December 2026: not malware.</p>
     </div>
   </div>
 </section>
@@ -1531,9 +1550,13 @@ footer {
         <li class="on"><span class="icon">✓</span> <span data-en="Break Reminder" data-de="Pause-Erinnerung">Break Reminder</span></li>
         <li class="on"><span class="icon">✓</span> <span data-en="Updates in one click" data-de="Updates mit einem Klick">Updates in one click</span></li>
         <li class="on"><span class="icon">✓</span> <span data-en="No Windows key in games, the mouse kept on the game's screen" data-de="Keine Windows-Taste im Spiel, die Maus bleibt auf dem Spielbildschirm">No Windows key in games, the mouse kept on the game's screen</span></li>
+        <li class="on"><span class="icon">✓</span> <span data-en="Controller buttons as keys" data-de="Controller-Tasten als Tasten">Controller buttons as keys</span></li>
         <li class="on"><span class="icon">✓</span> <span data-en="Your microphone on one key" data-de="Dein Mikrofon auf einer Taste">Your microphone on one key</span></li>
 <li class="on"><span class="icon">✓</span> <span data-en="Find my games — Steam, Epic, GOG, Battle.net, Ubisoft, Riot" data-de="Spiele finden — Steam, Epic, GOG, Battle.net, Ubisoft, Riot">Find my games — Steam, Epic, GOG, Battle.net, Ubisoft, Riot</span></li>
 <li class="on"><span class="icon">✓</span> <span data-en="PC check — Windows settings that matter for games" data-de="PC-Check — Windows-Einstellungen, die für Spiele zählen">PC check — Windows settings that matter for games</span></li>
+<li class="on"><span class="icon">✓</span> <span data-en="Night colours — a warm desktop in the evening, your game stays as it is" data-de="Night colours — abends ein warmer Desktop, dein Spiel bleibt, wie es ist">Night colours — a warm desktop in the evening, your game stays as it is</span></li>
+<li class="on"><span class="icon">✓</span> <span data-en="Resolution, refresh rate and borderless window per game" data-de="Auflösung, Bildwiederholrate und randloses Fenster pro Spiel">Resolution, refresh rate and borderless window per game</span></li>
+<li class="on"><span class="icon">✓</span> <span data-en="Playtime — how long you play, private on your PC" data-de="Playtime — wie lange du spielst, privat auf deinem PC">Playtime — how long you play, private on your PC</span></li>
         <li class="off"><span class="icon">—</span> <span data-en="Auto-Brightness" data-de="Auto-Helligkeit">Auto-Brightness</span></li>
         <li class="off"><span class="icon">—</span> <span data-en="QuickSelect, Map Scanner, Autorun…" data-de="QuickSelect, Karten-Scanner, Autorun…">QuickSelect, Map Scanner, Autorun…</span></li>
       </ul>
@@ -1544,7 +1567,7 @@ footer {
     <div class="pricing-card pro">
       <div class="pro-tag" data-en="Recommended" data-de="Empfohlen">Recommended</div>
       <div class="plan-name" data-en="Pro + All Modules" data-de="Pro + alle Module">Pro + All Modules</div>
-      <div class="plan-price"><span class="currency">€</span>7<span style="font-size:32px; color:var(--muted);">.99</span></div>
+      <div class="plan-price"><span class="currency">€</span>8<span style="font-size:32px; color:var(--muted);">.99</span></div>
       <div class="plan-price-sub" data-en="One-time. Every module, the later ones too. No subscription." data-de="Einmalig. Jedes Modul, auch die späteren. Kein Abo.">One-time. Every module, the later ones too. No subscription.</div>
       <div class="plan-divider"></div>
       <ul class="plan-features">
@@ -1555,16 +1578,18 @@ footer {
         <li class="pro-on"><span class="icon">★</span> <span data-en="Map Scanner + Evac Alarm" data-de="Karten-Scanner + Evak-Alarm">Map Scanner + Evac Alarm</span></li>
         <li class="pro-on"><span class="icon">★</span> <span data-en="Autoscrapper — clears your stash by your rules" data-de="Autoscrapper — räumt dein Lager nach deinen Regeln auf">Autoscrapper — clears your stash by your rules</span></li>
         <li class="pro-on"><span class="icon">★</span> <span data-en="Autorun (CapsLock)" data-de="Autorun (CapsLock)">Autorun (CapsLock)</span></li>
-        <li class="pro-on"><span class="icon">★</span> <span data-en="Crosshair Overlay — 6 styles, EAC-safe" data-de="Crosshair-Overlay — 6 Stile, EAC-sicher">Crosshair Overlay — 6 styles, EAC-safe</span></li>
+        <li class="pro-on"><span class="icon">★</span> <span data-en="Crosshair Overlay — 6 styles, on or off per game" data-de="Crosshair-Overlay — 6 Stile, pro Spiel an oder aus">Crosshair Overlay — 6 styles, on or off per game</span></li>
+        <li class="pro-on"><span class="icon">★</span> <span data-en="ChatMix, and the game quieter while someone talks" data-de="ChatMix, und das Spiel leiser, wenn jemand spricht">ChatMix, and the game quieter while someone talks</span></li>
+        <li class="pro-on"><span class="icon">★</span> <span data-en="Performance display — frames per second, graphics card" data-de="Leistungsanzeige — Bilder pro Sekunde, Grafikkarte">Performance display — frames per second, graphics card</span></li>
+        <li class="pro-on"><span class="icon">★</span> <span data-en="Your monitor’s real brightness per game" data-de="Die echte Helligkeit deines Monitors pro Spiel">Your monitor’s real brightness per game</span></li>
         <li class="pro-on"><span class="icon">★</span> <span data-en="Game Mute + Audio Ducking" data-de="Spielton + Audio Ducking">Game Mute + Audio Ducking</span></li>
         <li class="pro-on"><span class="icon">★</span> <span data-en="Mute teammates — one key for Discord &amp; co." data-de="Mitspieler stummschalten — eine Taste für Discord &amp; Co.">Mute teammates — one key for Discord &amp; co.</span></li>
         <li class="pro-on"><span class="icon">★</span> <span data-en="Up to 9 custom profiles + Profile Editor" data-de="Bis zu 9 Profile + Profil-Editor">Up to 9 custom profiles + Profile Editor</span></li>
         <li class="pro-on"><span class="icon">★</span> <span data-en="Calibration Wizard" data-de="Kalibrierungs-Assistent">Calibration Wizard</span></li>
         <li class="pro-on"><span class="icon">★</span> <span data-en="Hz check — told when your screen runs below its refresh rate" data-de="Hz-Check — Hinweis, wenn dein Bildschirm unter seiner Bildwiederholrate läuft">Hz check — told when your screen runs below its refresh rate</span></li>
-<li class="pro-on"><span class="icon">★</span> <span data-en="Every module — Arc Raiders now, every one after it" data-de="Jedes Modul — Arc Raiders jetzt, jedes weitere danach">Every module — Arc Raiders now, every one after it</span></li>
-<li class="pro-on"><span class="icon">★</span> <span data-en="Rewind and Helldivers 2 (preview) are in the V1.6 test version" data-de="Rewind und Helldivers 2 (Vorschau) sind in der Testversion V1.6 dabei">Rewind and Helldivers 2 (preview) are in the V1.6 test version</span></li>
+<li class="pro-on"><span class="icon">★</span> <span data-en="Every module — Arc Raiders, Rewind, Encounters, Helldivers 2 and every one after it" data-de="Jedes Modul — Arc Raiders, Rewind, Encounters, Helldivers 2 und jedes weitere">Every module — Arc Raiders, Rewind, Encounters, Helldivers 2 and every one after it</span></li>
       </ul>
-      <a href="https://brightraider.lemonsqueezy.com/checkout/buy/bf871daf-c96e-44ae-92b1-59ca7c1556d3" class="btn-plan paid" data-en="Get Pro + All Modules — €7.99" data-de="Pro + alle Module — €7.99">Get Pro + All Modules — €7.99</a>
+      <a href="https://brightraider.lemonsqueezy.com/checkout/buy/bf871daf-c96e-44ae-92b1-59ca7c1556d3" class="btn-plan paid" data-en="Get Pro + All Modules — €8.99" data-de="Pro + alle Module — €8.99">Get Pro + All Modules — €8.99</a>
 <div class="plan-price-sub" style="margin-top:10px;"><span data-en="Just the app:" data-de="Nur die App:">Just the app:</span> <a href="https://brightraider.lemonsqueezy.com/checkout/buy/dbe250fc-e9da-41fc-9bef-d9a66665931d">Pro — €5.99</a> · <span data-en="Pro already?" data-de="Schon Pro?">Pro already?</span> <a href="https://brightraider.lemonsqueezy.com/checkout/buy/badff43f-c1cd-49d7-ae15-291c1c36cf2e">Upgrade: All Modules — €2.99</a></div>
 <div class="plan-price-sub" data-en="Pro bought before V1.5 keeps every module." data-de="Pro, gekauft vor V1.5, behält jedes Modul.">Pro bought before V1.5 keeps every module.</div>
     </div>
@@ -1652,7 +1677,7 @@ footer {
         <span class="faq-q-text" data-en="Will I get banned?" data-de="Werde ich gebannt?">Will I get banned?</span>
         <span class="faq-icon">+</span>
       </button>
-      <div class="faq-a" data-en="No. BrightRaider only adjusts display output via Windows APIs — the same method your monitor settings and NVIDIA Control Panel use. Anti-cheat systems do not flag display adjustments. 5,000+ users, no ban traced to BrightRaider." data-de="Nein. BrightRaider passt nur die Display-Ausgabe über Windows-APIs an — dieselbe Methode wie deine Monitor-Einstellungen und das NVIDIA Control Panel. Anti-Cheat-Systeme erkennen keine Display-Anpassungen. 5.000+ Nutzer, kein Bann nachweislich durch BrightRaider.">No. BrightRaider only adjusts display output via Windows APIs — the same method your monitor settings and NVIDIA Control Panel use. Anti-cheat systems do not flag display adjustments. 5,000+ users, no ban traced to BrightRaider.</div>
+      <div class="faq-a" data-en="5,000+ users, no ban traced to BrightRaider. Colours, FPS limit and overlays use the same Windows and driver functions as your monitor settings and NVIDIA Control Panel; nothing is read from the game or injected into it. A few optional tools, like QuickSave, QuickSelect or the Autoscrapper, press keys or move the mouse for you, so the game does get input from them. If you want none of that, leave them off: everything else works without." data-de="5.000+ Nutzer, kein Bann nachweislich durch BrightRaider. Farben, FPS-Limit und Overlays nutzen dieselben Windows- und Treiberfunktionen wie deine Monitor-Einstellungen und das NVIDIA Control Panel; nichts wird aus dem Spiel gelesen oder hineingeladen. Ein paar optionale Werkzeuge, etwa QuickSave, QuickSelect oder der Autoscrapper, drücken Tasten oder bewegen die Maus für dich, das Spiel bekommt also Eingaben von ihnen. Willst du das nicht, lass sie aus: Alles andere geht auch ohne.">5,000+ users, no ban traced to BrightRaider. Colours, FPS limit and overlays use the same Windows and driver functions as your monitor settings and NVIDIA Control Panel; nothing is read from the game or injected into it. A few optional tools, like QuickSave, QuickSelect or the Autoscrapper, press keys or move the mouse for you, so the game does get input from them. If you want none of that, leave them off: everything else works without.</div>
     </div>
 
     <div class="faq-item">
@@ -1705,7 +1730,7 @@ footer {
   <p class="section-sub" data-en="5,000+ players already see the difference. One EXE under 7 MB, zero install." data-de="5.000+ Spieler sehen den Unterschied bereits. Eine EXE unter 7 MB, keine Installation.">5,000+ players already see the difference. One EXE under 7 MB, zero install.</p>
   <div class="hero-buttons">
     <a href="https://brightraider.lemonsqueezy.com/checkout/buy/bf871daf-c96e-44ae-92b1-59ca7c1556d3" class="btn-primary">
-      <span data-en="Get Pro + All Modules — €7.99" data-de="Pro + alle Module — €7.99">Get Pro + All Modules — €7.99</span>
+      <span data-en="Get Pro + All Modules — €8.99" data-de="Pro + alle Module — €8.99">Get Pro + All Modules — €8.99</span>
     </a>
     <a href="https://gitlab.com/BrightRaider/BrightRaider/-/releases/permalink/latest" class="btn-secondary">
       <span data-en="↓ Download Free" data-de="↓ Kostenlos laden">↓ Download Free</span>
@@ -1830,10 +1855,10 @@ setLang(currentLang);
 <div class="sticky-cta" id="sticky-cta">
   <div>
     <div class="sticky-cta-text" data-en="Arc Raiders. <span>Finally complete.</span>" data-de="Arc Raiders. <span>Endlich komplett.</span>">Arc Raiders. <span>Finally complete.</span></div>
-    <div class="sticky-cta-sub" data-en="€7.99 one-time, every module included — no subscription, yours forever." data-de="€7.99 einmalig, jedes Modul inklusive — kein Abo, für immer deins.">€7.99 one-time, every module included — no subscription, yours forever.</div>
+    <div class="sticky-cta-sub" data-en="€8.99 one-time, every module included — no subscription, yours forever." data-de="€8.99 einmalig, jedes Modul inklusive — kein Abo, für immer deins.">€8.99 one-time, every module included — no subscription, yours forever.</div>
   </div>
   <div class="sticky-cta-buttons">
-    <a href="https://brightraider.lemonsqueezy.com/checkout/buy/bf871daf-c96e-44ae-92b1-59ca7c1556d3" class="btn-primary" style="font-size:16px; padding:10px 24px;" data-en="Get Pro + All Modules — €7.99" data-de="Pro + alle Module — €7.99">Get Pro + All Modules — €7.99</a>
+    <a href="https://brightraider.lemonsqueezy.com/checkout/buy/bf871daf-c96e-44ae-92b1-59ca7c1556d3" class="btn-primary" style="font-size:16px; padding:10px 24px;" data-en="Get Pro + All Modules — €8.99" data-de="Pro + alle Module — €8.99">Get Pro + All Modules — €8.99</a>
     <a href="https://gitlab.com/BrightRaider/BrightRaider/-/releases/permalink/latest" class="btn-secondary" style="font-size:14px; padding:10px 18px;" data-en="Free Download" data-de="Kostenlos laden">Free Download</a>
     <button class="sticky-close" onclick="document.getElementById('sticky-cta').classList.remove('visible'); document.getElementById('sticky-cta').style.display='none';">×</button>
   </div>

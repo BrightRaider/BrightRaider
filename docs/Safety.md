@@ -90,7 +90,7 @@ The display, colour, FPS and overlay features use the same Windows display APIs 
 
 ### Antivirus
 
-Some AV tools flag BrightRaider due to its global keyboard hook (same mechanism as Logitech GHub, Razer Synapse, Discord Push-to-Talk). No data is logged or transmitted. **Verify it yourself:** [VirusTotal scan of the V1.4.0 build](https://www.virustotal.com/gui/file/dc889b63eee1f5df4594db04664c8af177d4dee52b1c86514878c1f794e8ae48) — 2 of 69 engines flag it (SecureAge and Webroot, both heuristics); Microsoft and all others show it clean. The V1.4.0 build was also submitted to **Microsoft** for analysis (26 Oct 2026); their verdict: *"our scanners show no positive detection, and we have no telemetry indicators for the file(s) submitted."* The Arc Raiders module (`arc_raiders.dll`) was submitted too, with the same verdict. 100–200 downloads daily, zero reports — [see stats](https://github-release-stats.ghostbyte.dev/BrightRaider/BrightRaider).
+Some AV tools flag BrightRaider due to its global keyboard hook (same mechanism as Logitech GHub, Razer Synapse, Discord Push-to-Talk). Your keystrokes are neither saved nor sent anywhere. **Verify it yourself:** [VirusTotal scan of the V1.7.0 build](https://www.virustotal.com/gui/file/dcbe8d880b072b63164576eeaea79bb25a2914d9430e58b144e362bf38072318) — 3 of 70 engines flag it (Webroot, APEX and Trellix ENS, all heuristics); Microsoft and all others show it clean. I also submitted the V1.7.0 build to **Microsoft** for analysis (25 Dec 2026); their verdict: *"the submitted files do not meet our criteria for malware or potentially unwanted applications."* I submitted every module file too, and all of them came back clean. 100–200 downloads daily, zero reports — [see stats](https://github-release-stats.ghostbyte.dev/BrightRaider/BrightRaider).
 
 <details>
 <summary>📄 <b>Microsoft's analysis of the V1.4.0 build</b> (click to expand)</summary>
@@ -102,6 +102,17 @@ Some AV tools flag BrightRaider due to its global keyboard hook (same mechanism 
 <sub>Submitted 26 October 2026 through the <a href="https://www.microsoft.com/en-us/wdsi/filesubmission">Microsoft Security Intelligence file submission portal</a>. Analyst verdict: no positive detection and no telemetry indicators. Submission ID and submitter address redacted. Every release before it (V1.0 to V1.3.0) was submitted the same way and came back clean.</sub>
 
 </details>
+
+### What goes over the internet
+
+- **Updates** (on by default, can be switched off): asks GitHub or GitLab whether a
+  new version is out. The question contains nothing about you.
+- **Your license**, if you have one: the key and the name of your PC go to Lemon
+  Squeezy, the shop, when you activate it; later BrightRaider asks there whether the
+  key is still valid. Offline everything keeps working.
+- **Encounters**, if you switch it on: looks up the Steam profiles you scan.
+- **Report a problem**: opens a new issue in your browser with names and IDs taken
+  out. You read it first and send it yourself.
 
 ---
 
@@ -165,4 +176,16 @@ Die Anzeige-, Farb-, FPS- und Overlay-Funktionen nutzen die gleichen Windows-Dis
 
 ### Virenscanner
 
-Manche Virenscanner melden BrightRaider wegen des globalen Tastatur-Hooks (dieselbe Technik wie Logitech G HUB, Razer Synapse, Discord Push-to-Talk) — ein bekannter Fehlalarm. Die Prüfungen durch VirusTotal und Microsoft: [Antivirus](#antivirus).
+Manche Virenscanner melden BrightRaider wegen des globalen Tastatur-Hooks (dieselbe Technik wie Logitech G HUB, Razer Synapse, Discord Push-to-Talk) — ein bekannter Fehlalarm. Deine Tastendrücke werden weder gespeichert noch verschickt. Die Prüfungen durch VirusTotal und Microsoft: [Antivirus](#antivirus).
+
+### Was über das Internet geht
+
+- **Updates** (ab Werk an, abschaltbar): fragt GitHub oder GitLab, ob es eine neue
+  Version gibt. Die Frage enthält nichts über dich.
+- **Deine Lizenz**, wenn du eine hast: Schlüssel und Name deines PCs gehen bei der
+  Aktivierung an Lemon Squeezy, den Shop; später fragt BrightRaider dort, ob der
+  Schlüssel noch gilt. Offline läuft alles weiter.
+- **Encounters**, wenn du es einschaltest: schlägt die Steam-Profile nach, die du
+  scannst.
+- **Report a problem**: öffnet ein neues Issue im Browser, Namen und IDs sind
+  herausgenommen. Du liest es zuerst und schickst es selbst ab.

@@ -22,7 +22,7 @@ The direction can be reversed per preset, and each step's timing is configurable
 
 ## Requirements
 
-- **BrightRaider Pro license** (€5.49 one-time)
+- The **Arc Raiders module**, part of **Pro + All Modules** (also in the Upgrade: All Modules, and in every Pro key bought before V1.5)
 - BrightRaider V1.3 or later
 
 ---

@@ -3,6 +3,110 @@
 ================================================================
 
 
+[ V1.7.0 ] - Your controller, your voice chat, your numbers
+
+  Settings, profiles, keys and your license carry over. V1.6 was a test
+  version: coming from V1.5 you get everything below it too.
+
+  New
+  - Controller buttons as keys (Free): every key field takes one, alone or
+    with Select, LB, RB or Start held; the modules' keys too. The game sees
+    the button as well, so pick one it doesn't use. Xbox controllers and all
+    that Windows shows as one; for a PlayStation controller, Steam Input or
+    DS4Windows does that.
+  - ChatMix (Pro, Audio): the game against your voice chat on two keys, ten
+    steps each way. Nothing gets louder than you set it.
+  - Game quieter while someone talks (Pro, Audio): fades to the level you
+    choose and is back right after the sentence.
+  - Performance display (Pro, Performance): frames per second, graphics card
+    load and temperature in a corner. Off until you want it, remembered per
+    game.
+  - The monitor's own brightness and contrast per game (Pro, Games & FPS):
+    set when the game starts, back when it ends. Needs DDC/CI.
+  - Encounters, a new module (Pro + All Modules): one key on a Steam profile or a name says
+    whether you met the player before, whether they are banned and what
+    their public profile says. Everything stays on your PC.
+
+  Safer and steadier
+  - Updates can go back: if the new version crashes right after the update,
+    the version you had comes back by itself.
+  - After a crash BrightRaider puts screen and sound back and starts again.
+  - Vibrance and hue go back per screen, also with several screens.
+  - A game or voice app turned down by BrightRaider gets its own level back,
+    also after a crash.
+  - Colours and sound follow a shutdown, standby and screens that come or go.
+
+  Modules
+  - Rewind: no more memory than its page says, also with a long buffer;
+    saving a long clip no longer needs that memory a second time. A clip is
+    completely on the disk before it gets its name.
+  - Playtime: a controller counts as playing; daily limits count right with
+    several programs; whole names; Rewind's clips show in the day.
+  - Autoscrapper: a stack whose count can't be read isn't touched; the mouse
+    button is let go whatever happens; scrolling back up it no longer passes
+    an item it still has to take; names you give are saved before their
+    pictures go; Scrap and Sell keys keep Ctrl, Alt and Shift.
+  - Map Scanner: an event's symbol alone no longer decides which map you're
+    on; a second press during a scan is ignored.
+  - Helldivers 2: stops typing the moment the game is no longer in front.
+
+  Fixed
+  - Autorun lets go of every key it holds, whatever you change meanwhile.
+  - Crosshair: the outlines no longer cut into the colour.
+  - Output devices with a semicolon in their name are found again.
+  - Auto-Brightness: inside a range you set, that range decides.
+  - Setup: a game taken off the list goes. The Resizable BAR hint can be
+    switched off.
+
+[ V1.6.0 ] - Every game
+
+  Settings, profiles, keys and your license carry over.
+
+  Modules
+  - New modules find you: BrightRaider shows a new module once - what it is,
+    what each tool does, whether it's free - when no game is in front.
+    Switched on, it's there in seconds, no restart. No new BrightRaider
+    needed for a new module.
+  - Modules update by themselves and are used from their next start; you're
+    told once. Never while you play. App & License > Advanced: switch it off
+    and the tray offers each update as before. BrightRaider itself still
+    updates only when you click.
+  - Rewind (Pro + All Modules): the last 30 seconds to 15 minutes of your
+    game as a clip on Alt+F2, recorded by the graphics card. Only in games,
+    only the game's sound (microphone and voice chat on tracks of their own
+    if you want). Markers on Alt+F3 and a recap of the evening; a clip list
+    to keep, rename, cut and copy for Discord. Everything stays on your PC.
+  - Playtime (Free): how long you play, per game and per day. Only games, no
+    window titles, nothing leaves your PC. A small timer in the game; break
+    reminders and daily limits if you switch them on.
+  - Helldivers 2 (preview, Pro + All Modules): stratagems on a key of your
+    own. Off until you switch it on.
+  - Arc Raiders module updated: Ceasefire and Snowblind on the map (Arc's
+    update 2.9.0).
+
+  In your games
+  - Resolution and refresh rate per game (Games & FPS): set when the game
+    first comes to the front, back when it ends. Windows doesn't store it.
+  - Borderless window per game: a windowed game loses its frame and fills
+    the screen. Only the window changes.
+  - PC check: Above 4G Decoding as a row of its own. A graphics card that can
+    use Resizable BAR with it off gets a note once and a red dot at the PC
+    check until it's on; the setup points to the PC check too.
+
+  Night colours (Free, Colour profiles)
+  - Warmer colours on the desktop in the evening, the game's own colours in
+    the game. By the sun for a city near you (worked out on your PC) or by
+    your own times, fading over half an hour. A pause key, also in the tray.
+    Not on HDR screens.
+
+  Fixed
+  - Setup: the Modules page fits four modules and more.
+
+  Pro and modules
+  - Pro + All Modules EUR 8.99 (Rewind and Helldivers 2 joined it). Pro
+    EUR 5.99 and Upgrade: All Modules EUR 2.99 stay.
+  - Pro + All Modules and Pro bought before V1.5 get every new module.
+
 [ V1.5.0 ] - Your PC, ready to play
 
   Settings, profiles, keys and your license carry over.

@@ -25,9 +25,11 @@ on top: you only get them if you play ARC Raiders and switch them on.
 
 Switch it on in the setup, or on its own page: *Settings → Modules → Arc
 Raiders*. It downloads by itself (about 9 MB) and only loads when it carries
-BrightRaider's signature. Updates come on their own: when the module needs a
-fix, the tray offers *Install Arc Raiders …* and only the module is downloaded —
-nothing installs without your click, and never while a game is in front.
+BrightRaider's signature. Updates come on their own: when the game's patch
+needs a module fix, only the module is downloaded and used from BrightRaider's
+next start — never while a game is in front, and you're told once. With *App &
+License → Advanced → Modules update by themselves* off, the tray offers
+*Install Arc Raiders …* instead.
 
 It comes with **Pro + All Modules** or the **Upgrade: All Modules** — and every
 Pro key bought before V1.5 unlocks it, every later module too. Without it, every
@@ -245,6 +247,14 @@ normal use — running `BrightRaider.exe` on its own is the standard way.
 Module updates that come without a new BrightRaider are listed here first.
 Everything before: the [app's changelog](../../CHANGELOG_PUBLIC.txt).
 
+**1.7.0** — for BrightRaider 1.4 and newer
+- Autoscrapper: a stack whose count can't be read isn't touched, and the mouse
+  button is let go whatever happens. Scrolling back up it no longer passes an
+  item it still has to take. Names you give to unrecognised items are saved
+  before their pictures go. Scrap and Sell keys keep Ctrl, Alt and Shift.
+- Map Scanner: an event's symbol alone no longer decides which map you're on,
+  and a second press during a scan is ignored.
+
 **1.6.0** — for BrightRaider 1.4 and newer
 - Ready for Arc's update 2.9.0: the Map Scanner recognises the new events
   Ceasefire (on every map) and Snowblind (on Pendola Pass) and shows their names.
@@ -297,9 +307,11 @@ sie einschaltest.
 Im Einrichtungsassistenten einschalten, oder auf seiner eigenen Seite:
 *Einstellungen → Modules → Arc Raiders*. Es lädt sich selbst herunter (etwa 9 MB)
 und wird nur mit BrightRaiders Signatur geladen. Updates kommen von selbst:
-Braucht das Modul einen Fix, bietet das Tray *Install Arc Raiders …* an, und nur
-das Modul wird geladen — nichts installiert sich ohne deinen Klick, und nie,
-während ein Spiel vorne ist.
+Braucht das Modul nach einem Patch des Spiels einen Fix, wird nur das Modul
+geladen und ab dem nächsten Start von BrightRaider genutzt — nie, während ein
+Spiel vorne ist, und du bekommst einmal Bescheid. Ist *App & License → Advanced
+→ Modules update by themselves* aus, bietet das Tray stattdessen *Install Arc
+Raiders …* an.
 
 Es gehört zu **Pro + All Modules** oder zum **Upgrade: All Modules** — und jeder
 vor V1.5 gekaufte Pro-Schlüssel schaltet es frei, jedes spätere Modul ebenso.
@@ -516,6 +528,15 @@ du sie nie — `BrightRaider.exe` allein ist der Standardweg.
 
 Modul-Updates, die ohne neues BrightRaider kommen, stehen zuerst hier. Alles
 davor: der [Changelog der App](../../CHANGELOG_PUBLIC.txt) (englisch).
+
+**1.7.0** — für BrightRaider 1.4 und neuer
+- Autoscrapper: Ein Stapel mit unlesbarer Anzahl bleibt liegen, und die Maustaste
+  wird immer losgelassen. Beim Zurückscrollen läuft er nicht mehr an einem Item
+  vorbei, das er noch nehmen muss. Namen, die du nicht erkannten Items gibst, sind
+  gespeichert, bevor ihre Bilder gelöscht werden. Die Tasten für Verschrotten und
+  Verkaufen behalten Strg, Alt und Umschalt.
+- Map Scanner: Das Symbol eines Events allein entscheidet nicht mehr, auf welcher
+  Karte du bist. Ein zweiter Druck während eines Scans wird ignoriert.
 
 **1.6.0** — für BrightRaider 1.4 und neuer
 - Bereit für Arcs Update 2.9.0: Der Map Scanner erkennt die neuen Events
